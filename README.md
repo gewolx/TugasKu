@@ -12,6 +12,14 @@
   <img alt="Min SDK 28" src="https://img.shields.io/badge/Min%20SDK-28-111827?style=for-the-badge">
 </p>
 
+<p align="center">
+  <a href="https://github.com/gewolx"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-gewolx-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://instagram.com/didikpribadii"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-didikpribadii-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+  <a href="https://www.tiktok.com/@gewolx"><img alt="TikTok" src="https://img.shields.io/badge/TikTok-%40gewolx-000000?style=for-the-badge&logo=tiktok&logoColor=white"></a>
+  <a href="https://www.youtube.com/@gewolx"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-%40gewolx-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
+  <a href="mailto:gewol.dev@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-gewol.dev%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+</p>
+
 ## Tampilan aplikasi
 
 > Screenshot di bawah adalah placeholder dari rilis sebelumnya. Ganti file di `screenshots/` dengan tangkapan layar v1.0.0 terbaru, lalu perbarui caption bila perlu.
@@ -59,16 +67,6 @@ Unduh APK terbaru dari [GitHub Releases](https://github.com/gewolx/TugasKu/relea
 ## Persyaratan
 
 - Android 9 (API 28) atau lebih baru.
-
-## Catatan migrasi v1.0.0
-
-Rilis v1.0.0 memakai **tanda tangan aplikasi baru**. Aplikasi lama dengan tanda tangan berbeda tidak bisa diperbarui langsung.
-
-1. Di aplikasi lama: **Pengaturan → Cadangkan ke Drive**.
-2. Uninstall aplikasi lama.
-3. Install TugasKu v1.0.0.
-4. Login dengan akun yang sama.
-5. **Pengaturan → Pulihkan dari Drive**.
 
 ## Build dari source
 
