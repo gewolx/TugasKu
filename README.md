@@ -16,57 +16,15 @@
 
 ---
 
-## Tampilan aplikasi
+## Galeri slide
 
 <p align="center">
-  <img src="Screenshots/preview.png" alt="Pratinjau seluruh tampilan aplikasi TugasKu" width="900">
+  <a href="Screenshots/slideshow.gif"><img src="Screenshots/slideshow.gif" alt="Slide otomatis tampilan aplikasi TugasKu" width="420"></a>
 </p>
 
 <p align="center">
-  <sub>Tangkapan layar diambil dari emulator <strong>Gewol API 37.0</strong>. Seluruh berkas disimpan di folder <code>Screenshots/</code>.</sub>
+  <sub>Slide otomatis dari 24 tangkapan layar emulator <strong>Gewol API 37.0</strong>. Klik gambar untuk membuka versi penuh.</sub>
 </p>
-
-<details>
-<summary><strong>Lihat semua 24 tangkapan layar</strong></summary>
-
-<br>
-
-<table>
-  <tr>
-    <td align="center"><a href="Screenshots/Screenshot_20261130_121122.png"><img src="Screenshots/Screenshot_20261130_121122.png" width="150" alt="Tampilan 01"></a><br><sub>01</sub></td>
-    <td align="center"><a href="Screenshots/Screenshot_20261130_121220.png"><img src="Screenshots/Screenshot_20261130_121220.png" width="150" alt="Tampilan 02"></a><br><sub>02</sub></td>
-    <td align="center"><a href="Screenshots/Screenshot_20261130_121247.png"><img src="Screenshots/Screenshot_20261130_121247.png" width="150" alt="Tampilan 03"></a><br><sub>03</sub></td>
-    <td align="center"><a href="Screenshots/Screenshot_20261130_121257.png"><img src="Screenshots/Screenshot_20261130_121257.png" width="150" alt="Tampilan 04"></a><br><sub>04</sub></td>
-    <td align="center"><a href="Screenshots/Screenshot_20261130_121311.png"><img src="Screenshots/Screenshot_20261130_121311.png" width="150" alt="Tampilan 05"></a><br><sub>05</sub></td>
-    <td align="center"><a href="Screenshots/Screenshot_20261130_121420.png"><img src="Screenshots/Screenshot_20261130_121420.png" width="150" alt="Tampilan 06"></a><br><sub>06</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="Screenshots/Screenshot_20261130_121436.png"><img src="Screenshots/Screenshot_20261130_121436.png" width="150" alt="Tampilan 07"></a><br><sub>07</sub></td>
-    <td align="center"><a href="Screenshots/Screenshot_20261130_121450.png"><img src="Screenshots/Screenshot_20261130_121450.png" width="150" alt="Tampilan 08"></a><br><sub>08</sub></td>
-    <td align="center"><a href="Screenshots/Screenshot_20261130_121500.png"><img src="Screenshots/Screenshot_20261130_121500.png" width="150" alt="Tampilan 09"></a><br><sub>09</sub></td>
-    <td align="center"><a href="Screenshots/Screenshot_20261130_121516.png"><img src="Screenshots/Screenshot_20261130_121516.png" width="150" alt="Tampilan 10"></a><br><sub>10</sub></td>
-    <td align="center"><a href="Screenshots/Screenshot_20261130_121526.png"><img src="Screenshots/Screenshot_20261130_121526.png" width="150" alt="Tampilan 11"></a><br><sub>11</sub></td>
-    <td align="center"><a href="Screenshots/Screenshot_20261130_121535.png"><img src="Screenshots/Screenshot_20261130_121535.png" width="150" alt="Tampilan 12"></a><br><sub>12</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="Screenshots/Screenshot_20261130_121542.png"><img src="Screenshots/Screenshot_20261130_121542.png" width="150" alt="Tampilan 13"></a><br><sub>13</sub></td>
-    <td align="center"><a href="Screenshots/Screenshot_20261130_121556.png"><img src="Screenshots/Screenshot_20261130_121556.png" width="150" alt="Tampilan 14"></a><br><sub>14</sub></td>
-    <td align="center"><a href="Screenshots/Screenshot_20261130_121604.png"><img src="Screenshots/Screenshot_20261130_121604.png" width="150" alt="Tampilan 15"></a><br><sub>15</sub></td>
-    <td align="center"><a href="Screenshots/Screenshot_20261130_121611.png"><img src="Screenshots/Screenshot_20261130_121611.png" width="150" alt="Tampilan 16"></a><br><sub>16</sub></td>
-    <td align="center"><a href="Screenshots/Screenshot_20261130_121620.png"><img src="Screenshots/Screenshot_20261130_121620.png" width="150" alt="Tampilan 17"></a><br><sub>17</sub></td>
-    <td align="center"><a href="Screenshots/Screenshot_20261130_121631.png"><img src="Screenshots/Screenshot_20261130_121631.png" width="150" alt="Tampilan 18"></a><br><sub>18</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="Screenshots/Screenshot_20261130_121639.png"><img src="Screenshots/Screenshot_20261130_121639.png" width="150" alt="Tampilan 19"></a><br><sub>19</sub></td>
-    <td align="center"><a href="Screenshots/Screenshot_20261130_121649.png"><img src="Screenshots/Screenshot_20261130_121649.png" width="150" alt="Tampilan 20"></a><br><sub>20</sub></td>
-    <td align="center"><a href="Screenshots/Screenshot_20261130_121701.png"><img src="Screenshots/Screenshot_20261130_121701.png" width="150" alt="Tampilan 21"></a><br><sub>21</sub></td>
-    <td align="center"><a href="Screenshots/Screenshot_20261130_121711.png"><img src="Screenshots/Screenshot_20261130_121711.png" width="150" alt="Tampilan 22"></a><br><sub>22</sub></td>
-    <td align="center"><a href="Screenshots/Screenshot_20261130_121719.png"><img src="Screenshots/Screenshot_20261130_121719.png" width="150" alt="Tampilan 23"></a><br><sub>23</sub></td>
-    <td align="center"><a href="Screenshots/Screenshot_20261130_121725.png"><img src="Screenshots/Screenshot_20261130_121725.png" width="150" alt="Tampilan 24"></a><br><sub>24</sub></td>
-  </tr>
-</table>
-
-</details>
 
 ---
 
