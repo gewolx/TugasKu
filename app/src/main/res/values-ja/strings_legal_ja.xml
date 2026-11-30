@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legal_ai_chat_note">任意の AI チャットは、メッセージと添付ファイルの内容を、送信したときだけ Google Gemini に送信します。チャットの履歴は画面が開いている間だけメモリに保持され、TugasKu には保存されません。タスクの下書きは、引き続き確認と保存が必要です。</string>
+    <string name="legal_contact_action">メールを送信</string>
+    <string name="legal_contact_body">アカウント、データ、または本書類に関するご質問は、メールでお送りいただけます。</string>
+    <string name="legal_contact_title">運営者へのお問い合わせ</string>
+    <string name="legal_document_label">アプリケーション文書</string>
+    <string name="legal_last_updated">最終更新日: %1$s</string>
+    <string name="legal_no_email_app">このデバイスにはメールアプリがありません。</string>
+    <string name="legal_privacy_intro">本ポリシーは、TugasKu が使用するデータ、その保存場所、および関係するサービスについて説明します。主な根拠は、Indonesia Law No. 27 of 2022 on Personal Data Protection、Law No. 11 of 2008 on Electronic Information and Transactions as amended by Law No. 19 of 2016 and Law No. 1 of 2024、および Google Play User Data policy です。世界的な文脈としては、EU GDPR and UK GDPR、CCPA/CPRA、LGPD、PIPEDA、APPI、および PDPA の原則も参照しています。本書類は Google のポリシーの複製ではなく、法的助言でもなく、すべての管轄区域における完全な準拠を保証するものではありません。</string>
+    <string name="legal_privacy_title">プライバシーポリシー</string>
+    <string name="legal_summary_title">概要</string>
+    <string name="legal_terms_intro">本利用規約は、TugasKu の利用方法を定めるものです。TugasKu は独立したタスク整理アプリであり、Google の製品ではありません。</string>
+    <string name="legal_terms_title">利用規約</string>
+    <string name="legal_update_date">27 October 2026 (v2.0)</string>
+    <string-array name="legal_privacy_bodies">
+        <item>サインイン時、Firebase Auth がメールアドレスとパスワード、または Google/GitHub からの識別子を処理します。本アプリは UID、メールアドレス、名前、プロフィール写真の URL、サインイン プロバイダー、連携済みプロバイダー、およびログイン回数と時刻をお使いのデバイスに保存します。パスワードはアプリのストレージに書き込まれず、トークンも本アプリによって明示的に保存されることはありません。ログインセッションは Firebase および Google の SDK によって処理されます。選択したカスタムのプロフィール写真は 256x256 px に切り抜かれ、アプリ専用ファイルとしてローカルに保存されます。アプリ運用者が運用するサーバーにはアップロードされません。 パスワードの再設定をリクエストすると、メールアドレスが TugasKu の Cloud Function に送信され、適切なメール（登録済みアカウントの場合は再設定リンク、そのアドレスで登録されたアカウントがない場合は通知）を送信します。TugasKu はそのアドレスをアプリまたは関数のログに書き込みません。</item>
+        <item>入力したタスクデータ（タイトル、メモ、科目、担当教員、期限、リマインダー、優先度、タグ、サブタスク、メンバー、担当の分割、ステータス、添付ファイル、テンプレートなど）は、タスクの表示、通知、アーカイブ、および復元に使用されます。テーマ、言語、スヌーズ、および毎日のダイジェストの設定により、アプリをカスタマイズできます。</item>
+        <item>アプリデータは主に、プライベートな SharedPreferences、添付ファイルとカスタムのプロフィール写真用の内部ファイル、およびアップデート用のキャッシュとしてデバイスに保存されます。本アプリは android:allowBackup=true を宣言しているため、お使いのデバイスとアカウントによっては Android のバックアップが適用される場合があります。Drive backup を使用すると、タスク、タスクの添付ファイル、設定、およびテンプレートを含むバイナリファイルが Google Drive の appDataFolder にアップロードされます。このフォルダーは My Drive には表示されず、お使いの Google アカウントについて本アプリのみがアクセスできます。</item>
+        <item>関係するサービスは、アカウントとパスワード再設定用の Firebase Authentication (Google)、Google サインイン用の Credential Manager および Google Play services、GitHub サインイン用の GitHub OAuth、バージョン確認とアップデートのダウンロード用の GitHub raw content and Releases、任意のバックアップと復元用の Google Drive API、リクエストがあった場合のテキストとファイルの認識用の Firebase AI Logic 経由の Google Gemini、およびリマインダー用のデバイスのアラームと通知システムです。「共有」を使用した場合、テキストまたはファイルは利用者が選択した別のアプリに渡されます。アプリのコードには広告、解析、またはクラッシュレポートは含まれず、タスクデータをアプリ運用者が運用するサーバーに送信することもありません。 パスワード再設定メールは、TugasKu の Cloud Function と Gmail SMTP を通じて送信されます。</item>
+        <item>AIチャットを意図して使うと、送信したメッセージと添付ファイルの内容がFirebase AI Logicを通じてGoogle Geminiに送られます。Office文書とテキストファイルは端末内で抽出され、そのテキストが送られます。PDFファイルはファイルとして送られます。送信は「送信」をタップした後にのみ行われ、アプリ内の他の場所や他のアプリのメッセージやファイルが自動的に送られることはありません。チャット履歴は画面が開いている間だけメモリに保持され、TugasKuには保存されません。アシスタントにタスクの作成を依頼した場合、結果は編集可能な下書きとなり、「保存」をタップした後にのみ保存されます。TugasKuはこれらのデータを広告や分析に使用せず、アプリ運営のサーバーにも送りません。ファイルの内容はGoogleのサービスで処理されるため、機密情報は入力しないでください。</item>
+        <item>データはアプリ専用モードで保存されます。本アプリはタスクデータに追加の暗号化を適用しません。デバイスはロックした状態を保ち、共有しないでください。パスワードとトークンは本アプリによって SharedPreferences に書き込まれません。</item>
+        <item>タスクは削除するまで残ります。ゴミ箱は 7 日後に消去され、通知履歴は 100 件に制限され、孤立した添付ファイルは 1 日を超えた後に整理されます。アカウントの切り替え時にはログイン履歴が意図的に保持されます。カスタムのプロフィール写真は削除するまで残り、アカウントを切り替えると新しいアカウントには表示されなくなります。アカウントの保存期間は、お問い合わせ先のメールアドレスから削除を請求するまで、Firebase アカウントの存続期間に従います。ローカルデータは、手動で削除するか、作成したバックアップを管理するまで残ります。</item>
+        <item>本アプリは現在、TugasKu 内で Firebase アカウントの削除機能を提供していません。「アカウントの切り替え」は Firebase/Google からサインアウトし、ローカルのセッションデータを消去するだけです。タスク、設定、およびログイン履歴は削除されません。タスクは手動で削除し、ゴミ箱を空にするか、gewol.dev@gmail.com からアカウントの削除を請求できます。</item>
+        <item>Indonesia Law No. 27 of 2022 on Personal Data Protection（適用される改正を含む）に基づき、法律の定めるところにより、情報の開示、データへのアクセスとその写し、訂正、削除または処理の停止、同意の撤回、処理の制限、異議申し立て、補償、およびデータのポータビリティを請求できます。下記のメールアドレスから運営者にお問い合わせください。適用される規則および当方の対応能力に従って回答いたします。</item>
+        <item>本ポリシーは、本ページ上部に表示されたアプリのリリース日に基づきます。変更は本ページに表示されます。適宜本ページをご確認ください。</item>
+        <item>インドネシアにおいて、TugasKu は Law No. 27 of 2022 on Personal Data Protection（Law No. 1 of 2026 および Constitutional Court Decision No. 151/PUU-XXII/2024 による調整を含む）、Law No. 11 of 2008 on Electronic Information and Transactions as amended by Law No. 19 of 2016 and Law No. 1 of 2024、Government Regulation No. 71 of 2019 on Electronic Systems and Transactions、および PDP Law を実施する Government Regulation No. 33 of 2026（16 January 2027 に発効）を考慮しています。世界的な文脈としては、同等のデータ保護原則を設計上の参照として使用しています。すなわち、EU GDPR and UK GDPR、CCPA/CPRA in California、LGPD in Brazil、PIPEDA in Canada、APPI in Japan、および PDPA in Singapore です。これらに言及しても、本アプリがいずれかの機関から認証を受けていること、完全に服すること、または準拠していると判断されたことを主張するものではありません。法的義務は、お住まいの管轄区域および運営者との関係によって依然として異なります。</item>
+        <item>TugasKu は Gewol (Didik Pribadi) により運営されています。お問い合わせ先: gewol.dev@gmail.com。本書類は Google Play User Data policy、Law No. 27 of 2022、および上記の世界的な参照を指針としています。Google のポリシーの複製ではなく、法的助言でもなく、Google の承認または完全な法的準拠を主張するものではありません。</item>
+    </string-array>
+    <string-array name="legal_privacy_headings">
+        <item>収集するデータ</item>
+        <item>データの利用方法</item>
+        <item>保存とデバイス</item>
+        <item>データの受け取り先</item>
+        <item>AIチャットとタスクの下書き</item>
+        <item>セキュリティ</item>
+        <item>保存期間</item>
+        <item>アカウントとデータの削除</item>
+        <item>利用者の権利</item>
+        <item>本ポリシーの変更</item>
+        <item>法的根拠と参照</item>
+        <item>お問い合わせ</item>
+    </string-array>
+    <string-array name="legal_privacy_summary_items">
+        <item>アカウントデータはお使いのデバイスに保存され、パスワードおよびトークンはアプリのストレージには書き込まれません。</item>
+        <item>タスク、添付ファイル、設定、通知履歴、およびカスタムのプロフィール写真はローカルに保持されます。</item>
+        <item>サインインには Firebase Auth、Google、GitHub を使用し、アップデートには GitHub Releases を使用します。</item>
+        <item>アプリのコードには広告、解析、またはクラッシュレポートの機能は含まれていません。</item>
+        <item>アカウントまたはデータの削除を希望される場合は、運営者までお問い合わせください。</item>
+        <item>参照: PDP Law No. 27/2022、the ITE Law、Google Play User Data policy、およびグローバルなプライバシー原則。</item>
+        <item>AIチャットを使う場合、メッセージと添付ファイルの内容は送信した後でのみGoogle Geminiに送られます。チャット履歴は画面が開いている間だけメモリに保持されます。</item>
+    </string-array>
+    <string-array name="legal_terms_bodies">
+        <item>TugasKu はタスク、科目、担当教員、期限、メモ、およびリマインダーの記録を支援します。タスクデータは主にお使いのデバイスに保存されます。TugasKu は Google の製品ではなく、Google の承認またはサポートを受けたものでもありません。</item>
+        <item>Google、GitHub、またはメールアドレスとパスワードを使用して、Firebase Authentication でサインインできます。Google と GitHub を連携すると、両方のプロバイダーが同じ Firebase アカウントを指します。パスワードは他人に知らせず、アカウントを共有しないでください。「アカウントの切り替え」は現在のセッションからサインアウトします。プロフィール写真を追加する場合は、適切な内容としてください。保存されたコピーは、ご自身が削除するまでお使いのデバイスに残ります。</item>
+        <item>入力した期限、メモ、およびリマインダーの正確性については、利用者が責任を負います。通知は通知の許可設定とデバイスの状態に依存します。リマインダーを設定しても、デバイスが常に正確な時刻に表示することを保証するものではありません。</item>
+        <item>添付ファイルは、お使いのデバイスから選択したファイル、または追加した URL であり、ローカルに保持されます。「共有」を使用すると、TugasKu はシステムの選択画面を通じてテキストを別のアプリに渡します。受信者は利用者が決定します。共有が許可されていないコンテンツは共有しないでください。</item>
+        <item>AIチャットは任意です。メッセージを送信したり対応形式のファイルを添付したりすると、そのメッセージと添付ファイルの内容がFirebase AI Logicを通じてGoogle Geminiに送られます。Office文書とテキストファイルは端末内で抽出され、PDFファイルはそのまま送信されます。チャット履歴は画面が開いている間だけメモリに保持され、TugasKuには保存されません。アシスタントにチャットからタスクを作成させることができますが、結果は常に編集可能な下書きとして表示され、「保存」をタップするまで何も保存されません。AIが日付などを誤って解釈することがあるため、下書きを確認してください。機密情報は入力しないでください。</item>
+        <item>本アプリは GitHub で新しいバージョンを確認し、GitHub Releases から APK をダウンロードする場合があります。アップデートは利用者が承認した後にのみインストールされます。本アプリケーションの公式ソースを使用してください。</item>
+        <item>TugasKu は合理的に使用してください。違法なコンテンツや他者の権利を侵害するコンテンツを保存するために使用したり、サービスの妨害を行ったりしないでください。データはお使いのデバイスに保存されるため、デバイスのセキュリティ確保は利用者の責任です。Drive backup を使用した場合、バイナリのコピーは Google アカウントの非表示の appDataFolder（Google account\'s hidden appDataFolder）に保存されます。アクセスできるのは本アプリのみであり、My Drive には表示されません。Google アカウントの安全を確保してください。</item>
+        <item>現在、本アプリは TugasKu 内で Firebase アカウントの削除機能を提供していません。運営者は、不正に使用されたアカウントを制限または停止する場合があります。アカウントに関するご請求は gewol.dev@gmail.com までお送りください。「アカウントの切り替え」ではローカルのタスクは削除されません。手動で削除するか、下記のメールアドレスまでお問い合わせください。</item>
+        <item>TugasKu の利用には、お住まいの地域に適用される法律が及びます。インドネシアでは、Law No. 27 of 2022 on Personal Data Protection、Law No. 11 of 2008 on Electronic Information and Transactions as amended by Law No. 19 of 2016 and Law No. 1 of 2024、およびそれらの実施規則を参照しています。インドネシア以外の利用者については、同等のデータ保護原則を設計上の参照として使用しています。すなわち、EU GDPR and UK GDPR、CCPA/CPRA in California、LGPD in Brazil、PIPEDA in Canada、APPI in Japan、および PDPA in Singapore です。これらに言及しても、本アプリが各規制の認証を受けていること、または各規制に完全に服することを意味するものではありません。</item>
+        <item>本利用規約は、本ページ上部に表示されたアプリのリリース日に基づきます。変更は、アプリ内で表示された時点から適用されます。変更後も TugasKu の利用を継続した場合、最新の規約を理解したものとみなされます。</item>
+    </string-array>
+    <string-array name="legal_terms_headings">
+        <item>TugasKu について</item>
+        <item>アカウントとサインイン</item>
+        <item>タスク、期限、およびリマインダー</item>
+        <item>添付ファイルと共有</item>
+        <item>AIアシスタントの利用</item>
+        <item>アプリのアップデート</item>
+        <item>利用者の責任</item>
+        <item>アカウントの停止</item>
+        <item>法的根拠</item>
+        <item>本利用規約の変更</item>
+    </string-array>
+    <string-array name="legal_terms_summary_items">
+        <item>TugasKu はタスク、科目、担当教員、期限、メモ、およびリマインダーを整理します。</item>
+        <item>タスクデータは主に、お使いのデバイスに保存されます。</item>
+        <item>アカウントとパスワードは他人に知らせないでください。</item>
+        <item>リマインダーは通知の許可設定とデバイスの状態に依存します。</item>
+        <item>アップデートは GitHub Releases から提供され、承認後のみインストールされます。</item>
+        <item>本アプリの利用には適用される法規制が及び、本書類は最新の GitHub release に準拠します。</item>
+        <item>任意のAIチャットは、メッセージと添付ファイルの内容を送信したときにのみGoogle Geminiに送り、タスクの下書きは引き続き確認と保存が必要です。</item>
+    </string-array>
+</resources>

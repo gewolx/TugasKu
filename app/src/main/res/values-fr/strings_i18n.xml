@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_copyright">© 2026 Gewol (Didik Pribadi). Tous droits réservés.</string>
+    <string name="about_email_subject">Vos commentaires sur TugasKu</string>
+    <string name="about_last_date">Dernière vérification le %1$s, %2$s</string>
+    <string name="about_last_today">Dernière vérification aujourd’hui, %s</string>
+    <string name="about_last_yesterday">Dernière vérification hier, %s</string>
+    <string name="about_open_instagram">Ouvrir Instagram</string>
+    <string name="about_open_tiktok">Ouvrir TikTok</string>
+    <string name="about_open_youtube">Ouvrir YouTube</string>
+    <string name="about_release_show_less">Afficher moins</string>
+    <string name="about_release_show_more">Afficher %d changements de plus</string>
+    <string name="about_report_hint">Décrivez le problème ici (ce que vous avez fait et ce qui s’est passé) :</string>
+    <string name="about_report_subject">Signalement de problème TugasKu (v%s)</string>
+    <string name="ago_just_now">à l’instant</string>
+    <string name="ai_chat_greeting">Bonjour ! Je peux répondre à vos questions d\'étude, expliquer un sujet, créer des questions d\'entraînement et vous aider à planifier vos tâches ou échéances.</string>
+    <string name="ai_chat_make_task">Créer une tâche à partir du chat</string>
+    <string name="ai_chat_new">Nouveau chat</string>
+    <string name="ai_chat_open">Demander à l\'assistant IA</string>
+    <string name="ai_chat_placeholder">Demandez ce que vous voulez à TugasKu...</string>
+    <string name="ai_chat_send">Envoyer</string>
+    <string name="ai_chat_suggest_answer">Aidez-moi à répondre à une question d\'examen</string>
+    <string name="ai_chat_suggest_deadline">Résumer mes échéances</string>
+    <string name="ai_chat_suggest_explain">Expliquez-moi un sujet</string>
+    <string name="ai_chat_suggest_plan">Aidez-moi à planifier mes études</string>
+    <string name="ai_chat_suggest_quiz">Créez un quiz d\'entraînement</string>
+    <string name="ai_chat_suggest_task">Créer une tâche à partir de ma note</string>
+    <string name="ai_chat_thinking">Réflexion...</string>
+    <string name="ai_chat_title">Assistant IA</string>
+    <string name="ai_deadline_unset">non défini</string>
+    <string name="ai_error_input_limit">Le texte est trop long. Maximum 8 000 caractères.</string>
+    <string name="ai_file_size_label">Taille : %1$s</string>
+    <string name="ai_input_counter">%1$d / %2$d caractères</string>
+    <string name="ai_retry">Réessayer</string>
+    <string name="ai_size_unknown">inconnue</string>
+    <string name="ai_validation_deadline_past">La date limite est dépassée. Choisissez une date future.</string>
+    <string name="ai_validation_note_long">La note est trop longue (2 000 caractères maximum).</string>
+    <string name="ai_validation_title_long">Le titre est trop long (120 caractères maximum).</string>
+    <string name="ai_validation_title_required">Le titre de la tâche est obligatoire.</string>
+    <string name="archive_done">Terminée</string>
+    <string name="archive_done_ago">Terminée %s</string>
+    <string name="archive_info">Les tâches terminées sont archivées automatiquement après %d jours.</string>
+    <string name="archive_info_never">Les tâches terminées ne sont pas archivées automatiquement.</string>
+    <string name="archive_tab">Archives (%d)</string>
+    <string name="auth_busy">Connexion en cours, patientez…</string>
+    <string name="auth_collision_sign_in_email">Cet e-mail est déjà enregistré. Connectez-vous d’abord avec votre e-mail et mot de passe, puis réessayez GitHub pour le lier.</string>
+    <string name="auth_collision_sign_in_google">Cet e-mail est déjà enregistré. Connectez-vous d’abord avec Google, puis réessayez GitHub pour le lier.</string>
+    <string name="auth_email_failed">Impossible de continuer avec l\'e-mail. Réessayez.</string>
+    <string name="auth_email_local">Connecté localement. Vos tâches restent sur cet appareil.</string>
+    <string name="auth_error_app_not_authorized">Cette application n’est pas autorisée à utiliser Firebase. Enregistrez le nom du paquetage et l’empreinte SHA dans la console Firebase.</string>
+    <string name="auth_error_email">Saisissez une adresse e-mail valide</string>
+    <string name="auth_error_email_in_use">Cette adresse e-mail est déjà enregistrée. Essayez de vous connecter.</string>
+    <string name="auth_error_invalid_api_key">La configuration Firebase n’est pas valide. Vérifiez les restrictions de la clé API et l’empreinte SHA dans la console Firebase, puis réessayez.</string>
+    <string name="auth_error_mismatch">Les mots de passe ne correspondent pas</string>
+    <string name="auth_error_network">Aucune connexion Internet. Réessayez.</string>
+    <string name="auth_error_password">Le mot de passe doit contenir au moins 6 caractères</string>
+    <string name="auth_error_provider_disabled">La connexion par e-mail n’est pas activée.</string>
+    <string name="auth_error_too_many_requests">Trop de tentatives. Patientez un instant et réessayez.</string>
+    <string name="auth_error_user_disabled">Ce compte a été désactivé.</string>
+    <string name="auth_error_user_not_found">Aucun compte ne correspond à cette adresse e-mail. Inscrivez-vous.</string>
+    <string name="auth_error_weak_password">Le mot de passe est trop faible. Utilisez au moins 6 caractères.</string>
+    <string name="auth_error_wrong_password">Mot de passe incorrect. Réessayez.</string>
+    <string name="auth_github_failed">Impossible d\'ouvrir une session avec GitHub. Réessayez.</string>
+    <string name="auth_google_failed">Impossible d\'ouvrir une session avec Google. Réessayez.</string>
+    <string name="auth_google_no_account">Aucun compte Google n’est disponible sur cet appareil. Ajoutez-en un dans Paramètres \u2192 Comptes, puis réessayez.</string>
+    <string name="auth_google_reauth_failed">Échec de la connexion Google. Enregistrez le SHA-1 et l\'ID client Web de cette application dans Google Cloud, puis réessayez.</string>
+    <string name="auth_hide_password">Masquer le mot de passe</string>
+    <string name="auth_link_failed">Impossible d\'associer le compte. Réessayez.</string>
+    <string name="auth_link_text_generic">Cet e-mail est déjà enregistré avec une autre méthode de connexion. Connectez-vous d’abord avec cette méthode, puis TugasKu liera ce compte automatiquement.</string>
+    <string name="auth_linked_github">GitHub est maintenant associé à ce compte.</string>
+    <string name="auth_linked_google">Google est maintenant associé à ce compte.</string>
+    <string name="auth_no_browser">Aucun navigateur n’est disponible sur cet appareil. Installez un navigateur ou Android System WebView, puis réessayez.</string>
+    <string name="auth_show_password">Afficher le mot de passe</string>
+    <string name="auth_social_not_ready">La connexion avec Google et GitHub n’est pas encore configurée</string>
+    <string name="auth_unlink_failed">Impossible d\'dissocier le compte. Réessayez.</string>
+    <string name="auth_unlink_last">Vous avez besoin d’au moins une méthode de connexion. Associez-en une autre d’abord.</string>
+    <string name="auth_unlinked_github">GitHub n’est plus associé.</string>
+    <string name="auth_unlinked_google">Google n’est plus associé.</string>
+    <string name="cal_legend_busy">Semaine chargée (%d+)</string>
+    <string name="cal_legend_very_busy">Semaine très chargée (%d+)</string>
+    <string name="cd_color_option">Couleur %1$d</string>
+    <string name="cd_file">Fichier joint</string>
+    <string name="cd_photo">Photo jointe</string>
+    <string name="cd_repeat_weekly">Répète chaque semaine</string>
+    <string name="chip_archive_trash">Archives et corbeille</string>
+    <string name="chip_by_subject">Par matière</string>
+    <string name="dialog_empty_title">Vider la corbeille ?</string>
+    <string name="dialog_forever_text">L\'élément \"%s\" ne pourra pas être récupéré.</string>
+    <string name="dialog_forever_title">Supprimer définitivement ?</string>
+    <string name="dialog_trash_text">\"%1$s\" sera déplacée dans la corbeille et supprimée définitivement après %2$d jours.</string>
+    <string name="digest_channel_desc">Résumé matinal des tâches d\'aujourd’hui</string>
+    <string name="digest_channel_name">Résumé quotidien</string>
+    <string name="digest_more">+%d de plus</string>
+    <string name="digest_overdue">%d en retard</string>
+    <string name="digest_setting_desc">Une notification matinale avec les tâches d\'aujourd’hui. Pas d’envoi si rien n’est à faire.</string>
+    <string name="discard">Abandonner</string>
+    <string name="duration_15m">15 min</string>
+    <string name="duration_1h">1 heure</string>
+    <string name="duration_30m">30 min</string>
+    <string name="duration_3h">3 heures</string>
+    <string name="editor_group_heading">Tâche de groupe</string>
+    <string name="editor_member_hint">Ajouter un membre</string>
+    <string name="editor_priority_heading">Priorité</string>
+    <string name="editor_split_note">Répartition de la tâche (p. ex. Andi : chapitre 2)</string>
+    <string name="editor_subject_color">Couleur de la matière</string>
+    <string name="editor_subtask_hint">Ajouter une sous-tâche</string>
+    <string name="editor_subtasks_heading">Sous-tâches</string>
+    <string name="editor_tag_hint">Ajouter une étiquette (p. ex. examen)</string>
+    <string name="editor_tags_heading">Étiquettes</string>
+    <string name="empty_confirm">Vider</string>
+    <string name="empty_cta_first_task">Créez votre première tâche</string>
+    <string name="empty_urgent">Aucune tâche urgente</string>
+    <string name="file_not_found">Fichier introuvable</string>
+    <string name="file_open_error">Impossible d’ouvrir le fichier</string>
+    <string name="file_open_no_app">Aucune application trouvée pour ouvrir ce fichier</string>
+    <string name="font_default">Par défaut</string>
+    <string name="hero_mark_done">Marquer comme terminée</string>
+    <string name="hero_next_task">Tâche la plus proche</string>
+    <string name="hero_progress_count">%1$d sur %2$d terminées</string>
+    <string name="hero_progress_title">7 prochains jours</string>
+    <string name="home_greeting">Bon retour</string>
+    <string name="home_greeting_afternoon">Bon après-midi</string>
+    <string name="home_greeting_evening">Bonsoir</string>
+    <string name="home_greeting_morning">Bonjour</string>
+    <string name="home_greeting_night">Bonne nuit</string>
+    <string name="link_open_error">Aucune application ne peut ouvrir ce lien</string>
+    <string name="nav_archive">Archives</string>
+    <string name="nav_tasks">Tâches</string>
+    <string name="nh_clear_confirm">Effacer</string>
+    <string name="nh_clear_text">L\'historique des notifications sera supprimé. Vos tâches ne seront pas affectées.</string>
+    <string name="nh_clear_title">Effacer l’historique ?</string>
+    <string name="nh_empty">Aucune notification pour l’instant. Les rappels d’échéance et les mises à jour apparaîtront ici.</string>
+    <string name="nh_empty_filter">Rien dans ce filtre.</string>
+    <string name="nh_filter_deadline">Échéances</string>
+    <string name="nh_filter_pending">Non terminées</string>
+    <string name="nh_filter_update">Mises à jour</string>
+    <string name="nh_remove">Supprimer</string>
+    <string name="nh_status_done">Terminée</string>
+    <string name="nh_status_gone">Tâche supprimée</string>
+    <string name="nh_status_pending">Pas encore terminée</string>
+    <string name="nh_update_message">La version %1$s est prête. Appuyez pour installer.</string>
+    <string name="nh_update_title">Mise à jour disponible</string>
+    <string name="notif_action_done">Terminé</string>
+    <string name="notif_action_snooze">Reporter de %1$s</string>
+    <string name="notif_channel_desc">Notifications de rappel pour les échéances des tâches</string>
+    <string name="notif_channel_name">Rappels de tâches</string>
+    <string name="notif_channel_update_desc">Notifications lorsqu’une nouvelle version de TugasKu est disponible</string>
+    <string name="notif_channel_update_name">Mises à jour de l’application</string>
+    <string name="notif_deadline">Échéance : %1$s</string>
+    <string name="notification_permission_allow">Autoriser</string>
+    <string name="notification_permission_later">Plus tard</string>
+    <string name="notification_permission_message">TugasKu utilise les notifications pour afficher les rappels de tâches et votre résumé quotidien. Vous pouvez modifier ce réglage plus tard dans les Paramètres.</string>
+    <string name="notification_permission_title">Autoriser les notifications ?</string>
+    <string name="permission_camera_denied">L’autorisation de la caméra est nécessaire pour prendre une photo.</string>
+    <string name="permission_camera_desc">Optionnel. Utilisée uniquement si vous prenez une photo de profil avec la caméra.</string>
+    <string name="permission_camera_title">Autorisation caméra</string>
+    <string name="permission_media_system_picker">Sélecteur système, sans autorisation</string>
+    <string name="permission_media_title">Photos et médias</string>
+    <string name="permission_open_settings">Ouvrir les paramètres</string>
+    <string name="permission_status_allowed">Autorisé</string>
+    <string name="permission_status_denied">Non autorisé</string>
+    <string name="priority_high">Haute</string>
+    <string name="priority_low">Basse</string>
+    <string name="priority_medium">Moyenne</string>
+    <string name="profile_photo_pick_gallery">Choisir dans la galerie</string>
+    <string name="profile_photo_source_title">Photo de profil</string>
+    <string name="profile_photo_take_camera">Prendre une photo</string>
+    <string name="rel_due_now">À rendre maintenant</string>
+    <string name="remind_1d">1 jour avant</string>
+    <string name="remind_1h">1 heure avant</string>
+    <string name="remind_3d">3 jours avant</string>
+    <string name="remind_3h">3 heures avant</string>
+    <string name="remind_custom">Personnalisé</string>
+    <string name="remind_custom_amount_label">Durée</string>
+    <string name="remind_custom_edit_title">Modifier le rappel</string>
+    <string name="remind_custom_err_after_deadline">Le rappel doit avoir lieu avant l’échéance</string>
+    <string name="remind_custom_err_positive">Saisissez un nombre supérieur à 0</string>
+    <string name="remind_custom_preview">Le rappel sonnera :\n%s</string>
+    <string name="remind_custom_tab_exact">Heure précise</string>
+    <string name="remind_custom_tab_relative">Avant l’échéance</string>
+    <string name="remind_custom_title">Rappel personnalisé</string>
+    <string name="remind_custom_warn_past">Cette heure de rappel est déjà passée</string>
+    <string name="remind_fmt_days">%d jour avant</string>
+    <string name="remind_fmt_days_hours">%1$d jour %2$d h avant</string>
+    <string name="remind_fmt_hours">%d h avant</string>
+    <string name="remind_fmt_hours_minutes">%1$d h %2$d min avant</string>
+    <string name="remind_fmt_minutes">%d min avant</string>
+    <string name="remind_fmt_weeks">%d sem. avant</string>
+    <string name="remind_on_time">À l’heure</string>
+    <string name="remind_unit_days">Jours</string>
+    <string name="remind_unit_hours">Heures</string>
+    <string name="remind_unit_minutes">Minutes</string>
+    <string name="remind_unit_weeks">Semaines</string>
+    <string name="restore_preview_confirm">Remplacer par la sauvegarde</string>
+    <string name="restore_preview_local">Actuellement sur cet appareil : %1$d tâches.</string>
+    <string name="restore_preview_policy">Règle de conflit : la sauvegarde remplace toutes les tâches et tous les paramètres de cet appareil. Les tâches locales ne sont pas fusionnées.</string>
+    <string name="restore_preview_text">La sauvegarde du %1$s (%2$s) contient %3$d tâches et %4$d pièces jointes.</string>
+    <string name="restore_preview_title">Aperçu de la sauvegarde</string>
+    <string name="restore_time_unknown">heure inconnue</string>
+    <string name="settings_account_github">Connecté avec GitHub</string>
+    <string name="settings_account_local">Compte local (aucune connexion associée)</string>
+    <string name="settings_account_providers">Vous pouvez vous connecter avec : %1$s</string>
+    <string name="settings_change_account_text">Vous serez invité à vous reconnecter avec un autre compte. Vos tâches et vos paramètres restent sur cet appareil.</string>
+    <string name="settings_default_reminders">Rappels par défaut pour les nouvelles tâches</string>
+    <string name="settings_default_reminders_desc">Présélectionnés lors de la création d’une tâche. Vous pouvez les modifier pour chaque tâche.</string>
+    <string name="settings_font">Police</string>
+    <string name="settings_font_desc">Choisissez un style de texte agréable à lire.</string>
+    <string name="settings_notification_permission">Autorisation de notifications</string>
+    <string name="settings_notification_permission_allowed">Autorisé</string>
+    <string name="settings_notification_permission_denied">Non autorisé</string>
+    <string name="settings_notification_permission_desc">Nécessaire pour afficher les rappels de tâches et le résumé quotidien sur votre appareil.</string>
+    <string name="settings_notification_permission_open">Ouvrir les paramètres</string>
+    <string name="settings_templates">Modèles de tâches</string>
+    <string name="share_add_file">Ajouter un fichier</string>
+    <string name="share_attachments">Pièces jointes :</string>
+    <string name="share_attachments_count">Pièces jointes (%d)</string>
+    <string name="share_chooser">Partager la tâche</string>
+    <string name="share_copied">Texte copié</string>
+    <string name="share_copy">Copier le texte</string>
+    <string name="share_deadline">Échéance : %s</string>
+    <string name="share_footer">— envoyé depuis TugasKu</string>
+    <string name="share_lecturer">Enseignant : %s</string>
+    <string name="share_members">Membres du groupe : %s</string>
+    <string name="share_missing_file">Pas sur l\'appareil</string>
+    <string name="share_no_attachments">Aucune pièce jointe</string>
+    <string name="share_note">Notes</string>
+    <string name="share_preview">Aperçu du message</string>
+    <string name="share_priority">Priorité : %s</string>
+    <string name="share_sheet_subtitle">Choisissez les fichiers à inclure</string>
+    <string name="share_split">Répartition de la tâche :</string>
+    <string name="share_subject">Matière : %s</string>
+    <string name="share_subtasks">Sous-tâches :</string>
+    <string name="share_tags">Étiquettes : %s</string>
+    <string name="share_upload">Importer</string>
+    <string name="sort_by_deadline">Tri : échéance</string>
+    <string name="sort_by_priority">Tri : priorité</string>
+    <string name="stat_done">Terminé</string>
+    <string name="stat_overdue">En retard</string>
+    <string name="stat_urgent">Urgent</string>
+    <string name="stats_empty">Ajoutez des tâches et vos statistiques apparaîtront ici</string>
+    <string name="stats_insight_idle">Aucune tâche ni validation cette semaine. Commencez par une petite tâche.</string>
+    <string name="stats_insight_title">Aperçu</string>
+    <string name="stats_insight_week">Cette semaine, vous avez terminé %1$d%% de vos tâches. Matière la plus active : %2$s.</string>
+    <string name="stats_on_time">À l’heure</string>
+    <string name="stats_ontime_detail">%1$d sur %2$d tâches terminées avant l’échéance</string>
+    <string name="stats_ontime_none">Aucune tâche terminée pour l’instant</string>
+    <string name="stats_ontime_title">Taux de ponctualité</string>
+    <string name="stats_subject_count">%1$d/%2$d</string>
+    <string name="stats_subject_hint">La partie pleine correspond aux tâches terminées</string>
+    <string name="stats_subject_title">Tâches par matière</string>
+    <string name="stats_this_week">Cette semaine : %1$d</string>
+    <string name="stats_title">Statistiques</string>
+    <string name="stats_week_cd">Semaine du %1$s : %2$d terminées</string>
+    <string name="stats_weekly_title">Tâches terminées par semaine</string>
+    <string name="subtask_progress">%1$d/%2$d</string>
+    <string name="swipe_delete">Supprimer</string>
+    <string name="swipe_done">Terminé</string>
+    <string name="swipe_reactivate">Réactiver</string>
+    <string name="template_delete_text">\"%1$s\" sera supprimé. Les tâches existantes ne sont pas affectées.</string>
+    <string name="template_delete_title">Supprimer le modèle ?</string>
+    <string name="template_name_label">Nom du modèle</string>
+    <string name="template_none">Aucun modèle pour l’instant. Ouvrez l’éditeur de tâche et appuyez sur \"Enregistrer comme modèle\".</string>
+    <string name="template_pick_title">Choisir un modèle</string>
+    <string name="template_save">Enregistrer comme modèle</string>
+    <string name="template_saved">Modèle enregistré</string>
+    <string name="template_use">Utiliser un modèle</string>
+    <string name="theme_color_amber">Jaune</string>
+    <string name="theme_color_blue">Bleu</string>
+    <string name="theme_color_brown">Marron</string>
+    <string name="theme_color_emerald">Émeraude</string>
+    <string name="theme_color_green">Vert</string>
+    <string name="theme_color_orange">Orange</string>
+    <string name="theme_color_pink">Rose</string>
+    <string name="theme_color_purple">Violet</string>
+    <string name="theme_color_red">Rouge</string>
+    <string name="theme_color_sky">Bleu ciel</string>
+    <string name="theme_color_slate">Ardoise</string>
+    <string name="theme_color_teal">Turquoise</string>
+    <string name="theme_color_violet">Violet foncé</string>
+    <string name="trash_deleted_ago">Supprimée %s</string>
+    <string name="trash_deleted_today">supprimée définitivement aujourd’hui</string>
+    <string name="trash_info">Les tâches dans la corbeille sont supprimées définitivement après %d jours.</string>
+    <string name="trash_tab">Corbeille (%d)</string>
+    <string name="trash_title">Corbeille</string>
+    <string name="update_downloading">Téléchargement de la mise à jour…</string>
+    <string name="update_failed">Échec du téléchargement. Vérifiez votre connexion et réessayez.</string>
+    <string name="update_message">La version %1$s est disponible (vous avez la %2$s).</string>
+    <string name="update_permission_hint">Autorisez l’installation depuis TugasKu, revenez ici, puis appuyez de nouveau sur Mettre à jour.</string>
+    <string name="view_options">Afficher</string>
+    <string name="welcome_hero_headline">Organisez vos tâches,\natteignez vos objectifs.</string>
+    <string name="welcome_sample_1">Rapport de laboratoire</string>
+    <string name="welcome_sample_2">Présentation de groupe</string>
+    <string name="welcome_sample_3">Interrogation du chapitre 4</string>
+    <string name="welcome_skip">Passer pour l’instant</string>
+    <string name="welcome_subject_1">Bases de données</string>
+    <string name="welcome_subject_2">Entrepreneuriat</string>
+    <string name="welcome_subject_3">Statistiques</string>
+    <string name="widget_description">Voyez vos tâches à venir sans ouvrir l’application.</string>
+    <string name="widget_preview_count">3 tâches</string>
+    <string name="widget_preview_info">Aujourd’hui • Étude</string>
+    <string name="widget_preview_title">Tâche d’exemple</string>
+    <string name="widget_upcoming">À venir</string>
+    <plurals name="active_tasks_count">
+        <item quantity="one">%d tâche active</item>
+        <item quantity="other">%d tâches actives</item>
+    </plurals>
+    <plurals name="ago_days">
+        <item quantity="one">Il y a %d jour</item>
+        <item quantity="other">Il y a %d jours</item>
+    </plurals>
+    <plurals name="ago_hours">
+        <item quantity="one">Il y a %d heure</item>
+        <item quantity="other">Il y a %d heures</item>
+    </plurals>
+    <plurals name="cal_month_active">
+        <item quantity="one">%d tâche active ce mois-ci</item>
+        <item quantity="other">%d tâches actives ce mois-ci</item>
+    </plurals>
+    <plurals name="days_count">
+        <item quantity="one">%d jour</item>
+        <item quantity="other">%d jours</item>
+    </plurals>
+    <plurals name="dialog_empty_text">
+        <item quantity="one">%d tâche sera supprimée définitivement : l\'action est irréversible.</item>
+        <item quantity="other">%d tâches seront supprimées définitivement : l\'action est irréversible.</item>
+    </plurals>
+    <plurals name="digest_due_today">
+        <item quantity="one">%d tâche à rendre aujourd’hui</item>
+        <item quantity="other">%d tâches à rendre aujourd’hui</item>
+    </plurals>
+    <plurals name="digest_due_tomorrow">
+        <item quantity="one">%d tâche à rendre demain</item>
+        <item quantity="other">%d tâches à rendre demain</item>
+    </plurals>
+    <plurals name="file_count">
+        <item quantity="one">%d fichier</item>
+        <item quantity="other">%d fichiers</item>
+    </plurals>
+    <plurals name="more_links">
+        <item quantity="one">+%d lien supplémentaire</item>
+        <item quantity="other">+%d liens supplémentaires</item>
+    </plurals>
+    <plurals name="photo_count">
+        <item quantity="one">%d photo</item>
+        <item quantity="other">%d photos</item>
+    </plurals>
+    <plurals name="rel_late_days">
+        <item quantity="one">En retard de %d jour</item>
+        <item quantity="other">En retard de %d jours</item>
+    </plurals>
+    <plurals name="rel_late_hours">
+        <item quantity="one">En retard de %d heure</item>
+        <item quantity="other">En retard de %d heures</item>
+    </plurals>
+    <plurals name="rel_late_minutes">
+        <item quantity="one">En retard de %d minute</item>
+        <item quantity="other">En retard de %d minutes</item>
+    </plurals>
+    <plurals name="rel_left_days">
+        <item quantity="one">%d jour restant</item>
+        <item quantity="other">%d jours restants</item>
+    </plurals>
+    <plurals name="rel_left_hours">
+        <item quantity="one">%d heure restante</item>
+        <item quantity="other">%d heures restantes</item>
+    </plurals>
+    <plurals name="rel_left_minutes">
+        <item quantity="one">%d minute restante</item>
+        <item quantity="other">%d minutes restantes</item>
+    </plurals>
+    <plurals name="stats_old_data">
+        <item quantity="one">%d tâche plus ancienne n’est pas comptée, car sa date de fin n’a pas été enregistrée</item>
+        <item quantity="other">%d tâches plus anciennes ne sont pas comptées, car leur date de fin n’a pas été enregistrée</item>
+    </plurals>
+    <plurals name="tasks_count">
+        <item quantity="one">%d tâche</item>
+        <item quantity="other">%d tâches</item>
+    </plurals>
+    <plurals name="template_subtasks">
+        <item quantity="one">%d sous-tâche</item>
+        <item quantity="other">%d sous-tâches</item>
+    </plurals>
+    <plurals name="trash_days_left">
+        <item quantity="one">%d jour restant</item>
+        <item quantity="other">%d jours restants</item>
+    </plurals>
+    <plurals name="widget_count">
+        <item quantity="one">%d actif</item>
+        <item quantity="other">%d actifs</item>
+    </plurals>
+    <string-array name="taglines">
+        <item>Organisez vos tâches, ne soyez plus jamais en retard</item>
+        <item>Une tâche terminée, un souci de moins</item>
+        <item>Commencez petit ; l’important est de commencer</item>
+        <item>Les échéances sont faciles quand on s’y prend tôt</item>
+        <item>Choisissez la tâche la plus importante aujourd’hui</item>
+        <item>Faites-le maintenant, détendez-vous après</item>
+        <item>Avancer lentement, c’est encore avancer. Continuez</item>
+        <item>Une courte pause, oui. Abandonner, non</item>
+        <item>Découpez les grandes tâches en petites étapes</item>
+        <item>Vous êtes arrivé jusqu’ici, continuez</item>
+        <item>Notez-le maintenant avant de l’oublier</item>
+        <item>Concentrez-vous 25 minutes, le reste suivra</item>
+        <item>Une liste de tâches ordonnée, un esprit calme</item>
+    </string-array>
+</resources>

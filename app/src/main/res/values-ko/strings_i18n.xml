@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_copyright">© 2026 Gewol (Didik Pribadi). 모든 권리 보유.</string>
+    <string name="about_email_subject">TugasKu 의견 보내기</string>
+    <string name="about_last_date">%1$s %2$s에 마지막으로 확인</string>
+    <string name="about_last_today">오늘 %s에 마지막으로 확인</string>
+    <string name="about_last_yesterday">어제 %s에 마지막으로 확인</string>
+    <string name="about_open_instagram">Instagram 열기</string>
+    <string name="about_open_tiktok">TikTok 열기</string>
+    <string name="about_open_youtube">YouTube 열기</string>
+    <string name="about_release_show_less">간단히 보기</string>
+    <string name="about_release_show_more">변경 사항 %d개 더 보기</string>
+    <string name="about_report_hint">문제를 설명해 주세요 (무엇을 했고 어떤 일이 생겼는지):</string>
+    <string name="about_report_subject">TugasKu 문제 신고 (v%s)</string>
+    <string name="ago_just_now">방금 전</string>
+    <string name="ai_chat_greeting">안녕하세요! 학습 질문에 답하고, 내용을 설명하고, 연습 문제를 만들고, 할 일이나 마감 기한을 계획하는 데 도와드릴게요.</string>
+    <string name="ai_chat_make_task">채팅으로 할 일 만들기</string>
+    <string name="ai_chat_new">새 채팅</string>
+    <string name="ai_chat_open">AI 어시스턴트에게 물어보기</string>
+    <string name="ai_chat_placeholder">TugasKu에 무엇이든 물어보세요...</string>
+    <string name="ai_chat_send">보내기</string>
+    <string name="ai_chat_suggest_answer">시험 문제를 푸는 걸 도와줘</string>
+    <string name="ai_chat_suggest_deadline">마감 기한 요약해줘</string>
+    <string name="ai_chat_suggest_explain">수업 내용을 설명해줘</string>
+    <string name="ai_chat_suggest_plan">공부 계획을 세워줘</string>
+    <string name="ai_chat_suggest_quiz">연습 문제를 만들어줘</string>
+    <string name="ai_chat_suggest_task">메모로 할 일 만들기</string>
+    <string name="ai_chat_thinking">생각 중...</string>
+    <string name="ai_chat_title">AI 어시스턴트</string>
+    <string name="ai_deadline_unset">설정되지 않음</string>
+    <string name="ai_error_input_limit">텍스트가 너무 깁니다. 최대 8,000자입니다.</string>
+    <string name="ai_file_size_label">크기: %1$s</string>
+    <string name="ai_input_counter">%1$d / %2$d자</string>
+    <string name="ai_retry">다시 시도</string>
+    <string name="ai_size_unknown">알 수 없음</string>
+    <string name="ai_validation_deadline_past">마감 기한이 지났습니다. 미래 시각을 선택하세요.</string>
+    <string name="ai_validation_note_long">메모가 너무 깁니다(최대 2,000자).</string>
+    <string name="ai_validation_title_long">제목이 너무 깁니다(최대 120자).</string>
+    <string name="ai_validation_title_required">작업 제목은 필수입니다.</string>
+    <string name="archive_done">완료</string>
+    <string name="archive_done_ago">%s에 완료</string>
+    <string name="archive_info">완료한 할 일은 %d일 뒤에 자동으로 보관돼요.</string>
+    <string name="archive_info_never">완료한 할 일을 자동으로 보관하지 않아요.</string>
+    <string name="archive_tab">보관함 (%d)</string>
+    <string name="auth_busy">로그인 중이에요. 잠시만 기다려 주세요...</string>
+    <string name="auth_collision_sign_in_email">이 이메일은 이미 등록되어 있습니다. 먼저 이메일과 비밀번호로 로그인한 다음 GitHub를 다시 연결해 보세요.</string>
+    <string name="auth_collision_sign_in_google">이 이메일은 이미 등록되어 있습니다. 먼저 Google로 로그인한 다음 GitHub를 다시 연결해 보세요.</string>
+    <string name="auth_email_failed">이메일로 계속하지 못\'었어요. 다시 시도해 주세요.</string>
+    <string name="auth_email_local">기기에 로그인했어요. 할 일은 이 기기에만 저장돼요.</string>
+    <string name="auth_error_app_not_authorized">이 앱은 Firebase를 사용할 권한이 없어요. Firebase Console에 패키지 이름과 SHA 지문을 등록해 주세요.</string>
+    <string name="auth_error_email">올바른 이메일 주소를 입력해 주세요</string>
+    <string name="auth_error_email_in_use">이미 등록된 이메일이에요. 로그인해 보세요.</string>
+    <string name="auth_error_invalid_api_key">Firebase 설정이 올바르지 않아요. Firebase Console에서 API key 제한과 SHA 지문을 확인한 뒤 다시 시도해 주세요.</string>
+    <string name="auth_error_mismatch">비밀번호가 일치하지 않아요</string>
+    <string name="auth_error_network">인터넷에 연결되어 있지 않아요. 다시 시도해 주세요.</string>
+    <string name="auth_error_password">비밀번호는 6자 이상이어야 해요</string>
+    <string name="auth_error_provider_disabled">이메일 로그인이 활성화되지 않았어요.</string>
+    <string name="auth_error_too_many_requests">시도 횟수가 너무 많아요. 잠시 후 다시 시도해 주세요.</string>
+    <string name="auth_error_user_disabled">이 계정은 사용할 수 없어요.</string>
+    <string name="auth_error_user_not_found">이 이메일로 가입된 계정이 없어요. 회원가입해 주세요.</string>
+    <string name="auth_error_weak_password">비밀번호가 너무 약해요. 6자 이상으로 만들어 주세요.</string>
+    <string name="auth_error_wrong_password">비밀번호가 틀렸어요. 다시 시도해 주세요.</string>
+    <string name="auth_github_failed">GitHub로 로그인하지 못\'었어요. 다시 시도해 주세요.</string>
+    <string name="auth_google_failed">Google로 로그인하지 못\'었어요. 다시 시도해 주세요.</string>
+    <string name="auth_google_no_account">이 기기에 Google 계정이 없어요. 설정 \u2192 계정에서 추가한 뒤 다시 시도해 주세요.</string>
+    <string name="auth_google_reauth_failed">Google 로그인에 실패했어요. Google Cloud에 이 앱\'s SHA-1과 Web client ID를 등록한 뒤 다시 시도해 주세요.</string>
+    <string name="auth_hide_password">비밀번호 숨기기</string>
+    <string name="auth_link_failed">계정을 연결하지 못\'었어요. 다시 시도해 주세요.</string>
+    <string name="auth_link_text_generic">이 이메일은 다른 로그인 방법으로 이미 등록되어 있습니다. 먼저 해당 방법으로 로그인하면 TugasKu가 이 계정을 자동으로 연결합니다.</string>
+    <string name="auth_linked_github">이 계정에 GitHub가 연결됐어요.</string>
+    <string name="auth_linked_google">이 계정에 Google이 연결됐어요.</string>
+    <string name="auth_no_browser">이 기기에서 사용할 수 있는 브라우저가 없어요. 브라우저나 Android System WebView를 설치한 뒤 다시 시도해 주세요.</string>
+    <string name="auth_show_password">비밀번호 표시</string>
+    <string name="auth_social_not_ready">Google과 GitHub 로그인이 아직 준비되지 않았어요</string>
+    <string name="auth_unlink_failed">계정 연결을 해제하지 못\'었어요. 다시 시도해 주세요.</string>
+    <string name="auth_unlink_last">로그인 수단이 하나는 필요해요. 다른 수단을 먼저 연결해 주세요.</string>
+    <string name="auth_unlinked_github">GitHub 연결이 해제됐어요.</string>
+    <string name="auth_unlinked_google">Google 연결이 해제됐어요.</string>
+    <string name="cal_legend_busy">할 일 많은 주 (%d+)</string>
+    <string name="cal_legend_very_busy">매우 바쁜 주 (%d+)</string>
+    <string name="cd_color_option">색상 %1$d</string>
+    <string name="cd_file">첨부된 파일</string>
+    <string name="cd_photo">첨부된 사진</string>
+    <string name="cd_repeat_weekly">매주 반복</string>
+    <string name="chip_archive_trash">보관함 · 휴지통</string>
+    <string name="chip_by_subject">과목별로</string>
+    <string name="dialog_empty_title">휴지통을 비울까요?</string>
+    <string name="dialog_forever_text">\"%s\"은 복구할 수 없\'어요.</string>
+    <string name="dialog_forever_title">영구 삭제할까요?</string>
+    <string name="dialog_trash_text">\"%1$s\"이 휴지통으로 이동하고 %2$d일 뒤에 영구 삭제돼요.</string>
+    <string name="digest_channel_desc">오늘\'s 할 일 아침 요약</string>
+    <string name="digest_channel_name">매일 요약</string>
+    <string name="digest_more">+%d건 더</string>
+    <string name="digest_overdue">기한 초과 %d건</string>
+    <string name="digest_setting_desc">오늘\'s 할 일을 아침에 알려드려요. 마감인 할 일이 없으면 보내지 않아요.</string>
+    <string name="discard">버리기</string>
+    <string name="duration_15m">15분</string>
+    <string name="duration_1h">1시간</string>
+    <string name="duration_30m">30분</string>
+    <string name="duration_3h">3시간</string>
+    <string name="editor_group_heading">그룹 할 일</string>
+    <string name="editor_member_hint">멤버 추가</string>
+    <string name="editor_priority_heading">우선순위</string>
+    <string name="editor_split_note">할 일 나누기 (예: Andi: 2장)</string>
+    <string name="editor_subject_color">과목 색상</string>
+    <string name="editor_subtask_hint">하위 할 일 추가</string>
+    <string name="editor_subtasks_heading">하위 할 일</string>
+    <string name="editor_tag_hint">태그 추가 (예: 시험)</string>
+    <string name="editor_tags_heading">태그</string>
+    <string name="empty_confirm">비우기</string>
+    <string name="empty_cta_first_task">첫 작업 만들기</string>
+    <string name="empty_urgent">긴급한 작업이 없습니다</string>
+    <string name="file_not_found">파일을 찾을 수 없어요</string>
+    <string name="file_open_error">파일을 열지 못했어요</string>
+    <string name="file_open_no_app">이 파일을 열 수 있는 앱을 찾지 못했어요</string>
+    <string name="font_default">기본값</string>
+    <string name="hero_mark_done">완료로 표시</string>
+    <string name="hero_next_task">가장 가까운 작업</string>
+    <string name="hero_progress_count">%1$d / %2$d 완료</string>
+    <string name="hero_progress_title">향후 7일</string>
+    <string name="home_greeting">다시 오신 것을 환영합니다</string>
+    <string name="home_greeting_afternoon">좋은 오후입니다</string>
+    <string name="home_greeting_evening">좋은 저녁입니다</string>
+    <string name="home_greeting_morning">좋은 아침입니다</string>
+    <string name="home_greeting_night">안녕히 주무세요</string>
+    <string name="link_open_error">이 링크를 열 수 있는 앱이 없어요</string>
+    <string name="nav_archive">보관함</string>
+    <string name="nav_tasks">작업</string>
+    <string name="nh_clear_confirm">지우기</string>
+    <string name="nh_clear_text">모든 알림 기록이 삭제돼요. 할 일에는 영향\'이 없어요.</string>
+    <string name="nh_clear_title">기록을 지울까요?</string>
+    <string name="nh_empty">아직 알림이 없어요. 마감 알림과 앱 업데이트가 여기에 표시돼요.</string>
+    <string name="nh_empty_filter">이 필터에는 알림이 없어요.</string>
+    <string name="nh_filter_deadline">마감</string>
+    <string name="nh_filter_pending">미완료</string>
+    <string name="nh_filter_update">업데이트</string>
+    <string name="nh_remove">삭제</string>
+    <string name="nh_status_done">완료</string>
+    <string name="nh_status_gone">할 일 삭제됨</string>
+    <string name="nh_status_pending">아직 안 했어요</string>
+    <string name="nh_update_message">%1$s 버전이 준비됐어요. 눌러서 업데이트하세요.</string>
+    <string name="nh_update_title">업데이트 가능</string>
+    <string name="notif_action_done">완료</string>
+    <string name="notif_action_snooze">%1$s 뒤에 다시 알림</string>
+    <string name="notif_channel_desc">할 일 마감 알림</string>
+    <string name="notif_channel_name">할 일 알림</string>
+    <string name="notif_channel_update_desc">TugasKu 새 버전이 나왔을 때 알림</string>
+    <string name="notif_channel_update_name">앱 업데이트</string>
+    <string name="notif_deadline">마감: %1$s</string>
+    <string name="notification_permission_allow">허용</string>
+    <string name="notification_permission_later">나중에</string>
+    <string name="notification_permission_message">TugasKu는 작업 알림과 일일 요약을 표시하기 위해 알림을 사용합니다. 나중에 설정에서 변경할 수 있습니다.</string>
+    <string name="notification_permission_title">알림을 허용할까요?</string>
+    <string name="permission_camera_denied">사진을 찍으려면 카메라 권한이 필요합니다.</string>
+    <string name="permission_camera_desc">선택 사항. 카메라로 프로필 사진을 찍을 때만 사용됩니다.</string>
+    <string name="permission_camera_title">카메라 권한</string>
+    <string name="permission_media_system_picker">시스템 선택기, 권한 필요 없음</string>
+    <string name="permission_media_title">사진 및 미디어</string>
+    <string name="permission_open_settings">설정 열기</string>
+    <string name="permission_status_allowed">허용됨</string>
+    <string name="permission_status_denied">허용 안 됨</string>
+    <string name="priority_high">높음</string>
+    <string name="priority_low">낮음</string>
+    <string name="priority_medium">보통</string>
+    <string name="profile_photo_pick_gallery">갤러리에서 선택</string>
+    <string name="profile_photo_source_title">프로필 사진</string>
+    <string name="profile_photo_take_camera">사진 찍기</string>
+    <string name="rel_due_now">지금 마감</string>
+    <string name="remind_1d">1일 전</string>
+    <string name="remind_1h">1시간 전</string>
+    <string name="remind_3d">3일 전</string>
+    <string name="remind_3h">3시간 전</string>
+    <string name="remind_custom">직접 설정</string>
+    <string name="remind_custom_amount_label">기간</string>
+    <string name="remind_custom_edit_title">알림 수정</string>
+    <string name="remind_custom_err_after_deadline">알림은 마감 전으로 설정해야 해요</string>
+    <string name="remind_custom_err_positive">0보다 큰 숫자를 입력해 주세요</string>
+    <string name="remind_custom_preview">알림이 울려요:\n%s</string>
+    <string name="remind_custom_tab_exact">특정 시각</string>
+    <string name="remind_custom_tab_relative">마감 전에</string>
+    <string name="remind_custom_title">직접 설정한 알림</string>
+    <string name="remind_custom_warn_past">이 알림 시각은 이미 지났어요</string>
+    <string name="remind_fmt_days">%d일 전</string>
+    <string name="remind_fmt_days_hours">%1$d일 %2$d시간 전</string>
+    <string name="remind_fmt_hours">%d시간 전</string>
+    <string name="remind_fmt_hours_minutes">%1$d시간 %2$d분 전</string>
+    <string name="remind_fmt_minutes">%d분 전</string>
+    <string name="remind_fmt_weeks">%d주 전</string>
+    <string name="remind_on_time">마감 시각에</string>
+    <string name="remind_unit_days">일</string>
+    <string name="remind_unit_hours">시간</string>
+    <string name="remind_unit_minutes">분</string>
+    <string name="remind_unit_weeks">주</string>
+    <string name="restore_preview_confirm">백업으로 교체</string>
+    <string name="restore_preview_local">현재 이 기기에는 작업 %1$d개가 있습니다.</string>
+    <string name="restore_preview_policy">충돌 정책: 백업이 이 기기의 모든 작업과 설정을 교체합니다. 로컬 작업은 병합되지 않습니다.</string>
+    <string name="restore_preview_text">%1$s(%2$s) 백업에 작업 %3$d개와 첨부파일 %4$d개가 들어 있습니다.</string>
+    <string name="restore_preview_title">백업 미리보기</string>
+    <string name="restore_time_unknown">시간 알 수 없음</string>
+    <string name="settings_account_github">GitHub로 로그인됨</string>
+    <string name="settings_account_local">기기 계정 (연결된 로그인 없음)</string>
+    <string name="settings_account_providers">로그인 가능한 수단: %1$s</string>
+    <string name="settings_change_account_text">다른 계정으로 다시 로그인하라는 안내가 나타나요. 할 일과 설정은 이 기기에 그대로 남아요.</string>
+    <string name="settings_default_reminders">새 할 일의 기본 알림</string>
+    <string name="settings_default_reminders_desc">할 일을 만들 때 미리 선택돼요. 할 일마다 따로 바꿀 수 있어요.</string>
+    <string name="settings_font">글꼴</string>
+    <string name="settings_font_desc">읽기 편한 글꼴을 선택하세요.</string>
+    <string name="settings_notification_permission">알림 권한</string>
+    <string name="settings_notification_permission_allowed">허용됨</string>
+    <string name="settings_notification_permission_denied">허용되지 않음</string>
+    <string name="settings_notification_permission_desc">작업 알림과 일일 요약이 기기에 표시되도록 하려면 필요합니다.</string>
+    <string name="settings_notification_permission_open">설정 열기</string>
+    <string name="settings_templates">할 일 템플릿</string>
+    <string name="share_add_file">파일 추가</string>
+    <string name="share_attachments">첨부 파일:</string>
+    <string name="share_attachments_count">첨부 파일 (%d)</string>
+    <string name="share_chooser">할 일 공유</string>
+    <string name="share_copied">텍스트를 복사했습니다</string>
+    <string name="share_copy">텍스트 복사</string>
+    <string name="share_deadline">마감: %s</string>
+    <string name="share_footer">— TugasKu에서 보냈어요</string>
+    <string name="share_lecturer">교수: %s</string>
+    <string name="share_members">그룹 멤버: %s</string>
+    <string name="share_missing_file">기기에 없음</string>
+    <string name="share_no_attachments">첨부 파일 없음</string>
+    <string name="share_note">메모</string>
+    <string name="share_preview">메시지 미리보기</string>
+    <string name="share_priority">우선순위: %s</string>
+    <string name="share_sheet_subtitle">포함할 파일을 선택하세요</string>
+    <string name="share_split">할 일 나누기:</string>
+    <string name="share_subject">과목: %s</string>
+    <string name="share_subtasks">하위 할 일:</string>
+    <string name="share_tags">태그: %s</string>
+    <string name="share_upload">업로드</string>
+    <string name="sort_by_deadline">정렬: 마감일</string>
+    <string name="sort_by_priority">정렬: 우선순위</string>
+    <string name="stat_done">완료</string>
+    <string name="stat_overdue">기한 초과</string>
+    <string name="stat_urgent">긴급</string>
+    <string name="stats_empty">할 일을 추가하면 통계가 여기에 표시돼요</string>
+    <string name="stats_insight_idle">이번 주에는 아직 작업이나 완료가 없습니다. 작은 작업부터 시작하세요.</string>
+    <string name="stats_insight_title">인사이트</string>
+    <string name="stats_insight_week">이번 주 작업의 %1$d%%를 완료했습니다. 가장 활발한 과목: %2$s</string>
+    <string name="stats_on_time">제때 완료</string>
+    <string name="stats_ontime_detail">%1$d / %2$d개를 마감 전에 완료했어요</string>
+    <string name="stats_ontime_none">아직 완료한 할 일이 없어요</string>
+    <string name="stats_ontime_title">제때 완료율</string>
+    <string name="stats_subject_count">%1$d/%2$d</string>
+    <string name="stats_subject_hint">채워진 부분이 완료한 할 일이에요</string>
+    <string name="stats_subject_title">과목별 할 일</string>
+    <string name="stats_this_week">이번 주: %1$d</string>
+    <string name="stats_title">통계</string>
+    <string name="stats_week_cd">%1$s 주: %2$d건 완료</string>
+    <string name="stats_weekly_title">주별 완료 수</string>
+    <string name="subtask_progress">%1$d/%2$d</string>
+    <string name="swipe_delete">삭제</string>
+    <string name="swipe_done">완료</string>
+    <string name="swipe_reactivate">다시 활성화</string>
+    <string name="template_delete_text">\"%1$s\"이 삭제돼요. 기존 할 일은 영향받지 않아요.</string>
+    <string name="template_delete_title">템플릿을 삭제할까요?</string>
+    <string name="template_name_label">템플릿 이름</string>
+    <string name="template_none">아직 템플릿이 없어요. 할 일 편집기에서 \"템플릿으로 저장\"을 눌러보세요.</string>
+    <string name="template_pick_title">템플릿 선택</string>
+    <string name="template_save">템플릿으로 저장</string>
+    <string name="template_saved">템플릿을 저장했어요</string>
+    <string name="template_use">템플릿 사용</string>
+    <string name="theme_color_amber">노란색</string>
+    <string name="theme_color_blue">파란색</string>
+    <string name="theme_color_brown">갈색</string>
+    <string name="theme_color_emerald">에메랄드</string>
+    <string name="theme_color_green">초록색</string>
+    <string name="theme_color_orange">주황색</string>
+    <string name="theme_color_pink">분홍색</string>
+    <string name="theme_color_purple">보라색</string>
+    <string name="theme_color_red">빨간색</string>
+    <string name="theme_color_sky">하늘색</string>
+    <string name="theme_color_slate">슬레이트색</string>
+    <string name="theme_color_teal">청록색</string>
+    <string name="theme_color_violet">자주색</string>
+    <string name="trash_deleted_ago">%s에 삭제</string>
+    <string name="trash_deleted_today">오늘 영구 삭제됨</string>
+    <string name="trash_info">휴지통의 할 일은 %d일 뒤에 영구 삭제돼요.</string>
+    <string name="trash_tab">휴지통 (%d)</string>
+    <string name="trash_title">휴지통</string>
+    <string name="update_downloading">업데이트 다운로드 중…</string>
+    <string name="update_failed">다운로드에 실패했어요. 연결을 확인하고 다시 시도해 주세요.</string>
+    <string name="update_message">%1$s 버전을 사용할 수 있어요 (현재 %2$s).</string>
+    <string name="update_permission_hint">TugasKu의 설치 권한을 허용한 뒤 돌아가서 업데이트를 다시 눌러주세요.</string>
+    <string name="view_options">보기</string>
+    <string name="welcome_hero_headline">할 일을 정리하고,\n목표를 이루세요.</string>
+    <string name="welcome_sample_1">실험 보고서</string>
+    <string name="welcome_sample_2">그룹 발표</string>
+    <string name="welcome_sample_3">4장 퀴즈</string>
+    <string name="welcome_skip">지금은 건너뛰기</string>
+    <string name="welcome_subject_1">데이터베이스</string>
+    <string name="welcome_subject_2">창업</string>
+    <string name="welcome_subject_3">통계</string>
+    <string name="widget_description">앱을 열지 않고도 다가오는 작업을 확인하세요.</string>
+    <string name="widget_preview_count">작업 3개</string>
+    <string name="widget_preview_info">오늘 • 공부</string>
+    <string name="widget_preview_title">예시 작업</string>
+    <string name="widget_upcoming">다음</string>
+    <plurals name="active_tasks_count">
+        <item quantity="one">진행 중인 할 일 %d개</item>
+        <item quantity="other">진행 중인 할 일 %d개</item>
+    </plurals>
+    <plurals name="ago_days">
+        <item quantity="one">%d일 전</item>
+        <item quantity="other">%d일 전</item>
+    </plurals>
+    <plurals name="ago_hours">
+        <item quantity="one">%d시간 전</item>
+        <item quantity="other">%d시간 전</item>
+    </plurals>
+    <plurals name="cal_month_active">
+        <item quantity="one">이번 달 진행 중인 할 일 %d개</item>
+        <item quantity="other">이번 달 진행 중인 할 일 %d개</item>
+    </plurals>
+    <plurals name="days_count">
+        <item quantity="one">%d일</item>
+        <item quantity="other">%d일</item>
+    </plurals>
+    <plurals name="dialog_empty_text">
+        <item quantity="one">할 일 %d개가 영구 삭제되어 복구할 수 없\'어요.</item>
+        <item quantity="other">할 일 %d개가 영구 삭제되어 복구할 수 없\'어요.</item>
+    </plurals>
+    <plurals name="digest_due_today">
+        <item quantity="one">오늘 마감인 할 일 %d개</item>
+        <item quantity="other">오늘 마감인 할 일 %d개</item>
+    </plurals>
+    <plurals name="digest_due_tomorrow">
+        <item quantity="one">내일 마감인 작업 %d개</item>
+        <item quantity="other">내일 마감인 작업 %d개</item>
+    </plurals>
+    <plurals name="file_count">
+        <item quantity="one">파일 %d개</item>
+        <item quantity="other">파일 %d개</item>
+    </plurals>
+    <plurals name="more_links">
+        <item quantity="one">+%d개 링크 더</item>
+        <item quantity="other">+%d개 링크 더</item>
+    </plurals>
+    <plurals name="photo_count">
+        <item quantity="one">사진 %d장</item>
+        <item quantity="other">사진 %d장</item>
+    </plurals>
+    <plurals name="rel_late_days">
+        <item quantity="one">%d일 기한 초과</item>
+        <item quantity="other">%d일 기한 초과</item>
+    </plurals>
+    <plurals name="rel_late_hours">
+        <item quantity="one">%d시간 기한 초과</item>
+        <item quantity="other">%d시간 기한 초과</item>
+    </plurals>
+    <plurals name="rel_late_minutes">
+        <item quantity="one">%d분 기한 초과</item>
+        <item quantity="other">%d분 기한 초과</item>
+    </plurals>
+    <plurals name="rel_left_days">
+        <item quantity="one">%d일 남음</item>
+        <item quantity="other">%d일 남음</item>
+    </plurals>
+    <plurals name="rel_left_hours">
+        <item quantity="one">%d시간 남음</item>
+        <item quantity="other">%d시간 남음</item>
+    </plurals>
+    <plurals name="rel_left_minutes">
+        <item quantity="one">%d분 남음</item>
+        <item quantity="other">%d분 남음</item>
+    </plurals>
+    <plurals name="stats_old_data">
+        <item quantity="one">%d개의 오래된 할 일은 완료 시각이 기록되지 않아 집계되지 않아요.</item>
+        <item quantity="other">%d개의 오래된 할 일은 완료 시각이 기록되지 않아 집계되지 않아요.</item>
+    </plurals>
+    <plurals name="tasks_count">
+        <item quantity="one">할 일 %d개</item>
+        <item quantity="other">할 일 %d개</item>
+    </plurals>
+    <plurals name="template_subtasks">
+        <item quantity="one">하위 할 일 %d개</item>
+        <item quantity="other">하위 할 일 %d개</item>
+    </plurals>
+    <plurals name="trash_days_left">
+        <item quantity="one">%d일 남음</item>
+        <item quantity="other">%d일 남음</item>
+    </plurals>
+    <plurals name="widget_count">
+        <item quantity="one">%d개 진행 중</item>
+        <item quantity="other">%d개 진행 중</item>
+    </plurals>
+    <string-array name="taglines">
+        <item>할 일을 정리하면 늦지 않아요</item>
+        <item>할 일 하나를 끝내면 걱정도 하나 줄어요</item>
+        <item>작게 시작해도 괜찮아요. 시작이 중요해요</item>
+        <item>일찍 시작하면 마감도 여유로워요</item>
+        <item>오늘 가장 중요한 일 하나를 골라보세요</item>
+        <item>지금 하고, 나중에 편하게 쉬어요</item>
+        <item>느려도 전진이에요. 계속 가봐요</item>
+        <item>잠깐 쉬어도 돼요. 포기하면 안 돼요</item>
+        <item>큰 일은 작은 단계로 나눠보세요</item>
+        <item>여기까지 왔어요. 조금만 더 힘내요</item>
+        <item>잊기 전에 지금 적어두세요</item>
+        <item>25분만 집중하면 나머지도 저절로 풀려요</item>
+        <item>할 일 목록이 깔끔하면 마음도 편해요</item>
+    </string-array>
+</resources>

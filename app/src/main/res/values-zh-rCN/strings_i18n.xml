@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_copyright">© 2026 Gewol (Didik Pribadi)。版权所有。</string>
+    <string name="about_email_subject">TugasKu 反馈</string>
+    <string name="about_last_date">%1$s %2$s 检查过</string>
+    <string name="about_last_today">今天 %s 检查过</string>
+    <string name="about_last_yesterday">昨天 %s 检查过</string>
+    <string name="about_open_instagram">打开 Instagram</string>
+    <string name="about_open_tiktok">打开 TikTok</string>
+    <string name="about_open_youtube">打开 YouTube</string>
+    <string name="about_release_show_less">收起</string>
+    <string name="about_release_show_more">再显示 %d 项更改</string>
+    <string name="about_report_hint">在这里描述问题（你做了什么、发生了什么）：</string>
+    <string name="about_report_subject">TugasKu 问题报告（v%s）</string>
+    <string name="ago_just_now">刚刚</string>
+    <string name="ai_chat_greeting">你好！我可以回答学习问题、讲解知识点、出练习题，还能帮你规划任务或截止日期。</string>
+    <string name="ai_chat_make_task">根据聊天创建任务</string>
+    <string name="ai_chat_new">新对话</string>
+    <string name="ai_chat_open">询问 AI 助手</string>
+    <string name="ai_chat_placeholder">向 TugasKu 提问吧...</string>
+    <string name="ai_chat_send">发送</string>
+    <string name="ai_chat_suggest_answer">帮我回答一道考试题</string>
+    <string name="ai_chat_suggest_deadline">总结我的截止日期</string>
+    <string name="ai_chat_suggest_explain">给我讲解一个知识点</string>
+    <string name="ai_chat_suggest_plan">帮我制定学习计划</string>
+    <string name="ai_chat_suggest_quiz">出几道练习题</string>
+    <string name="ai_chat_suggest_task">根据笔记创建任务</string>
+    <string name="ai_chat_thinking">思考中...</string>
+    <string name="ai_chat_title">AI 助手</string>
+    <string name="ai_deadline_unset">未设置</string>
+    <string name="ai_error_input_limit">文字过长。最多 8,000 个字符。</string>
+    <string name="ai_file_size_label">大小：%1$s</string>
+    <string name="ai_input_counter">%1$d / %2$d 个字符</string>
+    <string name="ai_retry">重试</string>
+    <string name="ai_size_unknown">未知</string>
+    <string name="ai_validation_deadline_past">截止时间已过。请选择将来的时间。</string>
+    <string name="ai_validation_note_long">备注过长（最多 2,000 个字符）。</string>
+    <string name="ai_validation_title_long">标题过长（最多 120 个字符）。</string>
+    <string name="ai_validation_title_required">任务标题不能为空。</string>
+    <string name="archive_done">完成</string>
+    <string name="archive_done_ago">完成于 %s</string>
+    <string name="archive_info">已完成的任务将在 %d 天后自动归档。</string>
+    <string name="archive_info_never">已完成的任务不会自动归档。</string>
+    <string name="archive_tab">归档 (%d)</string>
+    <string name="auth_busy">正在登录，请稍候...</string>
+    <string name="auth_collision_sign_in_email">此电子邮件已注册。请先使用电子邮件和密码登录，然后再尝试关联 GitHub。</string>
+    <string name="auth_collision_sign_in_google">此电子邮件已注册。请先使用 Google 登录，然后再尝试关联 GitHub。</string>
+    <string name="auth_email_failed">邮箱登录失败，请重试。</string>
+    <string name="auth_email_local">已使用本地账号登录，任务仅保存在此设备上。</string>
+    <string name="auth_error_app_not_authorized">此应用未获授权使用 Firebase。请在 Firebase 控制台注册包名和 SHA fingerprint。</string>
+    <string name="auth_error_email">请输入有效的邮箱地址</string>
+    <string name="auth_error_email_in_use">该邮箱已注册，请直接登录。</string>
+    <string name="auth_error_invalid_api_key">Firebase 配置无效。请在 Firebase 控制台检查 API 密钥限制和 SHA fingerprint，然后重试。</string>
+    <string name="auth_error_mismatch">两次输入的密码不一致</string>
+    <string name="auth_error_network">没有网络连接，请重试。</string>
+    <string name="auth_error_password">密码至少 6 个字符</string>
+    <string name="auth_error_provider_disabled">邮箱登录未启用。</string>
+    <string name="auth_error_too_many_requests">尝试次数过多，请稍后再试。</string>
+    <string name="auth_error_user_disabled">该账号已被停用。</string>
+    <string name="auth_error_user_not_found">该邮箱尚未注册，请先注册。</string>
+    <string name="auth_error_weak_password">密码强度太低，请至少使用 6 个字符。</string>
+    <string name="auth_error_wrong_password">密码错误，请重试。</string>
+    <string name="auth_github_failed">无法通过 GitHub 登录，请重试。</string>
+    <string name="auth_google_failed">无法通过 Google 登录，请重试。</string>
+    <string name="auth_google_no_account">此设备上没有可用的 Google 账号。请在“设置”\u2192“账号”中添加后重试。</string>
+    <string name="auth_google_reauth_failed">Google 登录失败。请在 Google Cloud 中注册此应用的 SHA-1 和 Web client ID，然后重试。</string>
+    <string name="auth_hide_password">隐藏密码</string>
+    <string name="auth_link_failed">绑定账号失败，请重试。</string>
+    <string name="auth_link_text_generic">此电子邮件已使用其他登录方式注册。请先使用该方式登录，然后 TugasKu 会自动关联此账号。</string>
+    <string name="auth_linked_github">GitHub 已绑定到此账号。</string>
+    <string name="auth_linked_google">Google 已绑定到此账号。</string>
+    <string name="auth_no_browser">此设备上没有可用浏览器。请安装浏览器或 Android System WebView 后重试。</string>
+    <string name="auth_show_password">显示密码</string>
+    <string name="auth_social_not_ready">Google 和 GitHub 登录尚未配置</string>
+    <string name="auth_unlink_failed">解绑账号失败，请重试。</string>
+    <string name="auth_unlink_last">至少需要保留一种登录方式，请先绑定其他账号。</string>
+    <string name="auth_unlinked_github">GitHub 已解绑。</string>
+    <string name="auth_unlinked_google">Google 已解绑。</string>
+    <string name="cal_legend_busy">忙碌周 (%d+)</string>
+    <string name="cal_legend_very_busy">非常忙碌 (%d+)</string>
+    <string name="cd_color_option">颜色 %1$d</string>
+    <string name="cd_file">附件文件</string>
+    <string name="cd_photo">附件照片</string>
+    <string name="cd_repeat_weekly">每周重复</string>
+    <string name="chip_archive_trash">归档和回收站</string>
+    <string name="chip_by_subject">按课程</string>
+    <string name="dialog_empty_title">清空回收站？</string>
+    <string name="dialog_forever_text">\"%s\" 无法恢复。</string>
+    <string name="dialog_forever_title">永久删除？</string>
+    <string name="dialog_trash_text">\"%1$s\" 将被移入回收站，%2$d 天后永久删除。</string>
+    <string name="digest_channel_desc">每天早上汇总当天的任务</string>
+    <string name="digest_channel_name">每日概览</string>
+    <string name="digest_more">+%d 个</string>
+    <string name="digest_overdue">%d 个已逾期</string>
+    <string name="digest_setting_desc">每天早上通知当天的任务，没有到期任务时不发送。</string>
+    <string name="discard">放弃</string>
+    <string name="duration_15m">15 分钟</string>
+    <string name="duration_1h">1 小时</string>
+    <string name="duration_30m">30 分钟</string>
+    <string name="duration_3h">3 小时</string>
+    <string name="editor_group_heading">小组任务</string>
+    <string name="editor_member_hint">添加成员</string>
+    <string name="editor_priority_heading">优先级</string>
+    <string name="editor_split_note">任务分工（例如 Andi：第 2 章）</string>
+    <string name="editor_subject_color">课程颜色</string>
+    <string name="editor_subtask_hint">添加子任务</string>
+    <string name="editor_subtasks_heading">子任务</string>
+    <string name="editor_tag_hint">添加标签（例如考试）</string>
+    <string name="editor_tags_heading">标签</string>
+    <string name="empty_confirm">清空</string>
+    <string name="empty_cta_first_task">创建第一个任务</string>
+    <string name="empty_urgent">没有紧急任务</string>
+    <string name="file_not_found">文件不存在</string>
+    <string name="file_open_error">打开文件失败</string>
+    <string name="file_open_no_app">未找到可打开此文件的应用</string>
+    <string name="font_default">默认</string>
+    <string name="hero_mark_done">标记为完成</string>
+    <string name="hero_next_task">最近的任务</string>
+    <string name="hero_progress_count">%1$d/%2$d 已完成</string>
+    <string name="hero_progress_title">未来 7 天</string>
+    <string name="home_greeting">欢迎回来</string>
+    <string name="home_greeting_afternoon">下午好</string>
+    <string name="home_greeting_evening">晚上好</string>
+    <string name="home_greeting_morning">早上好</string>
+    <string name="home_greeting_night">晚安</string>
+    <string name="link_open_error">没有应用可以打开此链接</string>
+    <string name="nav_archive">归档</string>
+    <string name="nav_tasks">任务</string>
+    <string name="nh_clear_confirm">清空</string>
+    <string name="nh_clear_text">所有通知记录将被删除，不会影响你的任务。</string>
+    <string name="nh_clear_title">清空记录？</string>
+    <string name="nh_empty">暂无通知。截止提醒和应用更新会显示在这里。</string>
+    <string name="nh_empty_filter">此分类下没有内容。</string>
+    <string name="nh_filter_deadline">截止提醒</string>
+    <string name="nh_filter_pending">未完成</string>
+    <string name="nh_filter_update">更新</string>
+    <string name="nh_remove">移除</string>
+    <string name="nh_status_done">完成</string>
+    <string name="nh_status_gone">任务已删除</string>
+    <string name="nh_status_pending">尚未完成</string>
+    <string name="nh_update_message">版本 %1$s 已就绪，点按即可更新。</string>
+    <string name="nh_update_title">有可用更新</string>
+    <string name="notif_action_done">完成</string>
+    <string name="notif_action_snooze">稍后提醒 %1$s</string>
+    <string name="notif_channel_desc">任务截止时间的提醒通知</string>
+    <string name="notif_channel_name">任务提醒</string>
+    <string name="notif_channel_update_desc">有新的 TugasKu 版本时通知</string>
+    <string name="notif_channel_update_name">应用更新</string>
+    <string name="notif_deadline">截止时间：%1$s</string>
+    <string name="notification_permission_allow">允许</string>
+    <string name="notification_permission_later">暂时不要</string>
+    <string name="notification_permission_message">TugasKu 使用通知显示任务提醒和每日摘要。你可以稍后在设置中更改。</string>
+    <string name="notification_permission_title">允许通知吗？</string>
+    <string name="permission_camera_denied">拍照需要相机权限。</string>
+    <string name="permission_camera_desc">可选。仅在你选择用相机拍摄头像时使用。</string>
+    <string name="permission_camera_title">相机权限</string>
+    <string name="permission_media_system_picker">系统选择器，无需权限</string>
+    <string name="permission_media_title">照片和媒体</string>
+    <string name="permission_open_settings">打开设置</string>
+    <string name="permission_status_allowed">已允许</string>
+    <string name="permission_status_denied">未允许</string>
+    <string name="priority_high">高</string>
+    <string name="priority_low">低</string>
+    <string name="priority_medium">中</string>
+    <string name="profile_photo_pick_gallery">从图库选择</string>
+    <string name="profile_photo_source_title">个人头像</string>
+    <string name="profile_photo_take_camera">拍照</string>
+    <string name="rel_due_now">现在到期</string>
+    <string name="remind_1d">提前 1 天</string>
+    <string name="remind_1h">提前 1 小时</string>
+    <string name="remind_3d">提前 3 天</string>
+    <string name="remind_3h">提前 3 小时</string>
+    <string name="remind_custom">自定义</string>
+    <string name="remind_custom_amount_label">时长</string>
+    <string name="remind_custom_edit_title">编辑提醒</string>
+    <string name="remind_custom_err_after_deadline">提醒时间必须早于截止时间</string>
+    <string name="remind_custom_err_positive">请输入大于 0 的数字</string>
+    <string name="remind_custom_preview">提醒将在以下时间响起：\n%s</string>
+    <string name="remind_custom_tab_exact">指定时间</string>
+    <string name="remind_custom_tab_relative">截止时间前</string>
+    <string name="remind_custom_title">自定义提醒</string>
+    <string name="remind_custom_warn_past">该提醒时间已经过了</string>
+    <string name="remind_fmt_days">提前 %d 天</string>
+    <string name="remind_fmt_days_hours">提前 %1$d 天 %2$d 小时</string>
+    <string name="remind_fmt_hours">提前 %d 小时</string>
+    <string name="remind_fmt_hours_minutes">提前 %1$d 小时 %2$d 分钟</string>
+    <string name="remind_fmt_minutes">提前 %d 分钟</string>
+    <string name="remind_fmt_weeks">提前 %d 周</string>
+    <string name="remind_on_time">准时</string>
+    <string name="remind_unit_days">天</string>
+    <string name="remind_unit_hours">小时</string>
+    <string name="remind_unit_minutes">分钟</string>
+    <string name="remind_unit_weeks">周</string>
+    <string name="restore_preview_confirm">用备份替换</string>
+    <string name="restore_preview_local">当前此设备上有 %1$d 个任务。</string>
+    <string name="restore_preview_policy">冲突规则：备份将替换此设备上的所有任务和设置。本地任务不会合并。</string>
+    <string name="restore_preview_text">%1$s（%2$s）的备份包含 %3$d 个任务和 %4$d 个附件。</string>
+    <string name="restore_preview_title">备份预览</string>
+    <string name="restore_time_unknown">时间未知</string>
+    <string name="settings_account_github">已使用 GitHub 登录</string>
+    <string name="settings_account_local">本地账号（未绑定登录方式）</string>
+    <string name="settings_account_providers">可用登录方式：%1$s</string>
+    <string name="settings_change_account_text">系统会要求你用其他账号重新登录，任务与设置仍保留在此设备上。</string>
+    <string name="settings_default_reminders">新任务的默认提醒</string>
+    <string name="settings_default_reminders_desc">创建任务时默认选中，仍可为每个任务单独修改。</string>
+    <string name="settings_font">字体</string>
+    <string name="settings_font_desc">选择阅读舒适的文字样式。</string>
+    <string name="settings_notification_permission">通知权限</string>
+    <string name="settings_notification_permission_allowed">已允许</string>
+    <string name="settings_notification_permission_denied">未允许</string>
+    <string name="settings_notification_permission_desc">需要此权限才能在设备上显示任务提醒和每日摘要。</string>
+    <string name="settings_notification_permission_open">打开设置</string>
+    <string name="settings_templates">任务模板</string>
+    <string name="share_add_file">添加文件</string>
+    <string name="share_attachments">附件：</string>
+    <string name="share_attachments_count">附件 (%d)</string>
+    <string name="share_chooser">分享任务</string>
+    <string name="share_copied">文本已复制</string>
+    <string name="share_copy">复制文本</string>
+    <string name="share_deadline">截止时间：%s</string>
+    <string name="share_footer">— 来自 TugasKu</string>
+    <string name="share_lecturer">教师：%s</string>
+    <string name="share_members">小组成员：%s</string>
+    <string name="share_missing_file">不在设备上</string>
+    <string name="share_no_attachments">暂无附件</string>
+    <string name="share_note">备注</string>
+    <string name="share_preview">消息预览</string>
+    <string name="share_priority">优先级：%s</string>
+    <string name="share_sheet_subtitle">选择要包含的文件</string>
+    <string name="share_split">任务分工：</string>
+    <string name="share_subject">科目：%s</string>
+    <string name="share_subtasks">子任务：</string>
+    <string name="share_tags">标签：%s</string>
+    <string name="share_upload">上传</string>
+    <string name="sort_by_deadline">排序：截止时间</string>
+    <string name="sort_by_priority">排序：优先级</string>
+    <string name="stat_done">完成</string>
+    <string name="stat_overdue">已逾期</string>
+    <string name="stat_urgent">紧急</string>
+    <string name="stats_empty">添加任务后，统计信息会显示在这里</string>
+    <string name="stats_insight_idle">本周还没有任务或完成情况。先从一个小任务开始吧。</string>
+    <string name="stats_insight_title">洞察</string>
+    <string name="stats_insight_week">本周你完成了 %1$d%% 的任务。最活跃的科目：%2$s。</string>
+    <string name="stats_on_time">准时</string>
+    <string name="stats_ontime_detail">截止前完成 %1$d 个，共 %2$d 个任务</string>
+    <string name="stats_ontime_none">还没有已完成的任务</string>
+    <string name="stats_ontime_title">准时率</string>
+    <string name="stats_subject_count">%1$d/%2$d</string>
+    <string name="stats_subject_hint">实心部分表示已完成</string>
+    <string name="stats_subject_title">各课程任务数</string>
+    <string name="stats_this_week">本周：%1$d</string>
+    <string name="stats_title">统计</string>
+    <string name="stats_week_cd">%1$s 当周：完成 %2$d 个</string>
+    <string name="stats_weekly_title">每周完成数</string>
+    <string name="subtask_progress">%1$d/%2$d</string>
+    <string name="swipe_delete">删除</string>
+    <string name="swipe_done">完成</string>
+    <string name="swipe_reactivate">重新启用</string>
+    <string name="template_delete_text">\"%1$s\" 将被删除，已有任务不受影响。</string>
+    <string name="template_delete_title">删除模板？</string>
+    <string name="template_name_label">模板名称</string>
+    <string name="template_none">暂无模板。打开任务编辑页，点按 \"存为模板\" 即可创建。</string>
+    <string name="template_pick_title">选择模板</string>
+    <string name="template_save">存为模板</string>
+    <string name="template_saved">模板已保存</string>
+    <string name="template_use">使用模板</string>
+    <string name="theme_color_amber">黄色</string>
+    <string name="theme_color_blue">蓝色</string>
+    <string name="theme_color_brown">棕色</string>
+    <string name="theme_color_emerald">祖母绿</string>
+    <string name="theme_color_green">绿色</string>
+    <string name="theme_color_orange">橙色</string>
+    <string name="theme_color_pink">粉色</string>
+    <string name="theme_color_purple">紫色</string>
+    <string name="theme_color_red">红色</string>
+    <string name="theme_color_sky">天蓝色</string>
+    <string name="theme_color_slate">石板灰</string>
+    <string name="theme_color_teal">青色</string>
+    <string name="theme_color_violet">紫罗兰色</string>
+    <string name="trash_deleted_ago">删除于 %s</string>
+    <string name="trash_deleted_today">今天永久删除</string>
+    <string name="trash_info">回收站中的任务将在 %d 天后永久删除。</string>
+    <string name="trash_tab">回收站 (%d)</string>
+    <string name="trash_title">回收站</string>
+    <string name="update_downloading">正在下载更新…</string>
+    <string name="update_failed">下载失败，请检查网络后重试。</string>
+    <string name="update_message">有新版本 %1$s（当前为 %2$s）。</string>
+    <string name="update_permission_hint">请允许 TugasKu 安装应用，返回后再次点按“更新”。</string>
+    <string name="view_options">查看</string>
+    <string name="welcome_hero_headline">整理任务，\n达成目标。</string>
+    <string name="welcome_sample_1">实验报告</string>
+    <string name="welcome_sample_2">小组展示</string>
+    <string name="welcome_sample_3">第 4 章测验</string>
+    <string name="welcome_skip">暂不设置</string>
+    <string name="welcome_subject_1">数据库</string>
+    <string name="welcome_subject_2">创业学</string>
+    <string name="welcome_subject_3">统计学</string>
+    <string name="widget_description">无需打开应用即可查看即将到期的任务。</string>
+    <string name="widget_preview_count">3 个任务</string>
+    <string name="widget_preview_info">今天 • 学习</string>
+    <string name="widget_preview_title">示例任务</string>
+    <string name="widget_upcoming">接下来</string>
+    <plurals name="active_tasks_count">
+        <item quantity="one">%d 个进行中的任务</item>
+        <item quantity="other">%d 个进行中的任务</item>
+    </plurals>
+    <plurals name="ago_days">
+        <item quantity="one">%d 天前</item>
+        <item quantity="other">%d 天前</item>
+    </plurals>
+    <plurals name="ago_hours">
+        <item quantity="one">%d 小时前</item>
+        <item quantity="other">%d 小时前</item>
+    </plurals>
+    <plurals name="cal_month_active">
+        <item quantity="one">本月有 %d 个进行中的任务</item>
+        <item quantity="other">本月有 %d 个进行中的任务</item>
+    </plurals>
+    <plurals name="days_count">
+        <item quantity="one">%d 天</item>
+        <item quantity="other">%d 天</item>
+    </plurals>
+    <plurals name="dialog_empty_text">
+        <item quantity="one">%d 个任务将被永久删除，无法恢复。</item>
+        <item quantity="other">%d 个任务将被永久删除，无法恢复。</item>
+    </plurals>
+    <plurals name="digest_due_today">
+        <item quantity="one">今天有 %d 个任务到期</item>
+        <item quantity="other">今天有 %d 个任务到期</item>
+    </plurals>
+    <plurals name="digest_due_tomorrow">
+        <item quantity="one">%d 个任务明天截止</item>
+        <item quantity="other">%d 个任务明天截止</item>
+    </plurals>
+    <plurals name="file_count">
+        <item quantity="one">%d 个文件</item>
+        <item quantity="other">%d 个文件</item>
+    </plurals>
+    <plurals name="more_links">
+        <item quantity="one">+%d 个链接</item>
+        <item quantity="other">+%d 个链接</item>
+    </plurals>
+    <plurals name="photo_count">
+        <item quantity="one">%d 张照片</item>
+        <item quantity="other">%d 张照片</item>
+    </plurals>
+    <plurals name="rel_late_days">
+        <item quantity="one">逾期 %d 天</item>
+        <item quantity="other">逾期 %d 天</item>
+    </plurals>
+    <plurals name="rel_late_hours">
+        <item quantity="one">逾期 %d 小时</item>
+        <item quantity="other">逾期 %d 小时</item>
+    </plurals>
+    <plurals name="rel_late_minutes">
+        <item quantity="one">逾期 %d 分钟</item>
+        <item quantity="other">逾期 %d 分钟</item>
+    </plurals>
+    <plurals name="rel_left_days">
+        <item quantity="one">还剩 %d 天</item>
+        <item quantity="other">还剩 %d 天</item>
+    </plurals>
+    <plurals name="rel_left_hours">
+        <item quantity="one">还剩 %d 小时</item>
+        <item quantity="other">还剩 %d 小时</item>
+    </plurals>
+    <plurals name="rel_left_minutes">
+        <item quantity="one">还剩 %d 分钟</item>
+        <item quantity="other">还剩 %d 分钟</item>
+    </plurals>
+    <plurals name="stats_old_data">
+        <item quantity="one">%d 个更早的任务未计入，因为未记录完成时间</item>
+        <item quantity="other">%d 个更早的任务未计入，因为未记录完成时间</item>
+    </plurals>
+    <plurals name="tasks_count">
+        <item quantity="one">%d 个任务</item>
+        <item quantity="other">%d 个任务</item>
+    </plurals>
+    <plurals name="template_subtasks">
+        <item quantity="one">%d 个子任务</item>
+        <item quantity="other">%d 个子任务</item>
+    </plurals>
+    <plurals name="trash_days_left">
+        <item quantity="one">还剩 %d 天</item>
+        <item quantity="other">还剩 %d 天</item>
+    </plurals>
+    <plurals name="widget_count">
+        <item quantity="one">%d 个进行中</item>
+        <item quantity="other">%d 个进行中</item>
+    </plurals>
+    <string-array name="taglines">
+        <item>规划任务，不再迟到</item>
+        <item>完成一件，少一件牵挂</item>
+        <item>从小事开始，重要的是开始</item>
+        <item>早一点开始，截止就不慌</item>
+        <item>先做今天最重要的一件事</item>
+        <item>现在就做，之后再放松</item>
+        <item>慢一点也是前进，继续加油</item>
+        <item>可以休息，别放弃</item>
+        <item>把大任务拆成小步骤</item>
+        <item>已经走了这么远，继续坚持</item>
+        <item>趁还记得，赶紧记下来</item>
+        <item>专注 25 分钟，剩下的自然顺畅</item>
+        <item>清单井然，内心从容</item>
+    </string-array>
+</resources>

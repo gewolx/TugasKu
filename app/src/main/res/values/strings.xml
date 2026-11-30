@@ -1,0 +1,691 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- English (default / fallback) -->
+<resources>
+    <string name="app_name" translatable="false">TugasKu</string>
+    <!-- Judul UI mengikuti bahasa aplikasi; '|' menandai bagian yang diwarnai aksen. -->
+    <string name="app_title">MyTasks</string>
+    <string name="app_title_rich">My|Tasks</string>
+
+    <!-- Language -->
+    <string name="language">Language</string>
+    <string name="lang_system">Follow system</string>
+    <string name="lang_indonesian" translatable="false">Bahasa Indonesia</string>
+    <string name="lang_english" translatable="false">English</string>
+    <string name="lang_spanish" translatable="false">Español</string>
+    <string name="lang_french" translatable="false">Français</string>
+    <string name="lang_german" translatable="false">Deutsch</string>
+    <string name="lang_portuguese" translatable="false">Português (Brasil)</string>
+    <string name="lang_japanese" translatable="false">日本語</string>
+    <string name="lang_korean" translatable="false">한국어</string>
+    <string name="lang_chinese" translatable="false">简体中文</string>
+    <string name="lang_arabic" translatable="false">العربية</string>
+    <string name="lang_hindi" translatable="false">हिन्दी</string>
+    <string name="lang_javanese" translatable="false">Basa Jawa</string>
+    <string name="lang_sundanese" translatable="false">Basa Sunda</string>
+
+    <!-- Common -->
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="save">Save</string>
+    <string name="back">Back</string>
+    <string name="delete">Delete</string>
+    <string name="close">Close</string>
+    <string name="clear">Clear</string>
+    <string name="add">Add</string>
+    <string name="share">Share</string>
+    <string name="undo">Undo</string>
+    <string name="calendar">Calendar</string>
+    <string name="attachment">Attachments</string>
+    <string name="link_open_error">No app can open this link</string>
+    <string name="file_open_no_app">No app found to open this file</string>
+    <string name="file_open_error">Failed to open file</string>
+    <string name="file_not_found">File not found</string>
+    <string name="open_link">Open link</string>
+    <string name="open_file">Open file</string>
+    <string name="cd_photo">Attached photo</string>
+    <string name="cd_file">Attached file</string>
+
+    <!-- Widget -->
+    <string name="widget_empty">No active tasks</string>
+    <plurals name="widget_count">
+        <item quantity="one">%d active</item>
+        <item quantity="other">%d active</item>
+    </plurals>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Task reminders</string>
+    <string name="notif_channel_desc">Reminder notifications for task deadlines</string>
+    <string name="notif_channel_update_name">App updates</string>
+    <string name="notif_channel_update_desc">Notified when a new TugasKu version is available</string>
+    <string name="notif_deadline">Deadline: %1$s</string>
+    <string name="notif_action_done">Done</string>
+    <string name="notif_action_snooze">Snooze %1$s</string>
+
+    <!-- Reminder options -->
+    <string name="remind_on_time">On time</string>
+    <string name="remind_1h">1 hour before</string>
+    <string name="remind_3h">3 hours before</string>
+    <string name="remind_1d">1 day before</string>
+    <string name="remind_3d">3 days before</string>
+    <string name="remind_custom">Custom</string>
+    <string name="remind_custom_title">Custom Reminder</string>
+    <string name="remind_custom_edit_title">Edit Reminder</string>
+    <string name="remind_custom_tab_relative">Before deadline</string>
+    <string name="remind_custom_tab_exact">Specific time</string>
+    <string name="remind_custom_amount_label">Duration</string>
+    <string name="remind_unit_minutes">Minutes</string>
+    <string name="remind_unit_hours">Hours</string>
+    <string name="remind_unit_days">Days</string>
+    <string name="remind_unit_weeks">Weeks</string>
+    <string name="remind_custom_preview">Reminder will ring:\n%s</string>
+    <string name="remind_custom_warn_past">This reminder time has already passed</string>
+    <string name="remind_custom_err_after_deadline">Reminder must be before deadline</string>
+    <string name="remind_custom_err_positive">Enter a number greater than 0</string>
+    <string name="remind_fmt_minutes">%d min before</string>
+    <string name="remind_fmt_hours">%d hr before</string>
+    <string name="remind_fmt_days">%d day before</string>
+    <string name="remind_fmt_weeks">%d wk before</string>
+    <string name="remind_fmt_hours_minutes">%1$d hr %2$d min before</string>
+    <string name="remind_fmt_days_hours">%1$d day %2$d hr before</string>
+
+    <!-- Relative time -->
+    <string name="rel_due_now">Due now</string>
+    <plurals name="rel_left_minutes">
+        <item quantity="one">%d minute left</item>
+        <item quantity="other">%d minutes left</item>
+    </plurals>
+    <plurals name="rel_left_hours">
+        <item quantity="one">%d hour left</item>
+        <item quantity="other">%d hours left</item>
+    </plurals>
+    <plurals name="rel_left_days">
+        <item quantity="one">%d day left</item>
+        <item quantity="other">%d days left</item>
+    </plurals>
+    <plurals name="rel_late_minutes">
+        <item quantity="one">Overdue by %d minute</item>
+        <item quantity="other">Overdue by %d minutes</item>
+    </plurals>
+    <plurals name="rel_late_hours">
+        <item quantity="one">Overdue by %d hour</item>
+        <item quantity="other">Overdue by %d hours</item>
+    </plurals>
+    <plurals name="rel_late_days">
+        <item quantity="one">Overdue by %d day</item>
+        <item quantity="other">Overdue by %d days</item>
+    </plurals>
+
+    <!-- Task list -->
+    <string name="filter_active">Active</string>
+    <string name="filter_overdue">Overdue</string>
+    <string name="filter_done">Done</string>
+    <string name="filter_all">All</string>
+    <string name="tagline">Organize your tasks, never be late</string>
+    <plurals name="active_tasks_count">
+        <item quantity="one">%d active task</item>
+        <item quantity="other">%d active tasks</item>
+    </plurals>
+    <plurals name="tasks_count">
+        <item quantity="one">%d task</item>
+        <item quantity="other">%d tasks</item>
+    </plurals>
+    <string name="stat_urgent">Urgent</string>
+    <string name="stat_overdue">Overdue</string>
+    <string name="stat_done">Done</string>
+    <string name="hero_progress_title">Next 7 days</string>
+    <string name="hero_progress_count">%1$d of %2$d done</string>
+    <string name="hero_next_task">Nearest task</string>
+    <string name="hero_mark_done">Mark as done</string>
+    <string name="search_hint">Search title, course, lecturer…</string>
+    <string name="chip_by_subject">By course</string>
+    <string name="chip_archive_trash">Archive &amp; trash</string>
+    <string name="no_subject">No course</string>
+    <string name="new_task">New task</string>
+    <string name="ai_add_from_text">Add from text</string>
+    <string name="nav_ai" translatable="false">AI</string>
+    <string name="ai_chat_open">Ask AI assistant</string>
+    <string name="ai_chat_title">AI assistant</string>
+    <string name="ai_chat_greeting">Hi! I can answer study questions, explain a topic, make practice questions, and help you plan tasks or deadlines.</string>
+    <string name="ai_chat_placeholder">Ask TugasKu anything...</string>
+    <string name="ai_chat_send">Send</string>
+    <string name="ai_chat_thinking">Thinking...</string>
+    <string name="ai_chat_new">New chat</string>
+    <string name="ai_chat_make_task">Make a task from chat</string>
+    <string name="ai_chat_suggest_answer">Help me answer an exam question</string>
+    <string name="ai_chat_suggest_explain">Explain a topic for me</string>
+    <string name="ai_chat_suggest_quiz">Make a practice quiz</string>
+    <string name="ai_chat_suggest_plan">Help me plan my study</string>
+    <string name="ai_chat_suggest_task">Make a task from my note</string>
+    <string name="ai_chat_suggest_deadline">Summarize my deadlines</string>
+    <string name="ai_title">Recognize a task</string>
+    <string name="ai_subtitle">Paste a lecturer\'s message or choose a PDF, DOCX, or other supported file. TugasKu will read the title, subject, details, and deadline.</string>
+    <string name="ai_input_label">Task text</string>
+    <string name="ai_placeholder">Example: IF301 assignment is due Friday at 11:59 PM. Explain sorting and upload the PDF.</string>
+    <string name="ai_parse">Recognize task</string>
+    <string name="ai_parsing">Reading...</string>
+    <string name="ai_result">Recognized details</string>
+    <string name="ai_result_note">Check them before saving. AI can misread a date.</string>
+    <string name="ai_title_field">Task title</string>
+    <string name="ai_subject_field">Subject / course</string>
+    <string name="ai_lecturer_field">Lecturer / teacher</string>
+    <string name="ai_note_field">Details</string>
+    <string name="ai_deadline_field">Deadline</string>
+    <string name="ai_deadline_hint">AI read: %1$s</string>
+    <string name="ai_save">Save task</string>
+    <string name="ai_manual">Enter manually</string>
+    <string name="ai_error_empty">Enter text or choose a file first.</string>
+    <string name="ai_error_failed">The task could not be recognized. Please try again.</string>
+    <string name="ai_error_offline">No connection. Please try again later.</string>
+    <string name="ai_error_not_ready">The AI feature is not ready on this device.</string>
+    <string name="ai_error_setup">The AI feature is not available for this app yet. Enable AI Logic and App Check in the Firebase Console, then try again.</string>
+    <string name="ai_error_quota">The AI quota is exhausted. Please try again later.</string>
+    <string name="ai_saved">Task saved</string>
+    <string name="ai_disclaimer">Text or file contents are sent to Google Gemini to generate a reply. Do not include sensitive data.</string>
+    <string name="ai_deadline_unknown">No clear deadline was found, so tomorrow at 11:59 PM is used. Tap the date to change it.</string>
+    <string name="edit_task">Edit task</string>
+    <string name="snackbar_trash">Moved to trash</string>
+    <string name="snackbar_done">Marked as done</string>
+    <string name="swipe_reactivate">Reactivate</string>
+    <string name="swipe_done">Done</string>
+    <string name="swipe_delete">Delete</string>
+    <string name="dialog_trash_title">Move to trash?</string>
+    <string name="dialog_trash_text">\"%1$s\" will be moved to trash and permanently deleted after %2$d days.</string>
+    <string name="empty_overdue">No overdue tasks</string>
+    <string name="empty_done">No completed tasks yet</string>
+    <string name="empty_default">No tasks yet. Tap \"New task\"!</string>
+    <string name="empty_cta_first_task">Create your first task</string>
+    <string name="view_options">View</string>
+    <string name="empty_urgent">No urgent tasks</string>
+    <plurals name="more_links">
+        <item quantity="one">+%d more link</item>
+        <item quantity="other">+%d more links</item>
+    </plurals>
+    <plurals name="photo_count">
+        <item quantity="one">%d photo</item>
+        <item quantity="other">%d photos</item>
+    </plurals>
+    <plurals name="file_count">
+        <item quantity="one">%d file</item>
+        <item quantity="other">%d files</item>
+    </plurals>
+
+    <!-- Editor -->
+    <string name="editor_title_label">Title / task notes *</string>
+    <string name="editor_title_error">Title can\'t be empty</string>
+    <string name="editor_subject">Subject / course</string>
+    <string name="editor_lecturer">Lecturer / teacher name</string>
+    <string name="editor_note">Additional details (optional)</string>
+    <string name="editor_deadline_heading">Submission deadline</string>
+    <string name="editor_link_hint">Paste a link (Drive, e-learning…)</string>
+    <string name="editor_add_file">Choose file</string>
+    <string name="editor_add_photo">Choose photo</string>
+    <string name="editor_remind_heading">Remind me (you can pick several)</string>
+    <string name="editor_repeat_title">Repeat weekly</string>
+    <string name="editor_repeat_desc">When marked done, next week\'s task is created automatically</string>
+
+    <!-- Calendar -->
+    <string name="cal_prev_month">Previous month</string>
+    <string name="cal_next_month">Next month</string>
+    <plurals name="cal_month_active">
+        <item quantity="one">%d active task this month</item>
+        <item quantity="other">%d active tasks this month</item>
+    </plurals>
+    <string name="cal_this_month">Go to this month</string>
+    <string name="cal_legend_busy">Busy week (%d+)</string>
+    <string name="cal_legend_very_busy">Very busy (%d+)</string>
+    <string name="cal_no_deadlines">No deadlines on this date</string>
+
+    <!-- Archive & trash -->
+    <string name="archive_title">Archive</string>
+    <string name="trash_title">Trash</string>
+    <string name="archive_tab">Archive (%d)</string>
+    <string name="trash_tab">Trash (%d)</string>
+    <string name="archive_info">Completed tasks are archived automatically after %d days.</string>
+    <string name="trash_info">Tasks in trash are permanently deleted after %d days.</string>
+    <string name="archive_empty">Archive is empty</string>
+    <string name="trash_empty">Trash is empty</string>
+    <string name="archive_done_ago">Done %s</string>
+    <string name="archive_done">Done</string>
+    <string name="trash_deleted_ago">Deleted %s</string>
+    <plurals name="trash_days_left">
+        <item quantity="one">%d day left</item>
+        <item quantity="other">%d days left</item>
+    </plurals>
+    <string name="trash_deleted_today">permanently deleted today</string>
+    <string name="unarchive">Unarchive</string>
+    <string name="discard">Discard</string>
+    <string name="restore">Restore</string>
+    <string name="delete_forever">Delete permanently</string>
+    <string name="empty_trash">Empty trash</string>
+    <string name="empty_confirm">Empty</string>
+    <string name="dialog_forever_title">Delete permanently?</string>
+    <string name="dialog_forever_text">\"%s\" can\'t be recovered.</string>
+    <string name="dialog_empty_title">Empty trash?</string>
+    <plurals name="dialog_empty_text">
+        <item quantity="one">%d task will be permanently deleted and can\'t be recovered.</item>
+        <item quantity="other">%d tasks will be permanently deleted and can\'t be recovered.</item>
+    </plurals>
+    <plurals name="ago_days">
+        <item quantity="one">%d day ago</item>
+        <item quantity="other">%d days ago</item>
+    </plurals>
+    <plurals name="ago_hours">
+        <item quantity="one">%d hour ago</item>
+        <item quantity="other">%d hours ago</item>
+    </plurals>
+    <string name="ago_just_now">just now</string>
+
+    <!-- Share -->
+    <string name="share_deadline">Deadline: %s</string>
+    <string name="share_attachments">Attachments:</string>
+    <string name="share_attachments_count">Attachments (%d)</string>
+    <string name="share_footer">— sent from TugasKu</string>
+    <string name="share_chooser">Share task</string>
+    <string name="share_sheet_subtitle">Choose the files to include</string>
+    <string name="share_preview">Message preview</string>
+    <string name="share_add_file">Add file</string>
+    <string name="share_upload">Upload</string>
+    <string name="share_missing_file">Not on device</string>
+    <string name="share_copy">Copy text</string>
+    <string name="share_copied">Text copied</string>
+    <string name="share_no_attachments">No attachments</string>
+    <string name="share_subject">Course: %s</string>
+    <string name="share_lecturer">Lecturer: %s</string>
+    <string name="share_note">Notes</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_system">Follow system</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_font">Font</string>
+    <string name="settings_font_desc">Choose a text style that feels comfortable to read.</string>
+    <string name="font_default">Default</string>
+    <string name="font_sans" translatable="false">Sans</string>
+    <string name="font_serif" translatable="false">Serif</string>
+    <string name="font_condensed" translatable="false">Condensed</string>
+    <string name="font_mono" translatable="false">Mono</string>
+    <string name="font_light" translatable="false">Light</string>
+    <string name="font_cursive" translatable="false">Cursive</string>
+    <string name="font_poppins" translatable="false">Poppins</string>
+    <string name="font_montserrat" translatable="false">Montserrat</string>
+    <string name="font_nunito" translatable="false">Nunito</string>
+    <string name="font_quicksand" translatable="false">Quicksand</string>
+    <string name="font_comfortaa" translatable="false">Comfortaa</string>
+    <string name="font_baloo2" translatable="false">Baloo 2</string>
+    <string name="font_fredoka" translatable="false">Fredoka</string>
+    <string name="font_pacifico" translatable="false">Pacifico</string>
+    <string name="font_lobster" translatable="false">Lobster</string>
+    <string name="font_bebas_neue" translatable="false">Bebas Neue</string>
+    <string name="font_abril_fatface" translatable="false">Abril Fatface</string>
+    <string name="font_dancing_script" translatable="false">Dancing Script</string>
+    <string name="font_great_vibes" translatable="false">Great Vibes</string>
+    <string name="font_caveat" translatable="false">Caveat</string>
+    <string name="font_patrick_hand" translatable="false">Patrick Hand</string>
+    <string name="font_indie_flower" translatable="false">Indie Flower</string>
+    <string name="font_oswald" translatable="false">Oswald</string>
+    <string name="font_raleway" translatable="false">Raleway</string>
+    <string name="font_urbanist" translatable="false">Urbanist</string>
+    <string name="font_outfit" translatable="false">Outfit</string>
+    <string name="font_playfair_display" translatable="false">Playfair Display</string>
+    <string name="font_lora" translatable="false">Lora</string>
+    <string name="font_rubik" translatable="false">Rubik</string>
+    <string name="font_dm_sans" translatable="false">DM Sans</string>
+    <string name="settings_time_format">Time format</string>
+    <string name="time_24h">24-hour</string>
+    <string name="time_12h">12-hour</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_snooze">Snooze duration</string>
+    <string name="settings_default_reminders">Default reminders for new tasks</string>
+    <string name="settings_default_reminders_desc">Pre-selected when you create a task. You can still change it for each task.</string>
+    <string name="settings_tasks">Tasks</string>
+    <string name="settings_archive_after">Auto-archive completed tasks after</string>
+    <string name="settings_never">Never</string>
+    <string name="settings_week_start">First day of the week</string>
+    <string name="week_monday">Monday</string>
+    <string name="week_sunday">Sunday</string>
+    <string name="duration_15m">15 min</string>
+    <string name="duration_30m">30 min</string>
+    <string name="duration_1h">1 hour</string>
+    <string name="duration_3h">3 hours</string>
+    <plurals name="days_count">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+    <string name="archive_info_never">Completed tasks are not archived automatically.</string>
+
+    <!-- About (Settings card) -->
+    <string name="settings_about">About</string>
+    <string name="settings_about_desc">App information and developer contact.</string>
+    <string name="settings_about_open">View About</string>
+
+    <!-- About screen -->
+    <string name="about_tagline">Organize your tasks, manage your deadlines.</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_developed_by">Developed by</string>
+    <string name="about_developer_name" translatable="false">Gewol (Didik Pribadi)</string>
+    <string name="about_role">Independent Developer</string>
+    <string name="about_description">TugasKu is made to help you manage tasks and deadlines more easily.</string>
+    <string name="about_contact">Contact developer</string>
+    <string name="about_send_email">Send email</string>
+    <string name="about_email_subject">Feedback for TugasKu</string>
+    <string name="about_copyright">© 2026 Gewol (Didik Pribadi). Hak cipta dilindungi.</string>
+    <string name="about_follow_me">Follow me</string>
+    <string name="about_open_github">Open GitHub</string>
+    <string name="about_open_instagram">Open Instagram</string>
+    <string name="about_open_tiktok">Open TikTok</string>
+    <string name="about_open_youtube">Open YouTube</string>
+    <string name="about_open_email">Open email</string>
+
+    <!-- Priority, subtasks, course colors -->
+    <string name="priority_low">Low</string>
+    <string name="priority_medium">Medium</string>
+    <string name="priority_high">High</string>
+    <string name="editor_priority_heading">Priority</string>
+    <string name="editor_subtasks_heading">Subtasks</string>
+    <string name="editor_subtask_hint">Add a subtask</string>
+    <string name="subtask_progress">%1$d/%2$d</string>
+    <string name="editor_subject_color">Course color</string>
+    <string name="cd_color_option">Color %1$d</string>
+    <string name="cd_repeat_weekly">Repeats every week</string>
+    <string name="sort_by_deadline">Sort: deadline</string>
+    <string name="sort_by_priority">Sort: priority</string>
+    <string name="share_priority">Priority: %s</string>
+    <string name="share_subtasks">Subtasks:</string>
+
+    <!-- Backup and restore (Google Drive) -->
+    <string name="settings_data">Data</string>
+    <string name="settings_backup_desc">Back up tasks, task attachments and settings privately to your Google Drive. Restore them on another phone with the same Google account.</string>
+    <string name="backup_export">Back up to Drive</string>
+    <string name="backup_import">Restore from Drive</string>
+    <string name="restore_dialog_title">Restore from Drive?</string>
+    <string name="restore_dialog_text">All current tasks and settings will be replaced with the newest TugasKu backup in your private Google Drive. This can\'t be undone.</string>
+    <string name="restore_confirm">Restore now</string>
+    <string name="backup_saved">Backup saved to Google Drive</string>
+    <string name="backup_failed">Could not back up to Google Drive</string>
+    <plurals name="restore_success">
+        <item quantity="one">%d task restored</item>
+        <item quantity="other">%d tasks restored</item>
+    </plurals>
+    <string name="restore_invalid">The TugasKu backup in Drive is damaged or uses an unsupported format</string>
+    <string name="restore_too_new">This backup was made with a newer version of TugasKu</string>
+    <string name="restore_failed">Could not restore from Google Drive</string>
+    <string name="drive_not_google">Link a Google account first to use Drive backup</string>
+    <string name="drive_auth">Please confirm your Google account, then try again</string>
+    <string name="drive_api">Google Drive permission is not available yet. Enable Drive API for this app.</string>
+    <string name="drive_network">Check your internet connection and try again</string>
+    <string name="drive_not_found">No TugasKu backup found in Google Drive</string>
+    <string name="drive_permission_title">Google Drive permission</string>
+    <string name="drive_permission_text">TugasKu needs access to a private folder in Google Drive to save and restore backups. Only this app can see that folder. Google will ask you to confirm.</string>
+    <string name="drive_permission_confirm">Allow &amp; continue</string>
+    <string name="drive_auth_waiting">Waiting for Google confirmation…</string>
+    <string name="drive_preparing">Preparing backup…</string>
+    <string name="drive_uploading">Uploading backup…</string>
+    <string name="drive_downloading">Downloading backup…</string>
+    <string name="drive_applying">Restoring data…</string>
+    <string name="drive_progress_size">%1$s of %2$s</string>
+    <string name="drive_progress_bytes">%1$s processed</string>
+    <string name="drive_progress_percent">%1$d%%</string>
+    <string name="drive_cancelled">Google confirmation cancelled</string>
+
+    <!-- Theme colors -->
+    <string name="settings_theme_color">Theme color</string>
+    <string name="theme_color_purple">Purple</string>
+    <string name="theme_color_blue">Blue</string>
+    <string name="theme_color_teal">Teal</string>
+    <string name="theme_color_green">Green</string>
+    <string name="theme_color_orange">Orange</string>
+    <string name="theme_color_pink">Pink</string>
+    <string name="theme_color_red">Red</string>
+    <string name="theme_color_amber">Yellow</string>
+    <string name="theme_color_sky">Sky blue</string>
+    <string name="theme_color_violet">Violet</string>
+    <string name="theme_color_brown">Brown</string>
+    <string name="theme_color_slate">Slate</string>
+
+    <!-- Motivational phrases shown under the app title (typewriter effect) -->
+    <string-array name="taglines">
+        <item>Organize your tasks, never be late</item>
+        <item>One task done, one less thing to worry about</item>
+        <item>Start small, what matters is that you start</item>
+        <item>Deadlines are easy when you start early</item>
+        <item>Pick the one thing that matters most today</item>
+        <item>Do it now, relax later</item>
+        <item>Slow progress is still progress, keep going</item>
+        <item>A short break is fine, giving up is not</item>
+        <item>Break big tasks into small steps</item>
+        <item>You have come this far, keep going</item>
+        <item>Write it down now before you forget</item>
+        <item>Focus for 25 minutes, the rest will follow</item>
+        <item>A tidy task list, a calm mind</item>
+    </string-array>
+
+    <!-- Statistics -->
+    <string name="stats_title">Statistics</string>
+    <string name="stats_empty">Add some tasks and your statistics will appear here</string>
+    <string name="stats_on_time">On time</string>
+    <string name="stats_weekly_title">Completed per week</string>
+    <string name="stats_this_week">This week: %1$d</string>
+    <string name="stats_week_cd">Week of %1$s: %2$d completed</string>
+    <string name="stats_ontime_title">On-time rate</string>
+    <string name="stats_ontime_detail">%1$d of %2$d tasks finished before the deadline</string>
+    <string name="stats_ontime_none">No completed tasks yet</string>
+    <plurals name="stats_old_data">
+        <item quantity="one">%d older task is not counted because its completion time was not recorded</item>
+        <item quantity="other">%d older tasks are not counted because their completion time was not recorded</item>
+    </plurals>
+    <string name="stats_subject_title">Tasks per course</string>
+    <string name="stats_subject_hint">The solid part is completed</string>
+    <string name="stats_subject_count">%1$d/%2$d</string>
+
+    <!-- Pembaruan aplikasi -->
+    <string name="update_title">Update available</string>
+    <string name="update_message">Version %1$s is available (you have %2$s).</string>
+    <string name="update_now">Update</string>
+    <string name="update_later">Later</string>
+    <string name="update_downloading">Downloading update…</string>
+    <string name="update_failed">Download failed. Check your connection and try again.</string>
+    <string name="update_permission_hint">Allow installing from TugasKu, go back, then tap Update again.</string>
+    <string name="update_check">Check for updates</string>
+    <string name="update_checking">Checking…</string>
+    <string name="update_latest">You are on the latest version.</string>
+    <string name="update_check_failed">Couldn\'t check for updates. Check your connection.</string>
+    <!-- Notification history -->
+    <string name="nh_title">Notifications</string>
+    <string name="nh_filter_all">All</string>
+    <string name="nh_filter_deadline">Deadlines</string>
+    <string name="nh_filter_pending">Not done</string>
+    <string name="nh_filter_update">Updates</string>
+    <string name="nh_empty">No notifications yet. Deadline reminders and app updates will show up here.</string>
+    <string name="nh_empty_filter">Nothing in this filter.</string>
+    <string name="nh_mark_all_read">Mark all as read</string>
+    <string name="nh_clear_all">Clear all</string>
+    <string name="nh_clear_title">Clear history?</string>
+    <string name="nh_clear_text">All notification history will be deleted. Your tasks won\'t be affected.</string>
+    <string name="nh_clear_confirm">Clear</string>
+    <string name="nh_remove">Remove</string>
+    <string name="nh_status_pending">Not done yet</string>
+    <string name="nh_status_done">Done</string>
+    <string name="nh_status_gone">Task deleted</string>
+    <string name="nh_update_title">Update available</string>
+    <string name="nh_update_message">Version %1$s is ready. Tap to update.</string>
+    <!-- Daily digest -->
+    <string name="digest_channel_name">Daily summary</string>
+    <string name="digest_channel_desc">A morning summary of today\'s tasks</string>
+    <string name="digest_title">Daily summary</string>
+    <plurals name="digest_due_today">
+        <item quantity="one">%d task due today</item>
+        <item quantity="other">%d tasks due today</item>
+    </plurals>
+    <plurals name="digest_due_tomorrow">
+        <item quantity="one">%d task due tomorrow</item>
+        <item quantity="other">%d tasks due tomorrow</item>
+    </plurals>
+    <string name="digest_overdue">%d overdue</string>
+    <string name="digest_more">+%d more</string>
+    <string name="digest_setting_title">Daily summary</string>
+    <string name="digest_setting_desc">A morning notification with today\'s tasks. Not sent when nothing is due.</string>
+    <string name="digest_setting_time">Send at</string>
+    <!-- About: report, what's new, update status -->
+    <string name="about_report">Report a problem</string>
+    <string name="about_report_subject">TugasKu problem report (v%s)</string>
+    <string name="about_report_hint">Describe the problem here (what you did and what happened):</string>
+    <string name="about_release_notes">Release notes</string>
+    <string name="about_whats_new">Notes for version %s</string>
+    <string name="about_release_empty">Release notes aren\'t available yet.</string>
+    <string name="about_release_show_more">Show %d more changes</string>
+    <string name="about_release_show_less">Show less</string>
+    <string name="about_update_current">Up to date</string>
+    <string name="about_update_available">Version %s available</string>
+    <string name="about_last_never">Not checked yet</string>
+    <string name="about_last_today">Last checked today, %s</string>
+    <string name="about_last_yesterday">Last checked yesterday, %s</string>
+    <string name="about_last_date">Last checked %1$s, %2$s</string>
+
+    <!-- Tags, group tasks, templates -->
+    <string name="editor_tags_heading">Tags</string>
+    <string name="editor_tag_hint">Add a tag (e.g. exam)</string>
+    <string name="editor_group_heading">Group task</string>
+    <string name="editor_member_hint">Add a member</string>
+    <string name="editor_split_note">Task division (e.g. Andi: chapter 2)</string>
+    <string name="template_use">Use a template</string>
+    <string name="template_save">Save as template</string>
+    <string name="template_name_label">Template name</string>
+    <string name="template_pick_title">Choose a template</string>
+    <string name="template_saved">Template saved</string>
+    <string name="template_none">No templates yet. Open the task editor and tap \"Save as template\".</string>
+    <string name="template_delete_title">Delete template?</string>
+    <string name="template_delete_text">\"%1$s\" will be removed. Existing tasks are not affected.</string>
+    <string name="settings_templates">Task templates</string>
+    <string name="share_tags">Tags: %s</string>
+    <string name="share_members">Group members: %s</string>
+    <string name="share_split">Task division:</string>
+    <plurals name="template_subtasks">
+        <item quantity="one">%d subtask</item>
+        <item quantity="other">%d subtasks</item>
+    </plurals>
+
+    <!-- Welcome / login -->
+    <string name="google_web_client_id" translatable="false">358432806121-q4ctemncpr547dd0v4kli4hoelsbospj.apps.googleusercontent.com</string>
+    <string name="auth_google_failed">Couldn\'t sign in with Google. Please try again.</string>
+    <string name="auth_google_no_account">No Google account is available on this device. Add one in Settings \u2192 Accounts, then try again.</string>
+    <string name="auth_google_reauth_failed">Google sign-in failed. Register this app\'s SHA-1 and Web client ID in Google Cloud, then try again.</string>
+    <string name="auth_email_local">Signed in locally. Your tasks stay on this device.</string>
+
+    <!-- Account & login history -->
+    <string name="settings_account">Account</string>
+    <string name="settings_account_google">Signed in with Google</string>
+    <string name="settings_account_email">Signed in with email</string>
+    <string name="settings_last_login">Last sign-in: %1$s</string>
+    <string name="settings_login_count">Total sign-ins: %1$d</string>
+    <string name="settings_change_account">Change account</string>
+    <string name="settings_change_account_text">You will be asked to sign in again with another account. Your tasks and settings stay on this device.</string>
+    <string name="settings_change_photo">Change photo</string>
+    <string name="settings_remove_photo">Remove photo</string>
+    <string name="profile_photo_source_title">Profile photo</string>
+    <string name="profile_photo_pick_gallery">Choose from gallery</string>
+    <string name="profile_photo_take_camera">Take a photo</string>
+    <string name="permission_camera_denied">Camera permission is needed to take a photo.</string>
+    <string name="profile_photo_hint">Max 10 MB. Your photo is center-cropped and saved at 256 × 256 px to stay light.</string>
+    <string name="cd_profile_photo">Profile photo</string>
+    <string name="profile_photo_saved">Profile photo updated</string>
+    <string name="profile_photo_removed">Profile photo removed</string>
+    <string name="profile_photo_too_large">Photo is too large. Choose an image under 10 MB.</string>
+    <string name="profile_photo_invalid">This image can\'t be used. Choose another photo.</string>
+    <string name="profile_photo_failed">Couldn\'t save the photo. Please try again.</string>
+
+    <!-- Konfigurasi Firebase (fallback saat google-services.json belum ada) -->
+    <string name="firebase_api_key" translatable="false">AIzaSyC8p_Ca1fuvNSWkyC8Qg3Gkvq0YUO3SYdM</string>
+    <string name="firebase_app_id" translatable="false">1:358432806121:android:dbed247c65b5fad8890c78</string>
+    <string name="firebase_project_id" translatable="false">tugasku-9f7be</string>
+
+    <!-- Provider & pesan autentikasi -->
+    <string name="provider_google" translatable="false">Google</string>
+    <string name="provider_github" translatable="false">GitHub</string>
+    <string name="auth_busy">Signing in, please wait...</string>
+    <string name="auth_github_failed">Couldn\'t sign in with GitHub. Please try again.</string>
+    <string name="auth_link_failed">Couldn\'t link the account. Please try again.</string>
+    <string name="auth_unlink_failed">Couldn\'t unlink the account. Please try again.</string>
+    <string name="auth_unlink_last">You need at least one sign-in method. Link another one first.</string>
+    <string name="auth_linked_google">Google is now linked to this account.</string>
+    <string name="auth_linked_github">GitHub is now linked to this account.</string>
+    <string name="auth_unlinked_google">Google has been unlinked.</string>
+    <string name="auth_unlinked_github">GitHub has been unlinked.</string>
+    <string name="settings_account_github">Signed in with GitHub</string>
+    <string name="settings_account_local">Local account (no linked sign-in)</string>
+    <string name="settings_linked_providers">Linked sign-in methods</string>
+    <string name="settings_account_providers">You can sign in with: %1$s</string>
+    <string name="settings_link_google">Link Google</string>
+    <string name="settings_link_github">Link GitHub</string>
+    <string name="settings_unlink_google">Unlink Google</string>
+    <string name="settings_unlink_github">Unlink GitHub</string>
+    <string name="ai_file_hint">Or choose a file</string>
+    <string name="ai_file_pick">Choose file</string>
+    <string name="ai_file_selected">File: %1$s</string>
+    <string name="ai_file_remove">Remove file</string>
+    <string name="ai_file_supported">PDF, DOCX, XLSX, PPTX, or text</string>
+    <string name="ai_source_file">From file: %1$s</string>
+    <string name="ai_source_text">From pasted text</string>
+    <string name="ai_error_file_type">This file type is not supported yet. Use PDF, DOCX, XLSX, PPTX, or text.</string>
+    <string name="ai_error_file_size">The file is too large. The limit is 10 MB.</string>
+    <string name="ai_error_file_read">The file could not be read. Try another file or copy its text.</string>
+    <string name="settings_notification_permission">Notification permission</string>
+    <string name="settings_notification_permission_desc">Needed so task reminders and the daily digest appear on your device.</string>
+    <string name="settings_notification_permission_allowed">Allowed</string>
+    <string name="settings_notification_permission_denied">Not allowed</string>
+    <string name="settings_notification_permission_open">Open settings</string>
+    <string name="permission_status_allowed">Allowed</string>
+    <string name="permission_status_denied">Not allowed</string>
+    <string name="permission_open_settings">Open settings</string>
+    <string name="permission_camera_title">Camera permission</string>
+    <string name="permission_camera_desc">Optional. Used only when you choose to take a profile photo with the camera.</string>
+    <string name="permission_media_title">Photos &amp; media</string>
+    <string name="permission_media_system_picker">System picker, no permission needed</string>
+    <string name="notification_permission_title">Allow notifications?</string>
+    <string name="notification_permission_message">TugasKu uses notifications to show task reminders and your daily digest. You can change this later in Settings.</string>
+    <string name="notification_permission_allow">Allow</string>
+    <string name="notification_permission_later">Not now</string>
+    <string name="ai_retry">Retry</string>
+    <string name="ai_input_counter">%1$d / %2$d characters</string>
+    <string name="ai_error_input_limit">Text is too long. Maximum 8,000 characters.</string>
+    <string name="ai_file_size_label">Size: %1$s</string>
+    <string name="ai_size_unknown">unknown</string>
+    <string name="ai_deadline_unset">not set</string>
+    <string name="ai_validation_title_required">Task title is required.</string>
+    <string name="ai_validation_title_long">Title is too long (maximum 120 characters).</string>
+    <string name="ai_validation_note_long">Note is too long (maximum 2,000 characters).</string>
+    <string name="ai_validation_deadline_past">The deadline has passed. Choose a future time.</string>
+    <string name="restore_preview_title">Backup preview</string>
+    <string name="restore_preview_text">Backup from %1$s (%2$s) contains %3$d tasks and %4$d attachments.</string>
+    <string name="restore_preview_local">Currently on this device: %1$d tasks.</string>
+    <string name="restore_preview_policy">Conflict policy: the backup replaces all tasks and settings on this device. Local tasks are not merged.</string>
+    <string name="restore_preview_confirm">Replace with backup</string>
+    <string name="restore_time_unknown">time unknown</string>
+    <string name="widget_description">See your nearest tasks without opening the app.</string>
+    <string name="widget_preview_title">Sample task</string>
+    <string name="widget_preview_info">Today • Study</string>
+    <string name="widget_preview_count">3 tasks</string>
+    <string name="widget_upcoming">Up next</string>
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_archive">Archive</string>
+    <string name="theme_color_emerald">Emerald</string>
+    <string name="home_greeting">Welcome back</string>
+    <string name="home_greeting_morning">Good morning</string>
+    <string name="home_greeting_afternoon">Good afternoon</string>
+    <string name="home_greeting_evening">Good evening</string>
+    <string name="home_greeting_night">Good night</string>
+    <string name="ai_quick_copy">Copy</string>
+    <string name="ai_quick_copy_done">Reply copied</string>
+    <string name="ai_quick_task">Task</string>
+    <string name="ai_quick_note">Note</string>
+    <string name="ai_quick_note_title">AI note</string>
+    <string name="ai_quick_improve">Retry</string>
+    <string name="ai_quick_improve_with">Answer this question again more clearly: %1$s</string>
+    <string name="stats_insight_title">Insight</string>
+    <string name="stats_insight_week">This week you completed %1$d%% of your tasks. Most active subject: %2$s.</string>
+    <string name="stats_insight_idle">No tasks or completions this week yet. Start with one small task.</string>
+    <string name="snackbar_archived">Task archived</string>
+    <string name="snackbar_unarchived">Task restored from archive</string>
+</resources>

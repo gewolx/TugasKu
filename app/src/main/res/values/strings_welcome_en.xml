@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="welcome_headline">All your tasks, neatly stacked</string>
+    <string name="welcome_by_gewol">by Gewol</string>
+    <string name="welcome_hero_headline">Organize tasks,\nreach your goals.</string>
+    <string name="welcome_subtitle">Track deadlines, get reminders, and finish assignments on time.</string>
+    <string name="welcome_legal_terms">Terms of Service</string>
+    <string name="welcome_legal_privacy">Privacy Policy</string>
+    <string name="welcome_sign_up_email">Continue with email</string>
+    <string name="welcome_google">Continue with Google</string>
+    <string name="welcome_github">Continue with GitHub</string>
+    <string name="welcome_have_account">Already have an account?</string>
+    <string name="welcome_sign_in">Sign in</string>
+    <string name="welcome_skip">Skip for now</string>
+
+    <string name="welcome_sample_1">Lab report</string>
+    <string name="welcome_sample_2">Group presentation</string>
+    <string name="welcome_sample_3">Chapter 4 quiz</string>
+    <string name="welcome_subject_1">Databases</string>
+    <string name="welcome_subject_2">Entrepreneurship</string>
+    <string name="welcome_subject_3">Statistics</string>
+
+    <string name="auth_sign_in_title">Welcome back</string>
+    <string name="auth_sign_up_title">Create your account</string>
+    <string name="auth_email">Email</string>
+    <string name="auth_password">Password</string>
+    <string name="auth_confirm_password">Confirm password</string>
+    <string name="auth_error_email">Enter a valid email address</string>
+    <string name="auth_error_password">Password must be at least 6 characters</string>
+    <string name="auth_error_mismatch">Passwords do not match</string>
+    <string name="auth_submit_sign_in">Sign in</string>
+    <string name="auth_submit_sign_up">Sign up</string>
+    <string name="auth_no_account">Don\'t have an account?</string>
+    <string name="auth_show_password">Show password</string>
+    <string name="auth_hide_password">Hide password</string>
+    <string name="auth_social_not_ready">Google and GitHub sign-in are not set up yet</string>
+
+    <string name="auth_forgot_password">Forgot password?</string>
+    <string name="auth_reset_password_sent">Password reset link sent to your email.</string>
+
+    <!-- Lupa kata sandi: form, konfirmasi aman, dan kirim ulang -->
+    <string name="reset_title">Forgot password?</string>
+    <string name="reset_description">Enter the email registered with TugasKu. We\'ll send a link to create a new password.</string>
+    <string name="reset_send">Send reset link</string>
+    <string name="reset_sending">Sending...</string>
+    <string name="reset_email_sent_title">Check your email</string>
+    <string name="reset_confirmation">If the email address is registered, we\'ll send a link to reset your password.</string>
+    <string name="reset_check_inbox">Check your inbox and spam folder.</string>
+    <string name="reset_resend">Resend email</string>
+    <string name="reset_resend_countdown">Resend in %1$d s</string>
+    <string name="reset_change_email">Use another email</string>
+    <string name="reset_back_to_sign_in">Back to sign in</string>
+    <string name="reset_error_generic">The email wasn\'t sent. Check your internet connection and try again.</string>
+    <string name="auth_email_failed">Couldn\'t continue with email. Please try again.</string>
+    <string name="auth_error_weak_password">Password is too weak. Use at least 6 characters.</string>
+    <string name="auth_error_email_in_use">This email is already registered. Try signing in.</string>
+    <string name="auth_link_title">Account already registered</string>
+    <string name="auth_link_text">The email %1$s is already registered with another sign-in method. Sign in with that method first, then TugasKu will link this account automatically.</string>
+    <string name="auth_link_text_generic">This email is already registered with another sign-in method. Sign in with that method first, then TugasKu will link this account automatically.</string>
+    <string name="auth_link_google">Sign in with Google</string>
+    <string name="auth_link_email">Sign in with email</string>
+    <string name="auth_link_required">This email is already registered with another sign-in method. Sign in with that method first.</string>
+    <string name="auth_collision_sign_in_email">This email is already registered. Sign in with your email and password first, then try GitHub again to link it.</string>
+    <string name="auth_collision_sign_in_google">This email is already registered. Sign in with Google first, then try GitHub again to link it.</string>
+    <string name="auth_error_wrong_password">Incorrect password. Please try again.</string>
+    <string name="auth_error_user_not_found">No account found for this email. Please sign up.</string>
+    <string name="auth_error_too_many_requests">Too many attempts. Please wait a moment and try again.</string>
+    <string name="auth_error_network">No internet connection. Please try again.</string>
+    <string name="auth_error_user_disabled">This account has been disabled.</string>
+    <string name="auth_error_provider_disabled">Email sign-in is not enabled.</string>
+    <string name="auth_error_invalid_api_key">Firebase configuration is invalid. Check the API key restrictions and SHA fingerprint in Firebase Console, then try again.</string>
+    <string name="auth_error_app_not_authorized">This app is not authorized to use Firebase. Register the package name and SHA fingerprint in Firebase Console.</string>
+    <string name="auth_no_browser">No browser is available on this device. Install a browser or Android System WebView, then try again.</string>
+    <string name="auth_sign_in_hint">Sign in to continue</string>
+    <string name="auth_or_continue">or continue with</string>
+    <string name="auth_remember_email">Remember email</string>
+</resources>

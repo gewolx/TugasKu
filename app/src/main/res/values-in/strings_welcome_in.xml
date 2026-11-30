@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="welcome_headline">Semua tugasmu, tertata rapi</string>
+    <string name="welcome_by_gewol">by Gewol</string>
+    <string name="welcome_hero_headline">Atur tugas,\ncapai targetmu.</string>
+    <string name="welcome_subtitle">Pantau tenggat, dapatkan pengingat, dan selesaikan tugas tepat waktu.</string>
+    <string name="welcome_legal_terms">Syarat &amp; Ketentuan</string>
+    <string name="welcome_legal_privacy">Kebijakan Privasi</string>
+    <string name="welcome_sign_up_email">Lanjutkan dengan email</string>
+    <string name="welcome_google">Lanjutkan dengan Google</string>
+    <string name="welcome_github">Lanjutkan dengan GitHub</string>
+    <string name="welcome_have_account">Sudah punya akun?</string>
+    <string name="welcome_sign_in">Masuk</string>
+    <string name="welcome_skip">Lewati dulu</string>
+
+    <string name="welcome_sample_1">Laporan praktikum</string>
+    <string name="welcome_sample_2">Presentasi kelompok</string>
+    <string name="welcome_sample_3">Kuis Bab 4</string>
+    <string name="welcome_subject_1">Basis Data</string>
+    <string name="welcome_subject_2">Kewirausahaan</string>
+    <string name="welcome_subject_3">Statistika</string>
+
+    <string name="auth_sign_in_title">Selamat datang kembali</string>
+    <string name="auth_sign_up_title">Buat akunmu</string>
+    <string name="auth_email">Email</string>
+    <string name="auth_password">Kata sandi</string>
+    <string name="auth_confirm_password">Konfirmasi kata sandi</string>
+    <string name="auth_error_email">Masukkan alamat email yang valid</string>
+    <string name="auth_error_password">Kata sandi minimal 6 karakter</string>
+    <string name="auth_error_mismatch">Kata sandi tidak sama</string>
+    <string name="auth_submit_sign_in">Masuk</string>
+    <string name="auth_submit_sign_up">Daftar</string>
+    <string name="auth_no_account">Belum punya akun?</string>
+    <string name="auth_show_password">Tampilkan kata sandi</string>
+    <string name="auth_hide_password">Sembunyikan kata sandi</string>
+    <string name="auth_social_not_ready">Masuk dengan Google dan GitHub belum disiapkan</string>
+
+    <string name="auth_forgot_password">Lupa kata sandi?</string>
+    <string name="auth_reset_password_sent">Tautan reset password sudah dikirim ke email Anda.</string>
+
+    <!-- Lupa kata sandi: form, konfirmasi aman, dan kirim ulang -->
+    <string name="reset_title">Lupa kata sandi?</string>
+    <string name="reset_description">Masukkan email yang terdaftar di TugasKu. Kami akan mengirim tautan untuk membuat kata sandi baru.</string>
+    <string name="reset_send">Kirim tautan reset</string>
+    <string name="reset_sending">Mengirim...</string>
+    <string name="reset_email_sent_title">Periksa email Anda</string>
+    <string name="reset_confirmation">Jika alamat email terdaftar, kami akan mengirimkan tautan untuk mengatur ulang kata sandi.</string>
+    <string name="reset_check_inbox">Periksa kotak masuk dan folder spam Anda.</string>
+    <string name="reset_resend">Kirim ulang email</string>
+    <string name="reset_resend_countdown">Kirim ulang dalam %1$d detik</string>
+    <string name="reset_change_email">Ganti email</string>
+    <string name="reset_back_to_sign_in">Kembali ke masuk</string>
+    <string name="reset_error_generic">Email belum terkirim. Periksa koneksi internet lalu coba lagi.</string>
+    <string name="auth_email_failed">Gagal melanjutkan dengan email. Silakan coba lagi.</string>
+    <string name="auth_error_weak_password">Kata sandi terlalu lemah. Gunakan minimal 6 karakter.</string>
+    <string name="auth_error_email_in_use">Email ini sudah terdaftar. Coba masuk saja.</string>
+    <string name="auth_link_title">Akun sudah terdaftar</string>
+    <string name="auth_link_text">Email %1$s sudah terdaftar dengan metode masuk lain. Masuk dengan metode itu dulu, lalu TugasKu akan menghubungkan akun ini otomatis.</string>
+    <string name="auth_link_text_generic">Email ini sudah terdaftar dengan metode masuk lain. Masuk dengan metode itu dulu, lalu TugasKu akan menghubungkan akun ini otomatis.</string>
+    <string name="auth_link_google">Masuk dengan Google</string>
+    <string name="auth_link_email">Masuk dengan email</string>
+    <string name="auth_link_required">Email ini sudah terdaftar dengan metode masuk lain. Masuk dengan metode itu dulu.</string>
+    <string name="auth_collision_sign_in_email">Email ini sudah terdaftar. Masuk dengan email dan kata sandi dulu, lalu coba GitHub lagi untuk menautkannya.</string>
+    <string name="auth_collision_sign_in_google">Email ini sudah terdaftar. Masuk dengan Google dulu, lalu coba GitHub lagi untuk menautkannya.</string>
+    <string name="auth_error_wrong_password">Kata sandi salah. Silakan coba lagi.</string>
+    <string name="auth_error_user_not_found">Akun dengan email ini belum ada. Silakan daftar.</string>
+    <string name="auth_error_too_many_requests">Terlalu banyak percobaan. Tunggu sebentar, lalu coba lagi.</string>
+    <string name="auth_error_network">Tidak ada koneksi internet. Silakan coba lagi.</string>
+    <string name="auth_error_user_disabled">Akun ini sudah dinonaktifkan.</string>
+    <string name="auth_error_provider_disabled">Masuk dengan email belum diaktifkan.</string>
+    <string name="auth_error_invalid_api_key">Konfigurasi Firebase tidak valid. Periksa pembatasan API key dan sidik jari SHA di Firebase Console, lalu coba lagi.</string>
+    <string name="auth_error_app_not_authorized">Aplikasi ini belum diizinkan memakai Firebase. Daftarkan package name dan sidik jari SHA di Firebase Console.</string>
+    <string name="auth_no_browser">Browser tidak tersedia di perangkat ini. Pasang browser atau Android System WebView, lalu coba lagi.</string>
+    <string name="auth_sign_in_hint">Masuk untuk melanjutkan</string>
+    <string name="auth_or_continue">atau lanjutkan dengan</string>
+    <string name="auth_remember_email">Ingat email</string>
+</resources>

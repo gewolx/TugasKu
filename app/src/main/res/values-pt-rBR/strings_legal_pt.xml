@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legal_ai_chat_note">O chat de IA opcional envia suas mensagens e o conteúdo de arquivos anexos para o Google Gemini apenas quando você os envia. O histórico do chat fica na memória enquanto a tela está aberta e não é armazenado pelo TugasKu. Os rascunhos de tarefas ainda exigem sua revisão e o salvamento.</string>
+    <string name="legal_contact_action">Enviar e-mail</string>
+    <string name="legal_contact_body">Dúvidas sobre sua conta, seus dados ou estes documentos podem ser enviadas por e-mail.</string>
+    <string name="legal_contact_title">Entre em contato com o operador</string>
+    <string name="legal_document_label">DOCUMENTO DO APLICATIVO</string>
+    <string name="legal_last_updated">Última atualização: %1$s</string>
+    <string name="legal_no_email_app">Nenhum app de e-mail está disponível neste dispositivo.</string>
+    <string name="legal_privacy_intro">Esta política explica quais dados o TugasKu usa, onde eles ficam armazenados e quais serviços estão envolvidos. Suas referências principais são Indonesia Law No. 27 of 2022 on Personal Data Protection, Law No. 11 of 2008 on Electronic Information and Transactions as amended by Law No. 19 of 2016 and Law No. 1 of 2024, e a Google Play User Data policy. Para contexto global, também considera os princípios do EU GDPR e UK GDPR, CCPA/CPRA, LGPD, PIPEDA, APPI e PDPA. Este documento não é uma cópia da política do Google, não é aconselhamento jurídico e não garante conformidade total em todas as jurisdições.</string>
+    <string name="legal_privacy_title">Política de Privacidade</string>
+    <string name="legal_summary_title">Em resumo</string>
+    <string name="legal_terms_intro">Estes termos explicam como o TugasKu pode ser usado. O TugasKu é um organizador de tarefas independente e não é um produto do Google.</string>
+    <string name="legal_terms_title">Termos de Serviço</string>
+    <string name="legal_update_date">27 October 2026 (v2.0)</string>
+    <string-array name="legal_privacy_bodies">
+        <item>Quando você entra, o Firebase Auth processa seu e-mail e senha ou um identificador do Google/GitHub. O app armazena UID, e-mail, nome, URL da foto de perfil, provedor de login, provedores vinculados e quantidade/horário de logins no seu dispositivo. Senhas não são gravadas no armazenamento do app e tokens não são armazenados explicitamente pelo app. Sessões de login são gerenciadas pelos SDKs do Firebase e do Google. Uma foto de perfil personalizada que você escolhe é recortada para 256x256 px e salva localmente como arquivo privado do app; ela não é enviada a um servidor operado pelo app. Se você solicitar uma redefinição de senha, seu endereço de e-mail é enviado para a Cloud Function da TugasKu para que possamos enviar o e-mail apropriado: um link de redefinição para uma conta registrada ou um aviso de que nenhuma conta está registrada com esse endereço. A TugasKu não grava esse endereço nos logs do aplicativo nem da função.</item>
+        <item>Os dados de tarefas que você insere, como título, nota, disciplina, professor, prazo, lembretes, prioridade, tags, subtarefas, membros, divisão de trabalho, status, anexos e modelos, são usados para exibir, lembrar, arquivar e restaurar tarefas. As configurações de tema, idioma, adiamento e resumo diário personalizam o app.</item>
+        <item>Os dados do app ficam principalmente no dispositivo, em SharedPreferences privados, arquivos internos para anexos e a foto de perfil personalizada, e cache para atualizações. O app declara android:allowBackup=true, portanto o backup do Android pode se aplicar dependendo do seu dispositivo e da sua conta. Quando você usa o backup do Drive, um arquivo binário com tarefas, anexos das tarefas, configurações e modelos é enviado ao appDataFolder da sua conta do Google Drive. Essa pasta fica oculta no My Drive e só pode ser acessada por este app para a sua conta do Google.</item>
+        <item>Os serviços envolvidos são Firebase Authentication (Google) para contas e redefinição de senha, Credential Manager e Google Play services para login com Google, GitHub OAuth para login com GitHub, GitHub raw content e GitHub Releases para verificações de versão e downloads de atualização, Google Drive API para backup e restauração opcionais, Google Gemini por meio do Firebase AI Logic para reconhecimento de texto e arquivos quando você solicita, e o sistema de alarme e notificações do dispositivo para lembretes. Se você usar Compartilhar, texto ou um arquivo é passado a outro app escolhido por você. O código do app não contém anúncios, analytics nem relatórios de falhas, e não envia dados de tarefas a um servidor operado pelo app. E-mails de redefinição de senha são enviados por meio da Cloud Function da TugasKu e do Gmail SMTP.</item>
+        <item>Quando você usa o chat de IA de propósito, as mensagens que envia e o conteúdo dos arquivos anexados são enviados ao Google Gemini por meio do Firebase AI Logic. Documentos do Office e arquivos de texto são extraídos no seu dispositivo e o texto é enviado; arquivos PDF são enviados como arquivos. O envio acontece somente depois que você toca em Enviar; mensagens ou arquivos em outras partes do aplicativo ou em outros aplicativos nunca são enviados automaticamente. O histórico do chat fica na memória enquanto a tela está aberta e não é armazenado pelo TugasKu. Se você pedir ao assistente para criar uma tarefa, o resultado é um rascunho editável salvo somente depois que você toca em Salvar. O TugasKu não usa esses dados para anúncios ou análise, nem os envia a um servidor do aplicativo. Não inclua dados sensíveis porque o conteúdo dos arquivos é processado por serviços do Google.</item>
+        <item>Os dados ficam armazenados em modo privado do app. O app não aplica criptografia adicional aos dados das tarefas. Mantenha o dispositivo bloqueado e evite compartilhá-lo. Senhas e tokens não são gravados no SharedPreferences pelo app.</item>
+        <item>As tarefas permanecem até você excluí-las. A lixeira é esvaziada após 7 dias, o histórico de notificações fica limitado a 100 registros e anexos órfãos são removidos após mais de 1 dia. O histórico de login é mantido intencionalmente quando você troca de conta. Uma foto de perfil personalizada permanece até você removê-la; ao trocar de conta, ela fica oculta para a nova conta. A retenção da conta segue a existência da sua conta Firebase até você solicitar a exclusão pelo e-mail de contato; os dados locais permanecem até você excluí-los manualmente ou gerenciá-los por meio dos backups que você cria.</item>
+        <item>O app ainda não oferece a exclusão da conta Firebase dentro do TugasKu. Trocar de conta apenas encerra a sessão no Firebase/Google e limpa os dados locais da sessão; tarefas, configurações e histórico de login não são excluídos. Você pode excluir tarefas manualmente, esvaziar a lixeira ou solicitar a exclusão da conta enviando um e-mail para gewol.dev@gmail.com.</item>
+        <item>Sob Indonesia Law No. 27 of 2022 on Personal Data Protection (including applicable amendments), você pode solicitar informações, acesso e uma cópia dos seus dados, correção, exclusão ou cessação do processamento, retirada do consentimento, restrição do processamento, objeção, indenização e portabilidade de dados conforme previsto em lei. Entre em contato com o operador pelo e-mail abaixo. Responderemos de acordo com as regras aplicáveis e nossa capacidade.</item>
+        <item>Esta política segue a data de lançamento do app mostrada no topo desta página. As alterações serão exibidas nesta página. Consulte esta página de tempos em tempos.</item>
+        <item>Na Indonésia, o TugasKu leva em conta Law No. 27 of 2022 on Personal Data Protection (as adjusted by Law No. 1 of 2026 and Constitutional Court Decision No. 151/PUU-XXII/2024), Law No. 11 of 2008 on Electronic Information and Transactions as amended by Law No. 19 of 2016 and Law No. 1 of 2024, Government Regulation No. 71 of 2019 on Electronic Systems and Transactions, e Government Regulation No. 33 of 2026 implementing the PDP Law, que entra em vigor em 16 January 2027. Para contexto global, usamos princípios comparáveis de proteção de dados como referências de projeto: EU GDPR e UK GDPR, CCPA/CPRA na Califórnia, LGPD no Brasil, PIPEDA no Canadá, APPI no Japão e PDPA em Singapura. A menção a eles não significa que o app seja certificado, esteja plenamente sujeito a eles ou tenha sido considerado conforme por qualquer autoridade; as obrigações legais ainda dependem da sua jurisdição e da sua relação com o operador.</item>
+        <item>O TugasKu é operado por Gewol (Didik Pribadi). Contato: gewol.dev@gmail.com. Este documento usa a Google Play User Data policy, Law No. 27 of 2022 e as referências globais acima como orientação; não é uma cópia da política do Google, não é aconselhamento jurídico e não alega aprovação do Google nem conformidade legal total.</item>
+    </string-array>
+    <string-array name="legal_privacy_headings">
+        <item>Dados que coletamos</item>
+        <item>Como os dados são usados</item>
+        <item>Armazenamento e dispositivo</item>
+        <item>Quem recebe os dados</item>
+        <item>Chat de IA e rascunhos de tarefas</item>
+        <item>Segurança</item>
+        <item>Prazo de retenção</item>
+        <item>Exclusão de conta e dados</item>
+        <item>Seus direitos</item>
+        <item>Alterações nesta política</item>
+        <item>Base legal e referências</item>
+        <item>Contato</item>
+    </string-array>
+    <string-array name="legal_privacy_summary_items">
+        <item>Os dados da conta ficam no seu dispositivo; senhas e tokens não são gravados no armazenamento do app.</item>
+        <item>Tarefas, anexos, configurações, histórico de notificações e uma foto de perfil personalizada permanecem locais.</item>
+        <item>O login usa Firebase Auth, Google e GitHub; as atualizações usam GitHub Releases.</item>
+        <item>O código do app não contém anúncios, analytics nem relatórios de falhas.</item>
+        <item>Entre em contato com o operador para solicitar a exclusão da conta ou dos dados.</item>
+        <item>Referências: PDP Law No. 27/2022, the ITE Law, Google Play User Data policy e princípios globais de privacidade.</item>
+        <item>Se você usar o chat de IA, suas mensagens e o conteúdo dos arquivos anexados vão para o Google Gemini somente depois que você as enviar; o histórico do chat fica na memória enquanto a tela estiver aberta.</item>
+    </string-array>
+    <string-array name="legal_terms_bodies">
+        <item>O TugasKu ajuda você a registrar tarefas, disciplinas, professores, prazos, notas e lembretes. Os dados das tarefas ficam armazenados principalmente no seu dispositivo. O TugasKu não é um produto do Google e não é aprovado nem suportado pelo Google.</item>
+        <item>Você pode entrar com Google, GitHub ou e-mail e senha por meio do Firebase Authentication. Vincular Google e GitHub aponta ambos os provedores para a mesma conta Firebase. Mantenha sua senha em sigilo e não compartilhe sua conta. Trocar de conta encerra a sessão atual. Se você adicionar uma foto de perfil, mantenha-a adequada; a cópia salva permanece no seu dispositivo até você removê-la.</item>
+        <item>Você é responsável pela precisão dos prazos, notas e lembretes que insere. As notificações dependem da permissão de notificações e das condições do dispositivo. Definir um lembrete não garante que o dispositivo sempre o exiba no horário exato.</item>
+        <item>Anexos são arquivos que você escolhe no dispositivo ou URLs que adiciona, e ficam armazenados localmente. Ao usar Compartilhar, o TugasKu entrega o texto a outro app por meio do seletor do sistema; você decide o destinatário. Não compartilhe conteúdo que você não tenha permissão para compartilhar.</item>
+        <item>O chat de IA é opcional. Quando você envia uma mensagem ou anexa um arquivo compatível, essa mensagem e o conteúdo do arquivo anexado são enviados ao Google Gemini por meio do Firebase AI Logic. Documentos do Office e arquivos de texto são extraídos no seu dispositivo; arquivos PDF são enviados como estão. O histórico do chat fica na memória apenas enquanto a tela está aberta e não é armazenado pelo TugasKu. Você pode pedir ao assistente para criar uma tarefa a partir do chat; o resultado sempre aparece como um rascunho editável, e nada é salvo até você tocar em Salvar. A IA pode interpretar datas ou outras informações incorretamente, então confira o rascunho. Não inclua dados sensíveis.</item>
+        <item>O app verifica se há uma versão mais nova no GitHub e pode baixar um APK do GitHub Releases. Uma atualização é instalada somente após você aprová-la. Use a fonte oficial deste aplicativo.</item>
+        <item>Use o TugasKu de forma razoável. Não o use para armazenar conteúdo ilícito ou que viole os direitos de terceiros, e não interfira no serviço. Como os dados ficam no seu dispositivo, você é responsável por protegê-lo. Se usar o backup do Drive, uma cópia binária é armazenada na pasta oculta appDataFolder da sua conta do Google\'; somente este app pode acessá-la e ela não aparece no My Drive. Mantenha sua conta do Google segura.</item>
+        <item>O app atualmente não oferece a exclusão da conta Firebase dentro do TugasKu. O operador pode limitar ou encerrar uma conta que seja usada indevidamente; solicitações relacionadas à conta podem ser enviadas para gewol.dev@gmail.com. Trocar de conta não exclui as tarefas locais; exclua-as manualmente ou entre em contato pelo e-mail abaixo.</item>
+        <item>O uso do TugasKu está sujeito à lei aplicável onde você estiver. Na Indonésia, as referências incluem Law No. 27 of 2022 on Personal Data Protection, Law No. 11 of 2008 on Electronic Information and Transactions as amended by Law No. 19 of 2016 and Law No. 1 of 2024 e seus regulamentos de implementação. Para usuários fora da Indonésia, usamos princípios comparáveis de proteção de dados como referências de projeto: EU GDPR e UK GDPR, CCPA/CPRA na Califórnia, LGPD no Brasil, PIPEDA no Canadá, APPI no Japão e PDPA em Singapura. A menção a eles não significa que o app seja certificado ou esteja plenamente sujeito a cada regulamento.</item>
+        <item>Estes termos seguem a data de lançamento do app mostrada no topo desta página. As alterações passam a valer a partir do momento em que são exibidas no app. Ao continuar usando o TugasKu após uma alteração, você entende os termos mais recentes.</item>
+    </string-array>
+    <string-array name="legal_terms_headings">
+        <item>Sobre o TugasKu</item>
+        <item>Contas e login</item>
+        <item>Tarefas, prazos e lembretes</item>
+        <item>Anexos e compartilhamento</item>
+        <item>Como usar o assistente de IA</item>
+        <item>Atualizações do app</item>
+        <item>Suas responsabilidades</item>
+        <item>Encerramento da conta</item>
+        <item>Base legal</item>
+        <item>Alterações nestes termos</item>
+    </string-array>
+    <string-array name="legal_terms_summary_items">
+        <item>O TugasKu organiza tarefas, disciplinas, professores, prazos, notas e lembretes.</item>
+        <item>Os dados das tarefas ficam armazenados principalmente no seu dispositivo.</item>
+        <item>Mantenha sua conta e sua senha em sigilo.</item>
+        <item>Os lembretes dependem da permissão de notificações e das condições do dispositivo.</item>
+        <item>As atualizações vêm do GitHub Releases e são instaladas somente após sua aprovação.</item>
+        <item>O uso do app está sujeito à lei aplicável; estes documentos seguem a versão mais recente do GitHub Releases.</item>
+        <item>O chat de IA opcional envia mensagens e o conteúdo de arquivos anexados ao Google Gemini somente quando você os envia, e os rascunhos de tarefas ainda exigem sua revisão e salvamento.</item>
+    </string-array>
+</resources>

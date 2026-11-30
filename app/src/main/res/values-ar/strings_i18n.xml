@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_copyright">© 2026 Gewol (Didik Pribadi). جميع الحقوق محفوظة.</string>
+    <string name="about_email_subject">ملاحظات حول TugasKu</string>
+    <string name="about_last_date">آخر فحص %1$s، %2$s</string>
+    <string name="about_last_today">آخر فحص اليوم، %s</string>
+    <string name="about_last_yesterday">آخر فحص أمس، %s</string>
+    <string name="about_open_instagram">فتح Instagram</string>
+    <string name="about_open_tiktok">فتح TikTok</string>
+    <string name="about_open_youtube">فتح YouTube</string>
+    <string name="about_release_show_less">عرض أقل</string>
+    <string name="about_release_show_more">عرض %d تغييرات إضافية</string>
+    <string name="about_report_hint">اذكر المشكلة هنا (ما فعلته وما حدث):</string>
+    <string name="about_report_subject">تقرير مشكلة في TugasKu (الإصدار %s)</string>
+    <string name="ago_just_now">الآن</string>
+    <string name="ai_chat_greeting">مرحبًا! يمكنني الإجابة عن أسئلة الدراسة، وشرح الموضوعات، وإنشاء أسئلة تدريبية، ومساعدتك في تخطيط المهام أو المواعيد النهائية.</string>
+    <string name="ai_chat_make_task">إنشاء مهمة من المحادثة</string>
+    <string name="ai_chat_new">محادثة جديدة</string>
+    <string name="ai_chat_open">اسأل مساعد الذكاء الاصطناعي</string>
+    <string name="ai_chat_placeholder">اسأل TugasKu أي شيء...</string>
+    <string name="ai_chat_send">إرسال</string>
+    <string name="ai_chat_suggest_answer">ساعدني في الإجابة عن سؤال امتحان</string>
+    <string name="ai_chat_suggest_deadline">لخّص مواعيدي النهائية</string>
+    <string name="ai_chat_suggest_explain">اشرح لي موضوعاً دراسياً</string>
+    <string name="ai_chat_suggest_plan">ساعدني في التخطيط لدراستي</string>
+    <string name="ai_chat_suggest_quiz">أنشئ اختباراً تدريبياً</string>
+    <string name="ai_chat_suggest_task">إنشاء مهمة من ملاحظاتي</string>
+    <string name="ai_chat_thinking">أفكر...</string>
+    <string name="ai_chat_title">مساعد الذكاء الاصطناعي</string>
+    <string name="ai_deadline_unset">غير محدد</string>
+    <string name="ai_error_input_limit">النص طويل جدًا. الحد الأقصى 8,000 حرف.</string>
+    <string name="ai_file_size_label">الحجم: %1$s</string>
+    <string name="ai_input_counter">%1$d / %2$d حرفًا</string>
+    <string name="ai_retry">إعادة المحاولة</string>
+    <string name="ai_size_unknown">غير معروف</string>
+    <string name="ai_validation_deadline_past">انتهى الموعد النهائي. اختر وقتًا في المستقبل.</string>
+    <string name="ai_validation_note_long">الملاحظة طويلة جدًا (الحد الأقصى 2,000 حرف).</string>
+    <string name="ai_validation_title_long">العنوان طويل جدًا (الحد الأقصى 120 حرفًا).</string>
+    <string name="ai_validation_title_required">عنوان المهمة مطلوب.</string>
+    <string name="archive_done">اكتملت</string>
+    <string name="archive_done_ago">اكتملت %s</string>
+    <string name="archive_info">تُؤرشف المهام المكتملة تلقائيًا بعد %d يومًا.</string>
+    <string name="archive_info_never">لا تؤرشف المهام المكتملة تلقائيًا.</string>
+    <string name="archive_tab">الأرشيف (%d)</string>
+    <string name="auth_busy">جارٍ تسجيل الدخول، يُرجى الانتظار...</string>
+    <string name="auth_collision_sign_in_email">هذا البريد الإلكتروني مسجل بالفعل. سجّل الدخول بالبريد الإلكتروني وكلمة المرور أولاً، ثم جرّب GitHub مرة أخرى لربطه.</string>
+    <string name="auth_collision_sign_in_google">هذا البريد الإلكتروني مسجل بالفعل. سجّل الدخول بـ Google أولاً، ثم جرّب GitHub مرة أخرى لربطه.</string>
+    <string name="auth_email_failed">تعذّر المتابعة عبر البريد الإلكتروني\'. يُرجى المحاولة مرة أخرى.</string>
+    <string name="auth_email_local">تم تسجيل الدخول محليًا. تبقى مهامك على هذا الجهاز.</string>
+    <string name="auth_error_app_not_authorized">هذا التطبيق غير مخوّل باستخدام Firebase. سجّل اسم الحزمة وبصمة SHA في Firebase Console.</string>
+    <string name="auth_error_email">أدخل بريدًا إلكترونيًا صحيحًا</string>
+    <string name="auth_error_email_in_use">هذا البريد مسجّل بالفعل. حاول تسجيل الدخول.</string>
+    <string name="auth_error_invalid_api_key">إعدادات Firebase غير صالحة. تحقق من قيود مفتاح API وبصمة SHA في Firebase Console، ثم حاول مرة أخرى.</string>
+    <string name="auth_error_mismatch">كلمتا المرور غير متطابقتين</string>
+    <string name="auth_error_network">لا يوجد اتصال بالإنترنت. يُرجى المحاولة مرة أخرى.</string>
+    <string name="auth_error_password">يجب ألا تقل كلمة المرور عن 6 أحرف</string>
+    <string name="auth_error_provider_disabled">تسجيل الدخول بالبريد الإلكتروني غير مفعّل.</string>
+    <string name="auth_error_too_many_requests">محاولات كثيرة جدًا. انتظر قليلًا ثم حاول مرة أخرى.</string>
+    <string name="auth_error_user_disabled">تم تعطيل هذا الحساب.</string>
+    <string name="auth_error_user_not_found">لا يوجد حساب مرتبط بهذا البريد. يُرجى إنشاء حساب.</string>
+    <string name="auth_error_weak_password">كلمة المرور ضعيفة جدًا. استخدم 6 أحرف على الأقل.</string>
+    <string name="auth_error_wrong_password">كلمة المرور غير صحيحة. يُرجى المحاولة مرة أخرى.</string>
+    <string name="auth_github_failed">تعذّر تسجيل الدخول باستخدام GitHub\'. يُرجى المحاولة مرة أخرى.</string>
+    <string name="auth_google_failed">تعذّر تسجيل الدخول باستخدام Google\'. يُرجى المحاولة مرة أخرى.</string>
+    <string name="auth_google_no_account">لا يوجد حساب Google على هذا الجهاز. أضف حسابًا من الإعدادات \u2192 الحسابات، ثم حاول مرة أخرى.</string>
+    <string name="auth_google_reauth_failed">فشل تسجيل الدخول باستخدام Google. سجّل SHA-1\' الخاص بالتطبيق ومعرّف عميل الويب في Google Cloud، ثم حاول مرة أخرى.</string>
+    <string name="auth_hide_password">إخفاء كلمة المرور</string>
+    <string name="auth_link_failed">تعذّر ربط الحساب\'. يُرجى المحاولة مرة أخرى.</string>
+    <string name="auth_link_text_generic">هذا البريد الإلكتروني مسجل بالفعل بطريقة تسجيل دخول أخرى. سجّل الدخول بتلك الطريقة أولاً، ثم سيقوم TugasKu بربط هذا الحساب تلقائياً.</string>
+    <string name="auth_linked_github">تم ربط GitHub بهذا الحساب.</string>
+    <string name="auth_linked_google">تم ربط Google بهذا الحساب.</string>
+    <string name="auth_no_browser">لا يوجد متصفح على هذا الجهاز. ثبّت متصفحًا أو Android System WebView، ثم حاول مرة أخرى.</string>
+    <string name="auth_show_password">إظهار كلمة المرور</string>
+    <string name="auth_social_not_ready">تسجيل الدخول باستخدام Google وGitHub غير مهيأ بعد</string>
+    <string name="auth_unlink_failed">تعذّر إلغاء ربط الحساب\'. يُرجى المحاولة مرة أخرى.</string>
+    <string name="auth_unlink_last">تحتاج إلى طريقة تسجيل دخول واحدة على الأقل. اربط طريقة أخرى أولًا.</string>
+    <string name="auth_unlinked_github">تم إلغاء ربط GitHub.</string>
+    <string name="auth_unlinked_google">تم إلغاء ربط Google.</string>
+    <string name="cal_legend_busy">أسبوع مزدحم (%d+)</string>
+    <string name="cal_legend_very_busy">أسبوع مزدحم جدًا (%d+)</string>
+    <string name="cd_color_option">اللون %1$d</string>
+    <string name="cd_file">ملف مرفق</string>
+    <string name="cd_photo">صورة مرفقة</string>
+    <string name="cd_repeat_weekly">يتكرر كل أسبوع</string>
+    <string name="chip_archive_trash">الأرشيف والمهملات</string>
+    <string name="chip_by_subject">حسب المادة</string>
+    <string name="dialog_empty_title">تفريغ المهملات؟</string>
+    <string name="dialog_forever_text">لا يمكن استعادة \"%s\"\'.</string>
+    <string name="dialog_forever_title">حذف نهائي؟</string>
+    <string name="dialog_trash_text">سيتم نقل \"%1$s\" إلى المهملات وحذفها نهائيًا بعد %2$d يومًا.</string>
+    <string name="digest_channel_desc">ملخص صباحي لمهام اليوم\'.</string>
+    <string name="digest_channel_name">الملخص اليومي</string>
+    <string name="digest_more">+%d أخرى</string>
+    <string name="digest_overdue">%d مهمة متأخرة</string>
+    <string name="digest_setting_desc">إشعار صباحي بمهام اليوم\'. لا يُرسل إذا لم يكن هناك ما يستحق.</string>
+    <string name="discard">تجاهل</string>
+    <string name="duration_15m">15 دقيقة</string>
+    <string name="duration_1h">ساعة واحدة</string>
+    <string name="duration_30m">30 دقيقة</string>
+    <string name="duration_3h">3 ساعات</string>
+    <string name="editor_group_heading">مهمة جماعية</string>
+    <string name="editor_member_hint">إضافة عضو</string>
+    <string name="editor_priority_heading">الأولوية</string>
+    <string name="editor_split_note">تقسيم المهمة (مثل: Andi: الفصل 2)</string>
+    <string name="editor_subject_color">لون المادة</string>
+    <string name="editor_subtask_hint">إضافة مهمة فرعية</string>
+    <string name="editor_subtasks_heading">المهام الفرعية</string>
+    <string name="editor_tag_hint">أضف وسمًا (مثل: اختبار)</string>
+    <string name="editor_tags_heading">الوسوم</string>
+    <string name="empty_confirm">تفريغ</string>
+    <string name="empty_cta_first_task">أنشئ مهمتك الأولى</string>
+    <string name="empty_urgent">لا توجد مهام عاجلة</string>
+    <string name="file_not_found">الملف غير موجود</string>
+    <string name="file_open_error">تعذّر فتح الملف</string>
+    <string name="file_open_no_app">لم يتم العثور على تطبيق لفتح هذا الملف</string>
+    <string name="font_default">الافتراضي</string>
+    <string name="hero_mark_done">وضع علامة مكتملة</string>
+    <string name="hero_next_task">أقرب مهمة</string>
+    <string name="hero_progress_count">%1$d من %2$d مكتملة</string>
+    <string name="hero_progress_title">الأيام السبعة القادمة</string>
+    <string name="home_greeting">مرحبًا بعودتك</string>
+    <string name="home_greeting_afternoon">مساء الخير</string>
+    <string name="home_greeting_evening">مساء الخير</string>
+    <string name="home_greeting_morning">صباح الخير</string>
+    <string name="home_greeting_night">تصبح على خير</string>
+    <string name="link_open_error">لا يوجد تطبيق يمكنه فتح هذا الرابط</string>
+    <string name="nav_archive">الأرشيف</string>
+    <string name="nav_tasks">المهام</string>
+    <string name="nh_clear_confirm">مسح</string>
+    <string name="nh_clear_text">سيُحذف كل سجل الإشعارات. لن تتأثر مهامك\'.</string>
+    <string name="nh_clear_title">مسح السجل؟</string>
+    <string name="nh_empty">لا توجد إشعارات بعد. ستظهر هنا تذكيرات المواعيد وتحديثات التطبيق.</string>
+    <string name="nh_empty_filter">لا شيء في هذا المرشح.</string>
+    <string name="nh_filter_deadline">المواعيد النهائية</string>
+    <string name="nh_filter_pending">غير مكتملة</string>
+    <string name="nh_filter_update">التحديثات</string>
+    <string name="nh_remove">إزالة</string>
+    <string name="nh_status_done">مكتملة</string>
+    <string name="nh_status_gone">حُذفت المهمة</string>
+    <string name="nh_status_pending">لم تُنجز بعد</string>
+    <string name="nh_update_message">الإصدار %1$s جاهز. اضغط للتحديث.</string>
+    <string name="nh_update_title">تحديث متاح</string>
+    <string name="notif_action_done">تم</string>
+    <string name="notif_action_snooze">تأجيل %1$s</string>
+    <string name="notif_channel_desc">إشعارات تذكير بمواعيد تسليم المهام</string>
+    <string name="notif_channel_name">تذكيرات المهام</string>
+    <string name="notif_channel_update_desc">إشعارات عند توفر إصدار جديد من TugasKu</string>
+    <string name="notif_channel_update_name">تحديثات التطبيق</string>
+    <string name="notif_deadline">الموعد النهائي: %1$s</string>
+    <string name="notification_permission_allow">سماح</string>
+    <string name="notification_permission_later">ليس الآن</string>
+    <string name="notification_permission_message">يستخدم TugasKu الإشعارات لعرض تذكيرات المهام والملخص اليومي. يمكنك تغيير ذلك لاحقًا في الإعدادات.</string>
+    <string name="notification_permission_title">السماح بالإشعارات؟</string>
+    <string name="permission_camera_denied">يلزم إذن الكاميرا لالتقاط صورة.</string>
+    <string name="permission_camera_desc">اختياري. يُستخدم فقط عند التقاط صورة الملف الشخصي بالكاميرا.</string>
+    <string name="permission_camera_title">إذن الكاميرا</string>
+    <string name="permission_media_system_picker">منتقي النظام، دون إذن</string>
+    <string name="permission_media_title">الصور والوسائط</string>
+    <string name="permission_open_settings">فتح الإعدادات</string>
+    <string name="permission_status_allowed">مسموح</string>
+    <string name="permission_status_denied">غير مسموح</string>
+    <string name="priority_high">عالية</string>
+    <string name="priority_low">منخفضة</string>
+    <string name="priority_medium">متوسطة</string>
+    <string name="profile_photo_pick_gallery">اختيار من المعرض</string>
+    <string name="profile_photo_source_title">صورة الملف الشخصي</string>
+    <string name="profile_photo_take_camera">التقاط صورة</string>
+    <string name="rel_due_now">مستحق الآن</string>
+    <string name="remind_1d">قبل يوم واحد</string>
+    <string name="remind_1h">قبل ساعة واحدة</string>
+    <string name="remind_3d">قبل 3 أيام</string>
+    <string name="remind_3h">قبل 3 ساعات</string>
+    <string name="remind_custom">مخصص</string>
+    <string name="remind_custom_amount_label">المدة</string>
+    <string name="remind_custom_edit_title">تعديل التذكير</string>
+    <string name="remind_custom_err_after_deadline">يجب أن يكون التذكير قبل الموعد النهائي</string>
+    <string name="remind_custom_err_positive">أدخل رقمًا أكبر من 0</string>
+    <string name="remind_custom_preview">سيُطلق التذكير:\n%s</string>
+    <string name="remind_custom_tab_exact">وقت محدد</string>
+    <string name="remind_custom_tab_relative">قبل الموعد النهائي</string>
+    <string name="remind_custom_title">تذكير مخصص</string>
+    <string name="remind_custom_warn_past">مرّ هذا الوقت بالفعل</string>
+    <string name="remind_fmt_days">قبل %d يوم</string>
+    <string name="remind_fmt_days_hours">قبل %1$d يوم و%2$d ساعة</string>
+    <string name="remind_fmt_hours">قبل %d ساعة</string>
+    <string name="remind_fmt_hours_minutes">قبل %1$d ساعة و%2$d دقيقة</string>
+    <string name="remind_fmt_minutes">قبل %d دقيقة</string>
+    <string name="remind_fmt_weeks">قبل %d أسبوع</string>
+    <string name="remind_on_time">في الموعد</string>
+    <string name="remind_unit_days">أيام</string>
+    <string name="remind_unit_hours">ساعات</string>
+    <string name="remind_unit_minutes">دقائق</string>
+    <string name="remind_unit_weeks">أسابيع</string>
+    <string name="restore_preview_confirm">استبدال بالنسخة الاحتياطية</string>
+    <string name="restore_preview_local">حاليًا على هذا الجهاز: %1$d مهمة.</string>
+    <string name="restore_preview_policy">سياسة التعارض: تحل النسخة الاحتياطية محل جميع المهام والإعدادات على هذا الجهاز. لا تُدمج المهام المحلية.</string>
+    <string name="restore_preview_text">تحتوي النسخة الاحتياطية من %1$s (%2$s) على %3$d مهمة و%4$d مرفقًا.</string>
+    <string name="restore_preview_title">معاينة النسخة الاحتياطية</string>
+    <string name="restore_time_unknown">وقت غير معروف</string>
+    <string name="settings_account_github">تم تسجيل الدخول باستخدام GitHub</string>
+    <string name="settings_account_local">حساب محلي (بدون تسجيل دخول مرتبط)</string>
+    <string name="settings_account_providers">يمكنك تسجيل الدخول باستخدام: %1$s</string>
+    <string name="settings_change_account_text">سيُطلب منك تسجيل الدخول بحساب آخر. تبقى مهامك وإعداداتك على هذا الجهاز.</string>
+    <string name="settings_default_reminders">التذكيرات الافتراضية للمهام الجديدة</string>
+    <string name="settings_default_reminders_desc">تُحدَّد تلقائيًا عند إنشاء مهمة، ويمكنك تغييرها لكل مهمة على حدة.</string>
+    <string name="settings_font">الخط</string>
+    <string name="settings_font_desc">اختر نمطًا مريحًا للقراءة.</string>
+    <string name="settings_notification_permission">إذن الإشعارات</string>
+    <string name="settings_notification_permission_allowed">مسموح</string>
+    <string name="settings_notification_permission_denied">غير مسموح</string>
+    <string name="settings_notification_permission_desc">مطلوب حتى تظهر تذكيرات المهام والملخص اليومي على جهازك.</string>
+    <string name="settings_notification_permission_open">فتح الإعدادات</string>
+    <string name="settings_templates">قوالب المهام</string>
+    <string name="share_add_file">إضافة ملف</string>
+    <string name="share_attachments">المرفقات:</string>
+    <string name="share_attachments_count">المرفقات (%d)</string>
+    <string name="share_chooser">مشاركة المهمة</string>
+    <string name="share_copied">تم نسخ النص</string>
+    <string name="share_copy">نسخ النص</string>
+    <string name="share_deadline">الموعد النهائي: %s</string>
+    <string name="share_footer">— أُرسل من TugasKu</string>
+    <string name="share_lecturer">المدرس: %s</string>
+    <string name="share_members">أعضاء المجموعة: %s</string>
+    <string name="share_missing_file">غير موجود على الجهاز</string>
+    <string name="share_no_attachments">لا توجد مرفقات</string>
+    <string name="share_note">ملاحظات</string>
+    <string name="share_preview">معاينة الرسالة</string>
+    <string name="share_priority">الأولوية: %s</string>
+    <string name="share_sheet_subtitle">اختر الملفات التي تريد إرسالها</string>
+    <string name="share_split">تقسيم المهمة:</string>
+    <string name="share_subject">المادة: %s</string>
+    <string name="share_subtasks">المهام الفرعية:</string>
+    <string name="share_tags">الوسوم: %s</string>
+    <string name="share_upload">رفع</string>
+    <string name="sort_by_deadline">الترتيب: الموعد النهائي</string>
+    <string name="sort_by_priority">الترتيب: الأولوية</string>
+    <string name="stat_done">مكتمل</string>
+    <string name="stat_overdue">متأخر</string>
+    <string name="stat_urgent">عاجل</string>
+    <string name="stats_empty">أضف بعض المهام لتظهر إحصائياتك هنا</string>
+    <string name="stats_insight_idle">لا توجد مهام أو إنجازات هذا الأسبوع بعد. ابدأ بمهمة صغيرة.</string>
+    <string name="stats_insight_title">نظرة عامة</string>
+    <string name="stats_insight_week">أكملت هذا الأسبوع %1$d%% من مهامك. أكثر مادة نشاطًا: %2$s.</string>
+    <string name="stats_on_time">في الموعد</string>
+    <string name="stats_ontime_detail">%1$d من %2$d مهمة اكتملت قبل الموعد النهائي</string>
+    <string name="stats_ontime_none">لا توجد مهام مكتملة بعد</string>
+    <string name="stats_ontime_title">نسبة الالتزام بالموعد</string>
+    <string name="stats_subject_count">%1$d/%2$d</string>
+    <string name="stats_subject_hint">الجزء المصمت يمثل المهام المكتملة</string>
+    <string name="stats_subject_title">المهام حسب المادة</string>
+    <string name="stats_this_week">هذا الأسبوع: %1$d</string>
+    <string name="stats_title">الإحصائيات</string>
+    <string name="stats_week_cd">أسبوع %1$s: تم إنجاز %2$d مهمة</string>
+    <string name="stats_weekly_title">المكتملة أسبوعيًا</string>
+    <string name="subtask_progress">%1$d/%2$d</string>
+    <string name="swipe_delete">حذف</string>
+    <string name="swipe_done">تم</string>
+    <string name="swipe_reactivate">إعادة تفعيل</string>
+    <string name="template_delete_text">سيتم حذف \"%1$s\". لا تتأثر المهام الحالية.</string>
+    <string name="template_delete_title">حذف القالب؟</string>
+    <string name="template_name_label">اسم القالب</string>
+    <string name="template_none">لا توجد قوالب بعد. افتح محرر المهام واضغط \"حفظ كقالب\".</string>
+    <string name="template_pick_title">اختر قالبًا</string>
+    <string name="template_save">حفظ كقالب</string>
+    <string name="template_saved">تم حفظ القالب</string>
+    <string name="template_use">استخدام قالب</string>
+    <string name="theme_color_amber">أصفر</string>
+    <string name="theme_color_blue">أزرق</string>
+    <string name="theme_color_brown">بني</string>
+    <string name="theme_color_emerald">زمردي</string>
+    <string name="theme_color_green">أخضر</string>
+    <string name="theme_color_orange">برتقالي</string>
+    <string name="theme_color_pink">وردي</string>
+    <string name="theme_color_purple">أرجواني</string>
+    <string name="theme_color_red">أحمر</string>
+    <string name="theme_color_sky">أزرق سماوي</string>
+    <string name="theme_color_slate">رمادي داكن</string>
+    <string name="theme_color_teal">تركوازي</string>
+    <string name="theme_color_violet">بنفسجي</string>
+    <string name="trash_deleted_ago">حُذفت %s</string>
+    <string name="trash_deleted_today">حُذفت نهائيًا اليوم</string>
+    <string name="trash_info">تُحذف المهام في المهملات نهائيًا بعد %d يومًا.</string>
+    <string name="trash_tab">المهملات (%d)</string>
+    <string name="trash_title">المهملات</string>
+    <string name="update_downloading">جارٍ تنزيل التحديث…</string>
+    <string name="update_failed">فشل التنزيل. تحقق من اتصالك وحاول مرة أخرى.</string>
+    <string name="update_message">الإصدار %1$s متاح (لديك %2$s).</string>
+    <string name="update_permission_hint">اسمح بالتثبيت من TugasKu، ثم ارجع واضغط تحديث مرة أخرى.</string>
+    <string name="view_options">عرض</string>
+    <string name="welcome_hero_headline">نظّم مهامك،\nوحقق أهدافك.</string>
+    <string name="welcome_sample_1">تقرير المختبر</string>
+    <string name="welcome_sample_2">عرض جماعي</string>
+    <string name="welcome_sample_3">اختبار الفصل 4</string>
+    <string name="welcome_skip">تخطَّ الآن</string>
+    <string name="welcome_subject_1">قواعد البيانات</string>
+    <string name="welcome_subject_2">ريادة الأعمال</string>
+    <string name="welcome_subject_3">الإحصاء</string>
+    <string name="widget_description">اعرض مهامك القادمة دون فتح التطبيق.</string>
+    <string name="widget_preview_count">3 مهام</string>
+    <string name="widget_preview_info">اليوم • دراسة</string>
+    <string name="widget_preview_title">مهمة تجريبية</string>
+    <string name="widget_upcoming">التالي</string>
+    <plurals name="active_tasks_count">
+        <item quantity="one">%d مهمة نشطة</item>
+        <item quantity="other">%d مهام نشطة</item>
+    </plurals>
+    <plurals name="ago_days">
+        <item quantity="one">منذ %d يوم</item>
+        <item quantity="other">منذ %d أيام</item>
+    </plurals>
+    <plurals name="ago_hours">
+        <item quantity="one">منذ %d ساعة</item>
+        <item quantity="other">منذ %d ساعات</item>
+    </plurals>
+    <plurals name="cal_month_active">
+        <item quantity="one">%d مهمة نشطة هذا الشهر</item>
+        <item quantity="other">%d مهام نشطة هذا الشهر</item>
+    </plurals>
+    <plurals name="days_count">
+        <item quantity="one">%d يوم</item>
+        <item quantity="other">%d أيام</item>
+    </plurals>
+    <plurals name="dialog_empty_text">
+        <item quantity="one">ستُحذف %d مهمة نهائيًا ولا يمكن استعادتها\'.</item>
+        <item quantity="other">ستُحذف %d مهام نهائيًا ولا يمكن استعادتها\'.</item>
+    </plurals>
+    <plurals name="digest_due_today">
+        <item quantity="one">%d مهمة مستحقة اليوم</item>
+        <item quantity="other">%d مهام مستحقة اليوم</item>
+    </plurals>
+    <plurals name="digest_due_tomorrow">
+        <item quantity="one">%d مهمة مستحقة غدًا</item>
+        <item quantity="other">%d مهام مستحقة غدًا</item>
+    </plurals>
+    <plurals name="file_count">
+        <item quantity="one">%d ملف</item>
+        <item quantity="other">%d ملفات</item>
+    </plurals>
+    <plurals name="more_links">
+        <item quantity="one">+%d رابط إضافي</item>
+        <item quantity="other">+%d روابط إضافية</item>
+    </plurals>
+    <plurals name="photo_count">
+        <item quantity="one">%d صورة</item>
+        <item quantity="other">%d صور</item>
+    </plurals>
+    <plurals name="rel_late_days">
+        <item quantity="one">تأخّر %d يومًا</item>
+        <item quantity="other">تأخّر %d أيامًا</item>
+    </plurals>
+    <plurals name="rel_late_hours">
+        <item quantity="one">تأخّر %d ساعة</item>
+        <item quantity="other">تأخّر %d ساعات</item>
+    </plurals>
+    <plurals name="rel_late_minutes">
+        <item quantity="one">تأخّرت %d دقيقة</item>
+        <item quantity="other">تأخّرت %d دقائق</item>
+    </plurals>
+    <plurals name="rel_left_days">
+        <item quantity="one">تبقّى %d يوم</item>
+        <item quantity="other">تبقّت %d أيام</item>
+    </plurals>
+    <plurals name="rel_left_hours">
+        <item quantity="one">تبقّت %d ساعة</item>
+        <item quantity="other">تبقّت %d ساعات</item>
+    </plurals>
+    <plurals name="rel_left_minutes">
+        <item quantity="one">تبقّت %d دقيقة</item>
+        <item quantity="other">تبقّت %d دقائق</item>
+    </plurals>
+    <plurals name="stats_old_data">
+        <item quantity="one">لا تُحتسب %d مهمة أقدم لأن وقت إكمالها لم يُسجّل</item>
+        <item quantity="other">لا تُحتسب %d مهام أقدم لأن أوقات إكمالها لم تُسجّل</item>
+    </plurals>
+    <plurals name="tasks_count">
+        <item quantity="one">%d مهمة</item>
+        <item quantity="other">%d مهام</item>
+    </plurals>
+    <plurals name="template_subtasks">
+        <item quantity="one">%d مهمة فرعية</item>
+        <item quantity="other">%d مهام فرعية</item>
+    </plurals>
+    <plurals name="trash_days_left">
+        <item quantity="one">تبقّى %d يوم</item>
+        <item quantity="other">تبقّت %d أيام</item>
+    </plurals>
+    <plurals name="widget_count">
+        <item quantity="one">%d نشطة</item>
+        <item quantity="other">%d نشطة</item>
+    </plurals>
+    <string-array name="taglines">
+        <item>نظّم مهامك ولا تتأخر أبدًا</item>
+        <item>مهمة أُنجزت، وهمٌّ أقل</item>
+        <item>ابدأ صغيرًا، المهم أن تبدأ</item>
+        <item>المواعيد أسهل حين تبدأ مبكرًا</item>
+        <item>اختر أهم أمرٍ اليوم</item>
+        <item>افعلها الآن واسترح لاحقًا</item>
+        <item>التقدّم البطيء تقدّمٌ أيضًا، واصل</item>
+        <item>استراحة قصيرة أمرٌ جيد، أما الاستسلام فلا</item>
+        <item>قسّم المهام الكبيرة إلى خطوات صغيرة</item>
+        <item>قطعت شوطًا، واصل التقدّم</item>
+        <item>اكتبها الآن قبل أن تنسى</item>
+        <item>ركّز 25 دقيقة، وسيتبعها الباقي</item>
+        <item>قائمة مهام مرتبة، وعقل هادئ</item>
+    </string-array>
+</resources>

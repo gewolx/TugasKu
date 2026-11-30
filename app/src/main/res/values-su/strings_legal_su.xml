@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legal_ai_chat_note">Asisten AI opsional ngirim pesan anjeun sareng eusi berkas lampiran ka Google Gemini ngan nalika anjeun ngirimna. Riwayat chat disimpen dina mémori nalika layar dibuka sareng teu disimpen ku TugasKu. Draf tugas tetep peryogi pamariksaan sareng Simpen ti anjeun.</string>
+    <string name="legal_contact_action">Kirim email</string>
+    <string name="legal_contact_body">Patarosan ngeunaan akun, data, atanapi dokumén ieu tiasa dikirim ku email.</string>
+    <string name="legal_contact_title">Hubungi operator</string>
+    <string name="legal_document_label">DOKUMEN APLIKASI</string>
+    <string name="legal_last_updated">Diropéa panungtung: %1$s</string>
+    <string name="legal_no_email_app">Teu aya aplikasi email dina alat ieu.</string>
+    <string name="legal_privacy_intro">Kabijakan ieu ngajelaskeun data anu dianggo TugasKu, dimana disimpenna, sareng jasa anu kalibet. Rujukan utamana nyaéta UU No. 27 Taun 2022 ngeunaan Pelindungan Data Pribadi, UU No. 11 Taun 2008 ngeunaan Informasi sareng Transaksi Éléktronik sakumaha anu dirobih ku UU No. 19 Taun 2016 sareng UU No. 1 Taun 2024, sareng kabijakan Google Play User Data. Pikeun kontéks global, dokumén ieu ogé merhatikeun prinsip GDPR Uni Éropa sareng UK GDPR, CCPA/CPRA, LGPD, PIPEDA, APPI, sareng PDPA. Dokumén ieu sanés salinan kabijakan Google, sanés naséhat hukum, sareng sanés jaminan patuh pinuh di unggal yurisdiksi.</string>
+    <string name="legal_privacy_title">Kabijakan Privasi</string>
+    <string name="legal_summary_title">Ringkesan singkat</string>
+    <string name="legal_terms_intro">Ketentuan ieu ngajelaskeun kumaha TugasKu tiasa dianggo. TugasKu mangrupikeun pangatur tugas mandiri sareng sanés produk Google.</string>
+    <string name="legal_terms_title">Syarat &amp; Ketentuan</string>
+    <string name="legal_update_date">27 Oktober 2026 (v2.0)</string>
+    <string-array name="legal_privacy_bodies">
+        <item>Nalika anjeun asup, Firebase Auth ngolah email sareng kata sandi anjeun atanapi idéntifier ti Google/GitHub. Aplikasi nyimpen UID, email, nami, URL foto profil, panyadia asup, panyadia anu kabeungkeut, sareng cacah/waktos asup dina alat anjeun. Kata sandi teu ditulis kana panyimpenan aplikasi sareng token teu disimpen sacara eksplisit ku aplikasi. Sesi asup diurus ku SDK Firebase sareng Google. Foto profil pilihan anjeun dipotong janten 256x256 px sareng disimpen sacara lokal salaku file privat aplikasi; teu diunggah ka server anu dioperasikeun aplikasi. Upami anjeun nyuhunkeun reset kata sandi, alamat email anjeun dikirim ka Cloud Function TugasKu supados kami tiasa ngirim email anu pas: tautan reset pikeun akun anu kadaftar, atanapi béwara yén teu aya akun anu kadaftar nganggo alamat éta. TugasKu teu nulis alamat éta kana log aplikasi atanapi log fungsi.</item>
+        <item>Data tugas anu anjeun lebetkeun, sapertos judul, catetan, mata pelajaran, dosén, tenggat, panginget, prioritas, tag, subtugas, anggota, pembagian tugas, status, lampiran, sareng témplat, dianggo pikeun némbongkeun, ngingetkeun, ngarsipkeun, sareng mulihkeun tugas. Setélan téma, basa, tunda, sareng ringkasan poean dianggo pikeun nyaluyukeun aplikasi.</item>
+        <item>Data aplikasi utamina disimpen dina alat dina SharedPreferences pribadi, file internal pikeun lampiran sareng foto profil pilihan anjeun, sarta cache pikeun apdet. Aplikasi nyatakeun android:allowBackup=true, jadi cadangan Android tiasa dilarapkeun gumantung kana alat sareng akun anjeun. Nalika anjeun nganggo cadangan Drive, file biner anu ngandung tugas, lampiran tugas, setélan, sareng témplat diunggah ka appDataFolder Google Drive anjeun. Polder éta disumputkeun tina My Drive sareng ngan tiasa diaksés ku aplikasi ieu pikeun akun Google anjeun.</item>
+        <item>Jasa anu kalibet nyaéta Firebase Authentication (Google) pikeun akun sareng reset kata sandi, Credential Manager sareng Google Play services pikeun asup Google, GitHub OAuth pikeun asup GitHub, eusi atah GitHub sareng Releases pikeun pamariksaan vérsi sareng unduhan apdet, Google Drive API pikeun cadangan sareng pamulihan opsional, Google Gemini ngalangkungan Firebase AI Logic pikeun pangakuan téks sareng berkas nalika anjeun nyuhunkeunna, sareng sistem alarm sareng notifikasi alat pikeun panginget. Upami anjeun nganggo Bagikeun, téks atanapi berkas dipasrahkeun ka aplikasi sanés anu anjeun pilih. Kode aplikasi teu ngandung iklan, analitik, atanapi pelaporan crash, sareng teu ngirim data tugas ka server anu dioperasikeun aplikasi. Email reset kata sandi dikirim ngalangkungan Cloud Function TugasKu sareng Gmail SMTP.</item>
+        <item>Nalika anjeun sengaja nganggo chat AI, pesan anu anjeun kirim sareng eusi berkas lampiran dikirim ka Google Gemini ngalangkungan Firebase AI Logic. Dokumén Office sareng berkas téks diekstrak dina alat anjeun teras téksna dikirim; berkas PDF dikirim janten berkas. Pengiriman ngan lumangsung saatos anjeun ketuk Kirim; pesan atanapi berkas di tempat sanés dina aplikasi atanapi aplikasi sanés pernah dikirim otomatis. Riwayat chat disimpen dina mémori nalika layar dibuka sareng teu disimpen ku TugasKu. Upami anjeun nyuhunkeun asisten ngadamel tugas, hasilna mangrupikeun draf anu tiasa diédit sarta ngan disimpen saatos anjeun ketuk Simpen. TugasKu teu nganggo data ieu pikeun iklan atanapi analitik, sareng teu ngirimna ka server anu dioperasikeun aplikasi. Ulah ngalebetkeun data sénsitip kusabab eusi berkas diolah ku jasa Google.</item>
+        <item>Data disimpen dina modeu privat aplikasi. Aplikasi teu nerapkeun énkripsi tambahan kana data tugas. Jaga alat anjeun tetep dikonci sareng ulah dibagikeun ka batur. Kata sandi sareng token teu ditulis kana SharedPreferences ku aplikasi.</item>
+        <item>Tugas tetep aya dugi ka anjeun ngahapusna. Sampah dibersihkeun saatos 7 dinten, riwayat notifikasi diwatesan 100 rékaman, sareng lampiran anu teu aya anu gaduhna dibersihkeun saatos langkung ti 1 dinten. Riwayat asup sengaja dipiara nalika anjeun gentos akun. Foto profil pilihan anjeun tetep aya dugi ka anjeun ngahapusna; nalika gentos akun, foto éta disumputkeun tina akun anyar. Masa panyimpenan akun nuturkeun umur akun Firebase anjeun dugi ka anjeun nyuhunkeun penghapusan ngalangkungan email kontak; data lokal tetep aya dugi ka anjeun ngahapusna manual atanapi ngaturana ngalangkungan cadangan anu anjeun jieun.</item>
+        <item>Aplikasi can nyayogikeun penghapusan akun Firebase di jero TugasKu. Ganti Akun ngan kaluarkeun anjeun tina Firebase/Google sareng mersihkeun data sesi lokal; tugas, setélan, sareng riwayat asup teu dihapus. Anjeun tiasa ngahapus tugas manual, ngosongkeun sampah, atanapi nyuhunkeun penghapusan akun ngalangkungan gewol.dev@gmail.com.</item>
+        <item>Numutkeun UU No. 27 Taun 2022 ngeunaan Pelindungan Data Pribadi (kalebet amandemen anu berlaku), anjeun tiasa nyuhunkeun inpormasi, aksés sareng salinan data anjeun, koreksi, penghapusan atanapi panghentian pamrosésan, pencabutan persetujuan, pembatasan pamrosésan, keberatan, ganti rugi, sareng portabilitas data sakumaha anu diatur ku undang-undang. Hubungi operator nganggo email di handap. Kami bakal ngaréspon dumasar kana aturan anu berlaku sareng kamampuan kami.</item>
+        <item>Kabijakan ieu nuturkeun tanggal rilis aplikasi anu dipidangkeun di luhur halaman ieu. Parobihan bakal dipidangkeun di halaman ieu. Mangga pariksa halaman ieu ti waktos ka waktos.</item>
+        <item>Di Indonesia, TugasKu merhatikeun UU No. 27 Taun 2022 ngeunaan Pelindungan Data Pribadi (sakumaha anu disaluyukeun ku UU No. 1 Taun 2026 sareng Putusan MK No. 151/PUU-XXII/2024), UU No. 11 Taun 2008 ngeunaan Informasi sareng Transaksi Éléktronik sakumaha anu dirobih ku UU No. 19 Taun 2016 sareng UU No. 1 Taun 2024, PP No. 71 Taun 2019 ngeunaan Penyelenggaraan Sistem sareng Transaksi Éléktronik, sareng PP No. 33 Taun 2026 ngeunaan Peraturan Pelaksanaan UU PDP anu mimiti berlaku 16 Januari 2027. Pikeun kontéks global, kami nganggo prinsip perlindungan data anu sami jadi rujukan desain: EU GDPR sareng UK GDPR, CCPA/CPRA di California, LGPD di Brasil, PIPEDA di Kanada, APPI di Jepang, sareng PDPA di Singapura. Nyebutkeun ieu sanés klaim yén aplikasi parantos disertifikasi, tunduk pinuh, atanapi dinilai patuh ku otoritas mana waé; kawajiban hukum tetep gumantung kana yurisdiksi anjeun sareng hubungan anjeun sareng operator.</item>
+        <item>TugasKu dioperasikeun ku Gewol (Didik Pribadi). Kontak: gewol.dev@gmail.com. Dokumén ieu nganggo kabijakan Google Play User Data, UU No. 27 Taun 2022, sareng rujukan global di luhur jadi pituduh; sanés salinan kabijakan Google, sanés naséhat hukum, sareng henteu ngaku persetujuan Google atanapi kepatuhan hukum pinuh.</item>
+    </string-array>
+    <string-array name="legal_privacy_headings">
+        <item>Data anu kami kumpulkeun</item>
+        <item>Kumaha data dianggo</item>
+        <item>Panyimpenan sareng alat</item>
+        <item>Saha anu nampi data</item>
+        <item>Chat AI sareng draf tugas</item>
+        <item>Kaamanan</item>
+        <item>Masa panyimpenan</item>
+        <item>Penghapusan akun sareng data</item>
+        <item>Hak anjeun</item>
+        <item>Parobihan kabijakan ieu</item>
+        <item>Dasar hukum sareng rujukan</item>
+        <item>Kontak</item>
+    </string-array>
+    <string-array name="legal_privacy_summary_items">
+        <item>Data akun disimpen dina alat anjeun; kata sandi sareng token teu ditulis kana panyimpenan aplikasi.</item>
+        <item>Tugas, lampiran, setélan, riwayat notifikasi, sareng foto profil pilihan anjeun tetep aya dina alat.</item>
+        <item>Asup nganggo Firebase Auth, Google, sareng GitHub; apdet nganggo GitHub Releases.</item>
+        <item>Kode aplikasi teu ngandung iklan, analitik, atanapi pelaporan crash.</item>
+        <item>Hubungi operator pikeun nyuhunkeun penghapusan akun atanapi data.</item>
+        <item>Rujukan: UU PDP No. 27/2022, UU ITE, kabijakan Google Play User Data, sareng prinsip privasi global.</item>
+        <item>Upami anjeun nganggo chat AI, pesan sareng eusi berkas lampiran dikirim ka Google Gemini ngan saatos anjeun ngirimna; riwayat chat tetep aya dina mémori nalika layar dibuka.</item>
+    </string-array>
+    <string-array name="legal_terms_bodies">
+        <item>TugasKu ngabantosan anjeun nyatet tugas, mata pelajaran, dosén, tenggat, catetan, sareng panginget. Data tugas utamina disimpen dina alat anjeun. TugasKu sanés produk Google sareng henteu disatujuan atanapi didukung ku Google.</item>
+        <item>Anjeun tiasa asup nganggo Google, GitHub, atanapi email sareng kata sandi liwat Firebase Authentication. Nalika anjeun nautkeun Google sareng GitHub, duanana nunjuk ka akun Firebase anu sami. Jaga kata sandi anjeun tetep rusiah sareng ulah ngabagikeun akun anjeun. Ganti Akun kaluarkeun anjeun tina sesi ayeuna. Upami anjeun masang foto profil, anggo gambar anu pantes; salinan anu disimpen tetep aya dina alat dugi ka anjeun ngahapusna.</item>
+        <item>Anjeun tanggung jawab kana katepatan tenggat, catetan, sareng panginget anu anjeun lebetkeun. Notifikasi gumantung kana izin notifikasi sareng kaayaan alat. Netepkeun panginget henteu ngajamin yén alat salawasna némbongkeunana dina waktos anu pas.</item>
+        <item>Lampiran nyaéta berkas anu anjeun pilih tina alat atanapi URL anu anjeun tambahkeun, sarta disimpen sacara lokal. Nalika anjeun nganggo Bagikeun, TugasKu masrahkeun téks ka aplikasi sanés liwat chooser sistem; anjeun anu nangtukeun panampina. Ulah ngabagikeun eusi anu henteu kénging dibagikeun.</item>
+        <item>Chat AI bersifat opsional. Nalika anjeun ngirim pesan atanapi ngagantelkeun berkas anu didukung, pesan éta sareng eusi berkas lampiran dikirim ka Google Gemini liwat Firebase AI Logic. Dokumén Office sareng berkas téks diekstrak dina alat anjeun; berkas PDF dikirim sapukana. Riwayat chat ngan disimpen dina mémori nalika layar dibuka sareng teu disimpen ku TugasKu. Anjeun tiasa nyuhunkeun asisten ngadamel tugas tina chat; hasilna salawasna dipidangkeun salaku draf anu tiasa diédit sareng teu aya anu disimpen sateuacan anjeun ketuk Simpen. AI tiasa salah maca tanggal atanapi inpormasi sanés, janten pariksa drafna. Ulah ngalebetkeun data sénsitip.</item>
+        <item>Aplikasi mariksa vérsi anyar tina GitHub sareng tiasa ngunduh APK ti GitHub Releases. Apdet ngan dipasang saatos anjeun nyatujonna. Anggo sumber resmi aplikasi ieu.</item>
+        <item>Anggo TugasKu sacara wajar. Ulah ngagunakeunana pikeun nyimpen eusi anu ngalanggar hukum atanapi hak pihak sanés, sareng ulah ngaganggu jasa. Kusabab data disimpen dina alat anjeun, anjeun tanggung jawab ngamankeun alat anjeun. Upami anjeun nganggo cadangan Drive, salinan biner disimpen dina appDataFolder anu disumputkeun tina akun Google anjeun; ngan aplikasi ieu anu tiasa ngaksésna sareng teu katingali di My Drive. Jaga kaamanan akun Google anjeun.</item>
+        <item>Aplikasi ayeuna can nyayogikeun penghapusan akun Firebase di jero TugasKu. Operator tiasa ngawatesan atanapi ngeureunkeun akun anu disalahgunakeun; pamundut terkait akun tiasa dikirim ka gewol.dev@gmail.com. Ganti Akun teu ngahapus tugas lokal; hapus manual atanapi hubungi email kontak di handap.</item>
+        <item>Pamakean TugasKu tunduk kana hukum anu berlaku di tempat anjeun. Di Indonesia, rujukan kalebet UU No. 27 Taun 2022 ngeunaan Pelindungan Data Pribadi, UU No. 11 Taun 2008 ngeunaan Informasi sareng Transaksi Éléktronik sakumaha anu dirobih ku UU No. 19 Taun 2016 sareng UU No. 1 Taun 2024, sareng peraturan palaksanana. Pikeun pangguna di luar Indonesia, kami nganggo prinsip perlindungan data anu sami jadi rujukan desain: EU GDPR sareng UK GDPR, CCPA/CPRA di California, LGPD di Brasil, PIPEDA di Kanada, APPI di Jepang, sareng PDPA di Singapura. Nyebutkeun ieu sanés hartina aplikasi parantos disertifikasi atanapi tunduk pinuh kana unggal peraturan.</item>
+        <item>Ketentuan ieu nuturkeun tanggal rilis aplikasi anu dipidangkeun di luhur halaman ieu. Parobihan berlaku ti saprak dipidangkeun dina aplikasi. Upami anjeun teras nganggo TugasKu saatos parobihan, anjeun ngartos ketentuan panganyarna.</item>
+    </string-array>
+    <string-array name="legal_terms_headings">
+        <item>Ngeunaan TugasKu</item>
+        <item>Akun sareng asup</item>
+        <item>Tugas, tenggat, sareng panginget</item>
+        <item>Lampiran sareng babagi</item>
+        <item>Nganggo asisten AI</item>
+        <item>Apdet aplikasi</item>
+        <item>Tanggung jawab anjeun</item>
+        <item>Penghentian akun</item>
+        <item>Dasar hukum</item>
+        <item>Parobihan ketentuan ieu</item>
+    </string-array>
+    <string-array name="legal_terms_summary_items">
+        <item>TugasKu ngatur tugas, mata pelajaran, dosén, tenggat, catetan, sareng panginget.</item>
+        <item>Data tugas utamina disimpen dina alat anjeun.</item>
+        <item>Jaga akun sareng kata sandi anjeun tetep rusiah.</item>
+        <item>Panginget gumantung kana izin notifikasi sareng kaayaan alat.</item>
+        <item>Apdet asalna tina GitHub Releases sareng dipasang ngan saatos disatujuan.</item>
+        <item>Pamakean aplikasi tunduk kana hukum anu berlaku; dokumén ieu nuturkeun rilis GitHub panganyarna.</item>
+        <item>Chat AI opsional ngirim pesan sareng eusi berkas lampiran ka Google Gemini ngan nalika anjeun ngirimna, sareng draf tugas tetep peryogi pamariksaan sareng Simpen ti anjeun.</item>
+    </string-array>
+</resources>

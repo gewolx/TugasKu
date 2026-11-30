@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_copyright">© 2026 Gewol (Didik Pribadi). 無断転載を禁じます。</string>
+    <string name="about_email_subject">TugasKu へのご意見</string>
+    <string name="about_last_date">最終確認: %1$s %2$s</string>
+    <string name="about_last_today">最終確認: 今日 %s</string>
+    <string name="about_last_yesterday">最終確認: 昨日 %s</string>
+    <string name="about_open_instagram">Instagram を開く</string>
+    <string name="about_open_tiktok">TikTok を開く</string>
+    <string name="about_open_youtube">YouTube を開く</string>
+    <string name="about_release_show_less">折りたたむ</string>
+    <string name="about_release_show_more">他%d件の変更を表示</string>
+    <string name="about_report_hint">問題を記入してください（行った操作と発生した内容）:</string>
+    <string name="about_report_subject">TugasKu の問題報告 (v%s)</string>
+    <string name="ago_just_now">たった今</string>
+    <string name="ai_chat_greeting">こんにちは！学習の質問に答えたり、内容を説明したり、練習問題を作ったり、タスクや締切の計画を手伝ったりできます。</string>
+    <string name="ai_chat_make_task">チャットからタスクを作成</string>
+    <string name="ai_chat_new">新しいチャット</string>
+    <string name="ai_chat_open">AIアシスタントに質問</string>
+    <string name="ai_chat_placeholder">TugasKuに何でも聞いてください...</string>
+    <string name="ai_chat_send">送信</string>
+    <string name="ai_chat_suggest_answer">試験の問題を解くのを手伝って</string>
+    <string name="ai_chat_suggest_deadline">締切を要約して</string>
+    <string name="ai_chat_suggest_explain">授業内容を説明して</string>
+    <string name="ai_chat_suggest_plan">勉強計画を立てるのを手伝って</string>
+    <string name="ai_chat_suggest_quiz">練習問題を作って</string>
+    <string name="ai_chat_suggest_task">メモからタスクを作成</string>
+    <string name="ai_chat_thinking">考えています...</string>
+    <string name="ai_chat_title">AIアシスタント</string>
+    <string name="ai_deadline_unset">未設定</string>
+    <string name="ai_error_input_limit">テキストが長すぎます。最大 8,000 文字です。</string>
+    <string name="ai_file_size_label">サイズ: %1$s</string>
+    <string name="ai_input_counter">%1$d / %2$d 文字</string>
+    <string name="ai_retry">再試行</string>
+    <string name="ai_size_unknown">不明</string>
+    <string name="ai_validation_deadline_past">期限が過ぎています。将来の日時を選択してください。</string>
+    <string name="ai_validation_note_long">メモが長すぎます（最大 2,000 文字）。</string>
+    <string name="ai_validation_title_long">タイトルが長すぎます（最大 120 文字）。</string>
+    <string name="ai_validation_title_required">タスクのタイトルは必須です。</string>
+    <string name="archive_done">完了</string>
+    <string name="archive_done_ago">%sに完了</string>
+    <string name="archive_info">完了したタスクは%d日後に自動的にアーカイブされます。</string>
+    <string name="archive_info_never">完了したタスクは自動的にアーカイブされません。</string>
+    <string name="archive_tab">アーカイブ (%d)</string>
+    <string name="auth_busy">サインイン中です。お待ちください…</string>
+    <string name="auth_collision_sign_in_email">このメールは既に登録されています。まずメールとパスワードでサインインし、その後 GitHub を再度リンクしてください。</string>
+    <string name="auth_collision_sign_in_google">このメールは既に登録されています。まず Google でサインインし、その後 GitHub を再度リンクしてください。</string>
+    <string name="auth_email_failed">メールアドレスで続行できませんでした（Couldn\'t continue with email）。もう一度お試しください。</string>
+    <string name="auth_email_local">ローカルでサインイン中です。タスクはこのデバイスに保存されます。</string>
+    <string name="auth_error_app_not_authorized">このアプリは Firebase の使用が許可されていません。Firebase Console でパッケージ名と SHA フィンガープリントを登録してください。</string>
+    <string name="auth_error_email">有効なメールアドレスを入力してください</string>
+    <string name="auth_error_email_in_use">このメールアドレスは登録済みです。サインインをお試しください。</string>
+    <string name="auth_error_invalid_api_key">Firebase の設定が無効です。Firebase Console で API キーの制限と SHA フィンガープリントを確認してから、もう一度お試しください。</string>
+    <string name="auth_error_mismatch">パスワードが一致しません</string>
+    <string name="auth_error_network">インターネットに接続されていません。もう一度お試しください。</string>
+    <string name="auth_error_password">パスワードは6文字以上で入力してください</string>
+    <string name="auth_error_provider_disabled">メールサインインは有効化されていません。</string>
+    <string name="auth_error_too_many_requests">試行回数が多すぎます。しばらく待ってからもう一度お試しください。</string>
+    <string name="auth_error_user_disabled">このアカウントは無効化されています。</string>
+    <string name="auth_error_user_not_found">このメールアドレスのアカウントが見つかりません。新規登録してください。</string>
+    <string name="auth_error_weak_password">パスワードが弱すぎます。6文字以上で入力してください。</string>
+    <string name="auth_error_wrong_password">パスワードが正しくありません。もう一度お試しください。</string>
+    <string name="auth_github_failed">GitHub でサインインできませんでした（Couldn\'t sign in with GitHub）。もう一度お試しください。</string>
+    <string name="auth_google_failed">Google でサインインできませんでした（Couldn\'t sign in with Google）。もう一度お試しください。</string>
+    <string name="auth_google_no_account">このデバイスに Google アカウントがありません。設定 \u2192 アカウントで追加してから、もう一度お試しください。</string>
+    <string name="auth_google_reauth_failed">Google サインインに失敗しました。app\'s SHA-1 と Web クライアント ID を Google Cloud に登録してから、もう一度お試しください。</string>
+    <string name="auth_hide_password">パスワードを非表示</string>
+    <string name="auth_link_failed">アカウントを連携できませんでした（Couldn\'t link the account）。もう一度お試しください。</string>
+    <string name="auth_link_text_generic">このメールは別のサインイン方法で既に登録されています。まずその方法でサインインすると、TugasKu がこのアカウントを自動的にリンクします。</string>
+    <string name="auth_linked_github">このアカウントに GitHub が連携されました。</string>
+    <string name="auth_linked_google">このアカウントに Google が連携されました。</string>
+    <string name="auth_no_browser">このデバイスにブラウザがありません。ブラウザまたは Android System WebView をインストールしてから、もう一度お試しください。</string>
+    <string name="auth_show_password">パスワードを表示</string>
+    <string name="auth_social_not_ready">Google と GitHub のサインインはまだ設定されていません</string>
+    <string name="auth_unlink_failed">アカウントの連携を解除できませんでした（Couldn\'t unlink the account）。もう一度お試しください。</string>
+    <string name="auth_unlink_last">サインイン方法は1つ以上必要です。先に別の方法を連携してください。</string>
+    <string name="auth_unlinked_github">GitHub の連携が解除されました。</string>
+    <string name="auth_unlinked_google">Google の連携が解除されました。</string>
+    <string name="cal_legend_busy">忙しい週 (%d+)</string>
+    <string name="cal_legend_very_busy">非常に忙しい週 (%d+)</string>
+    <string name="cd_color_option">色 %1$d</string>
+    <string name="cd_file">添付ファイル</string>
+    <string name="cd_photo">添付写真</string>
+    <string name="cd_repeat_weekly">毎週繰り返し</string>
+    <string name="chip_archive_trash">アーカイブとゴミ箱</string>
+    <string name="chip_by_subject">科目別</string>
+    <string name="dialog_empty_title">ゴミ箱を空にしますか？</string>
+    <string name="dialog_forever_text">\"%s\" は完全に削除され、元に戻せません（can\'t be recovered）。</string>
+    <string name="dialog_forever_title">完全に削除しますか？</string>
+    <string name="dialog_trash_text">\"%1$s\" はゴミ箱に移動され、%2$d日後に完全に削除されます。</string>
+    <string name="digest_channel_desc">今日のタスク（today\'s tasks）の朝のまとめ</string>
+    <string name="digest_channel_name">毎日のまとめ</string>
+    <string name="digest_more">他 %d 件</string>
+    <string name="digest_overdue">%d 件が期限超過</string>
+    <string name="digest_setting_desc">今日のタスク（today\'s tasks）を朝に通知します。期限のタスクがない場合は送信されません。</string>
+    <string name="discard">破棄</string>
+    <string name="duration_15m">15分</string>
+    <string name="duration_1h">1時間</string>
+    <string name="duration_30m">30分</string>
+    <string name="duration_3h">3時間</string>
+    <string name="editor_group_heading">グループタスク</string>
+    <string name="editor_member_hint">メンバーを追加</string>
+    <string name="editor_priority_heading">優先度</string>
+    <string name="editor_split_note">担当の分割（例: Andi: 第2章）</string>
+    <string name="editor_subject_color">科目の色</string>
+    <string name="editor_subtask_hint">サブタスクを追加</string>
+    <string name="editor_subtasks_heading">サブタスク</string>
+    <string name="editor_tag_hint">タグを追加（例: 試験）</string>
+    <string name="editor_tags_heading">タグ</string>
+    <string name="empty_confirm">空にする</string>
+    <string name="empty_cta_first_task">最初のタスクを作成</string>
+    <string name="empty_urgent">緊急のタスクはありません</string>
+    <string name="file_not_found">ファイルが見つかりません</string>
+    <string name="file_open_error">ファイルを開けませんでした</string>
+    <string name="file_open_no_app">このファイルを開けるアプリが見つかりません</string>
+    <string name="font_default">デフォルト</string>
+    <string name="hero_mark_done">完了にする</string>
+    <string name="hero_next_task">最も近いタスク</string>
+    <string name="hero_progress_count">%1$d / %2$d 完了</string>
+    <string name="hero_progress_title">今後7日間</string>
+    <string name="home_greeting">おかえりなさい</string>
+    <string name="home_greeting_afternoon">こんにちは</string>
+    <string name="home_greeting_evening">こんばんは</string>
+    <string name="home_greeting_morning">おはようございます</string>
+    <string name="home_greeting_night">おやすみなさい</string>
+    <string name="link_open_error">このリンクを開けるアプリが見つかりません</string>
+    <string name="nav_archive">アーカイブ</string>
+    <string name="nav_tasks">タスク</string>
+    <string name="nh_clear_confirm">削除</string>
+    <string name="nh_clear_text">通知履歴はすべて削除されます。タスクは影響を受けません（won\'t be affected）。</string>
+    <string name="nh_clear_title">履歴を削除しますか？</string>
+    <string name="nh_empty">通知はまだありません。期限のリマインダーやアプリの更新がここに表示されます。</string>
+    <string name="nh_empty_filter">このフィルターに該当する項目はありません。</string>
+    <string name="nh_filter_deadline">期限</string>
+    <string name="nh_filter_pending">未完了</string>
+    <string name="nh_filter_update">アップデート</string>
+    <string name="nh_remove">削除</string>
+    <string name="nh_status_done">完了</string>
+    <string name="nh_status_gone">タスクが削除されました</string>
+    <string name="nh_status_pending">まだ未完了</string>
+    <string name="nh_update_message">バージョン %1$s が利用できます。タップして更新してください。</string>
+    <string name="nh_update_title">アップデートがあります</string>
+    <string name="notif_action_done">完了</string>
+    <string name="notif_action_snooze">スヌーズ %1$s</string>
+    <string name="notif_channel_desc">タスクの期限を知らせる通知</string>
+    <string name="notif_channel_name">タスクのリマインダー</string>
+    <string name="notif_channel_update_desc">TugasKu の新しいバージョンが利用可能なときのお知らせ</string>
+    <string name="notif_channel_update_name">アプリの更新</string>
+    <string name="notif_deadline">期限: %1$s</string>
+    <string name="notification_permission_allow">許可する</string>
+    <string name="notification_permission_later">後で</string>
+    <string name="notification_permission_message">TugasKu は通知を使ってタスクのリマインダーと毎日のダイジェストを表示します。これは後で設定で変更できます。</string>
+    <string name="notification_permission_title">通知を許可しますか？</string>
+    <string name="permission_camera_denied">写真を撮るにはカメラの許可が必要です。</string>
+    <string name="permission_camera_desc">任意。カメラでプロフィール写真を撮るときのみ使用します。</string>
+    <string name="permission_camera_title">カメラ権限</string>
+    <string name="permission_media_system_picker">システムピッカー、権限不要</string>
+    <string name="permission_media_title">写真とメディア</string>
+    <string name="permission_open_settings">設定を開く</string>
+    <string name="permission_status_allowed">許可済み</string>
+    <string name="permission_status_denied">未許可</string>
+    <string name="priority_high">高</string>
+    <string name="priority_low">低</string>
+    <string name="priority_medium">中</string>
+    <string name="profile_photo_pick_gallery">ギャラリーから選択</string>
+    <string name="profile_photo_source_title">プロフィール写真</string>
+    <string name="profile_photo_take_camera">写真を撮る</string>
+    <string name="rel_due_now">まもなく期限</string>
+    <string name="remind_1d">1日前</string>
+    <string name="remind_1h">1時間前</string>
+    <string name="remind_3d">3日前</string>
+    <string name="remind_3h">3時間前</string>
+    <string name="remind_custom">カスタム</string>
+    <string name="remind_custom_amount_label">期間</string>
+    <string name="remind_custom_edit_title">リマインダーを編集</string>
+    <string name="remind_custom_err_after_deadline">リマインダーは期限より前に設定してください</string>
+    <string name="remind_custom_err_positive">0より大きい数値を入力してください</string>
+    <string name="remind_custom_preview">リマインダーは次の時刻に鳴ります: \n%s</string>
+    <string name="remind_custom_tab_exact">指定時刻</string>
+    <string name="remind_custom_tab_relative">期限前</string>
+    <string name="remind_custom_title">カスタムリマインダー</string>
+    <string name="remind_custom_warn_past">このリマインダーの時刻はすでに過ぎています</string>
+    <string name="remind_fmt_days">%d日前</string>
+    <string name="remind_fmt_days_hours">%1$d日%2$d時間前</string>
+    <string name="remind_fmt_hours">%d時間前</string>
+    <string name="remind_fmt_hours_minutes">%1$d時間%2$d分前</string>
+    <string name="remind_fmt_minutes">%d分前</string>
+    <string name="remind_fmt_weeks">%d週間前</string>
+    <string name="remind_on_time">期限時刻</string>
+    <string name="remind_unit_days">日</string>
+    <string name="remind_unit_hours">時間</string>
+    <string name="remind_unit_minutes">分</string>
+    <string name="remind_unit_weeks">週</string>
+    <string name="restore_preview_confirm">バックアップで置き換える</string>
+    <string name="restore_preview_local">このデバイス上の現在のタスク: %1$d 件</string>
+    <string name="restore_preview_policy">競合時のルール: バックアップがこのデバイスのすべてのタスクと設定を置き換えます。ローカルのタスクはマージされません。</string>
+    <string name="restore_preview_text">%1$s（%2$s）のバックアップには、%3$d 件のタスクと %4$d 件の添付ファイルが含まれています。</string>
+    <string name="restore_preview_title">バックアップのプレビュー</string>
+    <string name="restore_time_unknown">時刻不明</string>
+    <string name="settings_account_github">GitHub でサインイン中</string>
+    <string name="settings_account_local">ローカルアカウント（連携したサインイン方法なし）</string>
+    <string name="settings_account_providers">サインイン方法: %1$s</string>
+    <string name="settings_change_account_text">別のアカウントで再度サインインするよう求められます。タスクと設定はこのデバイスに残ります。</string>
+    <string name="settings_default_reminders">新しいタスクの既定のリマインダー</string>
+    <string name="settings_default_reminders_desc">タスク作成時にあらかじめ選択されます。タスクごとに変更できます。</string>
+    <string name="settings_font">フォント</string>
+    <string name="settings_font_desc">読みやすい文字スタイルを選択してください。</string>
+    <string name="settings_notification_permission">通知の権限</string>
+    <string name="settings_notification_permission_allowed">許可済み</string>
+    <string name="settings_notification_permission_denied">許可されていません</string>
+    <string name="settings_notification_permission_desc">タスクのリマインダーと毎日の概要を端末に表示するために必要です。</string>
+    <string name="settings_notification_permission_open">設定を開く</string>
+    <string name="settings_templates">タスクのテンプレート</string>
+    <string name="share_add_file">ファイルを追加</string>
+    <string name="share_attachments">添付ファイル:</string>
+    <string name="share_attachments_count">添付ファイル (%d)</string>
+    <string name="share_chooser">タスクを共有</string>
+    <string name="share_copied">テキストをコピーしました</string>
+    <string name="share_copy">テキストをコピー</string>
+    <string name="share_deadline">期限: %s</string>
+    <string name="share_footer">— TugasKu より送信</string>
+    <string name="share_lecturer">担当教員: %s</string>
+    <string name="share_members">グループメンバー: %s</string>
+    <string name="share_missing_file">端末内にありません</string>
+    <string name="share_no_attachments">添付ファイルはありません</string>
+    <string name="share_note">メモ</string>
+    <string name="share_preview">メッセージのプレビュー</string>
+    <string name="share_priority">優先度: %s</string>
+    <string name="share_sheet_subtitle">送信するファイルを選択</string>
+    <string name="share_split">担当の分割:</string>
+    <string name="share_subject">科目: %s</string>
+    <string name="share_subtasks">サブタスク:</string>
+    <string name="share_tags">タグ: %s</string>
+    <string name="share_upload">アップロード</string>
+    <string name="sort_by_deadline">並び替え: 期限</string>
+    <string name="sort_by_priority">並び替え: 優先度</string>
+    <string name="stat_done">完了</string>
+    <string name="stat_overdue">期限超過</string>
+    <string name="stat_urgent">至急</string>
+    <string name="stats_empty">タスクを追加すると、ここに統計が表示されます</string>
+    <string name="stats_insight_idle">今週はまだタスクも完了もありません。小さなタスクから始めましょう。</string>
+    <string name="stats_insight_title">インサイト</string>
+    <string name="stats_insight_week">今週はタスクの%1$d%%を完了しました。最も活発な科目: %2$s</string>
+    <string name="stats_on_time">期限内</string>
+    <string name="stats_ontime_detail">%1$d/%2$d 件が期限内に完了しました</string>
+    <string name="stats_ontime_none">完了したタスクはまだありません</string>
+    <string name="stats_ontime_title">期限内完了率</string>
+    <string name="stats_subject_count">%1$d/%2$d</string>
+    <string name="stats_subject_hint">塗りつぶし部分が完了済みです</string>
+    <string name="stats_subject_title">科目ごとのタスク数</string>
+    <string name="stats_this_week">今週: %1$d</string>
+    <string name="stats_title">統計</string>
+    <string name="stats_week_cd">%1$s の週: %2$d 件完了</string>
+    <string name="stats_weekly_title">週別の完了数</string>
+    <string name="subtask_progress">%1$d/%2$d</string>
+    <string name="swipe_delete">削除</string>
+    <string name="swipe_done">完了</string>
+    <string name="swipe_reactivate">再有効化</string>
+    <string name="template_delete_text">\"%1$s\" を削除します。既存のタスクには影響しません。</string>
+    <string name="template_delete_title">テンプレートを削除しますか？</string>
+    <string name="template_name_label">テンプレート名</string>
+    <string name="template_none">テンプレートはまだありません。タスク編集画面で \"テンプレートとして保存\" をタップしてください。</string>
+    <string name="template_pick_title">テンプレートを選択</string>
+    <string name="template_save">テンプレートとして保存</string>
+    <string name="template_saved">テンプレートを保存しました</string>
+    <string name="template_use">テンプレートを使う</string>
+    <string name="theme_color_amber">黄色</string>
+    <string name="theme_color_blue">青</string>
+    <string name="theme_color_brown">茶色</string>
+    <string name="theme_color_emerald">エメラルド</string>
+    <string name="theme_color_green">緑</string>
+    <string name="theme_color_orange">オレンジ</string>
+    <string name="theme_color_pink">ピンク</string>
+    <string name="theme_color_purple">紫</string>
+    <string name="theme_color_red">赤</string>
+    <string name="theme_color_sky">水色</string>
+    <string name="theme_color_slate">スレート色</string>
+    <string name="theme_color_teal">青緑</string>
+    <string name="theme_color_violet">バイオレット</string>
+    <string name="trash_deleted_ago">%sに削除</string>
+    <string name="trash_deleted_today">本日完全に削除されます</string>
+    <string name="trash_info">ゴミ箱のタスクは%d日後に完全に削除されます。</string>
+    <string name="trash_tab">ゴミ箱 (%d)</string>
+    <string name="trash_title">ゴミ箱</string>
+    <string name="update_downloading">更新をダウンロード中…</string>
+    <string name="update_failed">ダウンロードに失敗しました。接続を確認して、もう一度お試しください。</string>
+    <string name="update_message">バージョン %1$s が利用できます（現在 %2$s）。</string>
+    <string name="update_permission_hint">TugasKu からのインストールを許可し、戻ってから「更新」を再度タップしてください。</string>
+    <string name="view_options">表示</string>
+    <string name="welcome_hero_headline">タスクを整理して、\n目標を達成しよう。</string>
+    <string name="welcome_sample_1">実験レポート</string>
+    <string name="welcome_sample_2">グループ発表</string>
+    <string name="welcome_sample_3">第4章の小テスト</string>
+    <string name="welcome_skip">今はスキップ</string>
+    <string name="welcome_subject_1">データベース</string>
+    <string name="welcome_subject_2">起業論</string>
+    <string name="welcome_subject_3">統計学</string>
+    <string name="widget_description">アプリを開かずに直近のタスクを確認できます。</string>
+    <string name="widget_preview_count">3 件</string>
+    <string name="widget_preview_info">今日 • 勉強</string>
+    <string name="widget_preview_title">タスクの例</string>
+    <string name="widget_upcoming">次</string>
+    <plurals name="active_tasks_count">
+        <item quantity="one">%d 件の進行中のタスク</item>
+        <item quantity="other">%d 件の進行中のタスク</item>
+    </plurals>
+    <plurals name="ago_days">
+        <item quantity="one">%d日前</item>
+        <item quantity="other">%d日前</item>
+    </plurals>
+    <plurals name="ago_hours">
+        <item quantity="one">%d時間前</item>
+        <item quantity="other">%d時間前</item>
+    </plurals>
+    <plurals name="cal_month_active">
+        <item quantity="one">今月の進行中のタスク %d 件</item>
+        <item quantity="other">今月の進行中のタスク %d 件</item>
+    </plurals>
+    <plurals name="days_count">
+        <item quantity="one">%d日</item>
+        <item quantity="other">%d日</item>
+    </plurals>
+    <plurals name="dialog_empty_text">
+        <item quantity="one">%d 件のタスクが完全に削除され、元に戻せません（can\'t be recovered）。</item>
+        <item quantity="other">%d 件のタスクが完全に削除され、元に戻せません（can\'t be recovered）。</item>
+    </plurals>
+    <plurals name="digest_due_today">
+        <item quantity="one">今日が期限のタスク %d 件</item>
+        <item quantity="other">今日が期限のタスク %d 件</item>
+    </plurals>
+    <plurals name="digest_due_tomorrow">
+        <item quantity="one">明日締切のタスクが%d件</item>
+        <item quantity="other">明日締切のタスクが%d件</item>
+    </plurals>
+    <plurals name="file_count">
+        <item quantity="one">%d 件のファイル</item>
+        <item quantity="other">%d 件のファイル</item>
+    </plurals>
+    <plurals name="more_links">
+        <item quantity="one">+%d 件のリンク</item>
+        <item quantity="other">+%d 件のリンク</item>
+    </plurals>
+    <plurals name="photo_count">
+        <item quantity="one">%d 枚の写真</item>
+        <item quantity="other">%d 枚の写真</item>
+    </plurals>
+    <plurals name="rel_late_days">
+        <item quantity="one">%d日超過</item>
+        <item quantity="other">%d日超過</item>
+    </plurals>
+    <plurals name="rel_late_hours">
+        <item quantity="one">%d時間超過</item>
+        <item quantity="other">%d時間超過</item>
+    </plurals>
+    <plurals name="rel_late_minutes">
+        <item quantity="one">%d分超過</item>
+        <item quantity="other">%d分超過</item>
+    </plurals>
+    <plurals name="rel_left_days">
+        <item quantity="one">あと%d日</item>
+        <item quantity="other">あと%d日</item>
+    </plurals>
+    <plurals name="rel_left_hours">
+        <item quantity="one">あと%d時間</item>
+        <item quantity="other">あと%d時間</item>
+    </plurals>
+    <plurals name="rel_left_minutes">
+        <item quantity="one">あと%d分</item>
+        <item quantity="other">あと%d分</item>
+    </plurals>
+    <plurals name="stats_old_data">
+        <item quantity="one">%d 件の古いタスクは完了時刻が記録されていないため集計されません</item>
+        <item quantity="other">%d 件の古いタスクは完了時刻が記録されていないため集計されません</item>
+    </plurals>
+    <plurals name="tasks_count">
+        <item quantity="one">%d 件のタスク</item>
+        <item quantity="other">%d 件のタスク</item>
+    </plurals>
+    <plurals name="template_subtasks">
+        <item quantity="one">%d 件のサブタスク</item>
+        <item quantity="other">%d 件のサブタスク</item>
+    </plurals>
+    <plurals name="trash_days_left">
+        <item quantity="one">あと%d日</item>
+        <item quantity="other">あと%d日</item>
+    </plurals>
+    <plurals name="widget_count">
+        <item quantity="one">%d 件が進行中</item>
+        <item quantity="other">%d 件が進行中</item>
+    </plurals>
+    <string-array name="taglines">
+        <item>タスクを整理して、遅刻しない</item>
+        <item>1つ終われば、心配事も1つ減る</item>
+        <item>小さく始めよう。大切なのは始めること</item>
+        <item>早く始めれば、期限も怖くない</item>
+        <item>今日いちばん大切なことを選ぼう</item>
+        <item>今やって、あとでゆっくり</item>
+        <item>ゆっくりでも前進。そのまま続けよう</item>
+        <item>少しの休憩はOK。諦めないで</item>
+        <item>大きなタスクは小さな手順に分けよう</item>
+        <item>ここまで来たんだから、続けよう</item>
+        <item>忘れる前に、今すぐ書き留めよう</item>
+        <item>25分だけ集中すれば、あとは自然に進む</item>
+        <item>整ったタスク一覧、穏やかな心</item>
+    </string-array>
+</resources>

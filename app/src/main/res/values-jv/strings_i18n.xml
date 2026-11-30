@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_copyright">© 2026 Gewol (Didik Pribadi). Hak cipta dilindungi.</string>
+    <string name="about_email_subject">Masukan kanggo TugasKu</string>
+    <string name="about_last_date">Pungkasan dipriksa %1$s, %2$s</string>
+    <string name="about_last_today">Pungkasan dipriksa dina iki, %s</string>
+    <string name="about_last_yesterday">Pungkasan dipriksa wingi, %s</string>
+    <string name="about_open_instagram">Bukak Instagram</string>
+    <string name="about_open_tiktok">Bukak TikTok</string>
+    <string name="about_open_youtube">Bukak YouTube</string>
+    <string name="about_release_show_less">Tampilaké luwih sithik</string>
+    <string name="about_release_show_more">Tampilaké %d owahan liyané</string>
+    <string name="about_report_hint">Jlèntrèhaké masalahé ing kéné (apa sing koklakoni lan apa sing kedadèn):</string>
+    <string name="about_report_subject">Laporan masalah TugasKu (v%s)</string>
+    <string name="ago_just_now">lagi waé</string>
+    <string name="ai_chat_greeting">Halo! Aku bisa mbantu njawab soal, njlèntrèhaké materi, nggawé latihan soal, lan mbantu ngrencanaké tugas utawa tenggat.</string>
+    <string name="ai_chat_make_task">Gawé tugas saka obrolan</string>
+    <string name="ai_chat_new">Obrolan anyar</string>
+    <string name="ai_chat_open">Takon asisten AI</string>
+    <string name="ai_chat_placeholder">Takon apa waé marang TugasKu...</string>
+    <string name="ai_chat_send">Kirim</string>
+    <string name="ai_chat_suggest_answer">Tulungi aku njawab soal ujian</string>
+    <string name="ai_chat_suggest_deadline">Ringkesna tenggatku</string>
+    <string name="ai_chat_suggest_explain">Jlèntrèhaké materi kanggo aku</string>
+    <string name="ai_chat_suggest_plan">Tulungi aku ngrencanaké sinau</string>
+    <string name="ai_chat_suggest_quiz">Gawéa latihan soal</string>
+    <string name="ai_chat_suggest_task">Gawé tugas saka cathetanku</string>
+    <string name="ai_chat_thinking">Lagi mikir...</string>
+    <string name="ai_chat_title">Asisten AI</string>
+    <string name="ai_deadline_unset">durung diatur</string>
+    <string name="ai_error_input_limit">Tèks kakehan. Maksimal 8.000 karakter.</string>
+    <string name="ai_file_size_label">Ukuran: %1$s</string>
+    <string name="ai_input_counter">%1$d / %2$d karakter</string>
+    <string name="ai_retry">Coba manèh</string>
+    <string name="ai_size_unknown">ora dimangertèni</string>
+    <string name="ai_validation_deadline_past">Tenggat wis kliwat. Pilih wektu sing arep teka.</string>
+    <string name="ai_validation_note_long">Rincian kakehan (maksimal 2.000 karakter).</string>
+    <string name="ai_validation_title_long">Judhul kakehan (maksimal 120 karakter).</string>
+    <string name="ai_validation_title_required">Judhul tugas kudu diisi.</string>
+    <string name="archive_done">Rampung</string>
+    <string name="archive_done_ago">Rampung %s</string>
+    <string name="archive_info">Tugas sing wis rampung diarsipaké otomatis sawisé %d dina.</string>
+    <string name="archive_info_never">Tugas sing wis rampung ora diarsipaké otomatis.</string>
+    <string name="archive_tab">Arsip (%d)</string>
+    <string name="auth_busy">Lagi mlebu, entèni sedhela...</string>
+    <string name="auth_collision_sign_in_email">Email iki wis kadhaptar. Mlebu nganggo email lan sandhi dhisik, banjur coba GitHub maneh kanggo ngubungaké.</string>
+    <string name="auth_collision_sign_in_google">Email iki wis kadhaptar. Mlebu nganggo Google dhisik, banjur coba GitHub maneh kanggo ngubungaké.</string>
+    <string name="auth_email_failed">Ora bisa nerusaké nganggo email. Coba manèh.</string>
+    <string name="auth_email_local">Mlebu sacara lokal. Tugasmu tetep ana ing piranti iki.</string>
+    <string name="auth_error_app_not_authorized">Aplikasi iki durung diidinaké nganggo Firebase. Daftaraké jeneng paket lan sidik jari SHA ing Firebase Console.</string>
+    <string name="auth_error_email">Lebokaké alamat email sing bener</string>
+    <string name="auth_error_email_in_use">Email iki wis didaftaraké. Coba mlebu waé.</string>
+    <string name="auth_error_invalid_api_key">Konfigurasi Firebase ora bener. Priksa watesan API key lan sidik jari SHA ing Firebase Console, banjur coba manèh.</string>
+    <string name="auth_error_mismatch">Sandhi ora padha</string>
+    <string name="auth_error_network">Ora ana sambungan internet. Coba manèh.</string>
+    <string name="auth_error_password">Sandhi minimal 6 karakter</string>
+    <string name="auth_error_provider_disabled">Mlebu nganggo email durung diaktifaké.</string>
+    <string name="auth_error_too_many_requests">Kakehan nyoba. Entèni sedhela, banjur coba manèh.</string>
+    <string name="auth_error_user_disabled">Akun iki wis dipatèni.</string>
+    <string name="auth_error_user_not_found">Akun nganggo email iki durung ana. Mangga ndhaftar.</string>
+    <string name="auth_error_weak_password">Sandhi ringkih banget. Gunakaké minimal 6 karakter.</string>
+    <string name="auth_error_wrong_password">Sandhi salah. Coba manèh.</string>
+    <string name="auth_github_failed">Ora bisa mlebu nganggo GitHub. Coba manèh.</string>
+    <string name="auth_google_failed">Ora bisa mlebu nganggo Google. Coba manèh.</string>
+    <string name="auth_google_no_account">Ora ana akun Google ing piranti iki. Tambahaké ing Setelan → Akun, banjur coba manèh.</string>
+    <string name="auth_google_reauth_failed">Mlebu Google gagal. Daftaraké SHA-1 lan ID klien Web aplikasi iki ing Google Cloud, banjur coba manèh.</string>
+    <string name="auth_hide_password">Dhelikaké sandhi</string>
+    <string name="auth_link_failed">Ora bisa nyambungaké akun. Coba manèh.</string>
+    <string name="auth_link_text_generic">Email iki wis kadhaptar nganggo cara mlebu liyane. Mlebu nganggo cara kuwi dhisik, banjur TugasKu bakal ngubungaké akun iki otomatis.</string>
+    <string name="auth_linked_github">GitHub saiki wis disambungaké menyang akun iki.</string>
+    <string name="auth_linked_google">Google saiki wis disambungaké menyang akun iki.</string>
+    <string name="auth_no_browser">Browser ora ana ing piranti iki. Pasang browser utawa Android System WebView, banjur coba manèh.</string>
+    <string name="auth_show_password">Tuduhaké sandhi</string>
+    <string name="auth_social_not_ready">Mlebu nganggo Google lan GitHub durung disiapaké</string>
+    <string name="auth_unlink_failed">Ora bisa medhot sambungan akun. Coba manèh.</string>
+    <string name="auth_unlink_last">Sampeyan butuh paling ora siji cara mlebu. Sambungaké cara liyané dhisik.</string>
+    <string name="auth_unlinked_github">GitHub wis dipedhot.</string>
+    <string name="auth_unlinked_google">Google wis dipedhot.</string>
+    <string name="cal_legend_busy">Minggu sibuk (%d+)</string>
+    <string name="cal_legend_very_busy">Sibuk banget (%d+)</string>
+    <string name="cd_color_option">Werna %1$d</string>
+    <string name="cd_file">Berkas kagandhèng</string>
+    <string name="cd_photo">Foto kagandhèng</string>
+    <string name="cd_repeat_weekly">Mbaleni saben minggu</string>
+    <string name="chip_archive_trash">Arsip &amp; sampah</string>
+    <string name="chip_by_subject">Miturut mata kuliah</string>
+    <string name="dialog_empty_title">Kosongaké sampah?</string>
+    <string name="dialog_forever_text">"%s" ora bisa dibalèkaké.</string>
+    <string name="dialog_forever_title">Busak salawasé?</string>
+    <string name="dialog_trash_text">"%1$s" bakal dipindhah menyang sampah lan dibusak salawasé sawisé %2$d dina.</string>
+    <string name="digest_channel_desc">Ringkesan esuk babagan tugas dina iki</string>
+    <string name="digest_channel_name">Ringkesan saben dina</string>
+    <string name="digest_more">+%d liyané</string>
+    <string name="digest_overdue">%d telat</string>
+    <string name="digest_setting_desc">Notifikasi esuk sing isiné tugas dina iki. Ora dikirim yèn ora ana tenggat.</string>
+    <string name="discard">Buwang</string>
+    <string name="duration_15m">15 menit</string>
+    <string name="duration_1h">1 jam</string>
+    <string name="duration_30m">30 menit</string>
+    <string name="duration_3h">3 jam</string>
+    <string name="editor_group_heading">Tugas kelompok</string>
+    <string name="editor_member_hint">Tambah anggota</string>
+    <string name="editor_priority_heading">Prioritas</string>
+    <string name="editor_split_note">Bagean tugas (tld. Andi: bab 2)</string>
+    <string name="editor_subject_color">Werna mata kuliah</string>
+    <string name="editor_subtask_hint">Tambah subtugas</string>
+    <string name="editor_subtasks_heading">Subtugas</string>
+    <string name="editor_tag_hint">Tambah tag (tld. ujian)</string>
+    <string name="editor_tags_heading">Tag</string>
+    <string name="empty_confirm">Kosongaké</string>
+    <string name="empty_cta_first_task">Gawé tugas pisanan</string>
+    <string name="empty_urgent">Ora ana tugas sing mendesak</string>
+    <string name="file_not_found">Berkas ora ketemu</string>
+    <string name="file_open_error">Gagal mbukak berkas</string>
+    <string name="file_open_no_app">Ora ana aplikasi kanggo mbukak berkas iki</string>
+    <string name="font_default">Gawan</string>
+    <string name="hero_mark_done">Tandai rampung</string>
+    <string name="hero_next_task">Tugas sing paling cedhak</string>
+    <string name="hero_progress_count">%1$d saka %2$d rampung</string>
+    <string name="hero_progress_title">7 dina sing bakal teka</string>
+    <string name="home_greeting">Sugeng rawuh manèh</string>
+    <string name="home_greeting_afternoon">Sugeng siang</string>
+    <string name="home_greeting_evening">Sugeng sore</string>
+    <string name="home_greeting_morning">Sugeng pagi</string>
+    <string name="home_greeting_night">Sugeng dalu</string>
+    <string name="link_open_error">Ora ana aplikasi sing bisa mbukak pranala iki</string>
+    <string name="nav_archive">Arsip</string>
+    <string name="nav_tasks">Tugas</string>
+    <string name="nh_clear_confirm">Busak</string>
+    <string name="nh_clear_text">Kabeh riwayat notifikasi bakal dibusak. Tugasmu ora bakal kena pengaruh.</string>
+    <string name="nh_clear_title">Busak riwayat?</string>
+    <string name="nh_empty">Durung ana notifikasi. Pangeling tenggat lan nganyari aplikasi bakal katon ing kéné.</string>
+    <string name="nh_empty_filter">Ora ana ing filter iki.</string>
+    <string name="nh_filter_deadline">Tenggat</string>
+    <string name="nh_filter_pending">Durung rampung</string>
+    <string name="nh_filter_update">Nganyari</string>
+    <string name="nh_remove">Busak</string>
+    <string name="nh_status_done">Rampung</string>
+    <string name="nh_status_gone">Tugas wis dibusak</string>
+    <string name="nh_status_pending">Durung rampung</string>
+    <string name="nh_update_message">Versi %1$s wis siyap. Tutul kanggo nganyari.</string>
+    <string name="nh_update_title">Ana nganyari</string>
+    <string name="notif_action_done">Rampung</string>
+    <string name="notif_action_snooze">Tundha %1$s</string>
+    <string name="notif_channel_desc">Notifikasi pangeling tenggat tugas</string>
+    <string name="notif_channel_name">Pangeling tugas</string>
+    <string name="notif_channel_update_desc">Kabar menawi wonten versi anyar TugasKu</string>
+    <string name="notif_channel_update_name">Pembaruan aplikasi</string>
+    <string name="notif_deadline">Tenggat: %1$s</string>
+    <string name="notification_permission_allow">Idini</string>
+    <string name="notification_permission_later">Ora saiki</string>
+    <string name="notification_permission_message">TugasKu nganggo notifikasi kanggo pangeling tugas lan ringkesan saben dina. Sampeyan bisa ngowahi iki mengko ing Setelan.</string>
+    <string name="notification_permission_title">Idini notifikasi?</string>
+    <string name="permission_camera_denied">Ijin kamera dibutuhaké kanggo njupuk foto.</string>
+    <string name="permission_camera_desc">Opsional. Mung dienggo nalika sampeyan milih njupuk foto profil nganggo kamera.</string>
+    <string name="permission_camera_title">Ijin kamera</string>
+    <string name="permission_media_system_picker">Pamilih sistem, ora butuh ijin</string>
+    <string name="permission_media_title">Foto &amp; media</string>
+    <string name="permission_open_settings">Bukak setelan</string>
+    <string name="permission_status_allowed">Diidini</string>
+    <string name="permission_status_denied">Ora diidini</string>
+    <string name="priority_high">Dhuwur</string>
+    <string name="priority_low">Cendhèk</string>
+    <string name="priority_medium">Sedheng</string>
+    <string name="profile_photo_pick_gallery">Pilih saka galeri</string>
+    <string name="profile_photo_source_title">Foto profil</string>
+    <string name="profile_photo_take_camera">Jupuk foto</string>
+    <string name="rel_due_now">Wektuné saiki</string>
+    <string name="remind_1d">1 dina sadurungé</string>
+    <string name="remind_1h">1 jam sadurungé</string>
+    <string name="remind_3d">3 dina sadurungé</string>
+    <string name="remind_3h">3 jam sadurungé</string>
+    <string name="remind_custom">Atur dhéwé</string>
+    <string name="remind_custom_amount_label">Suwéné</string>
+    <string name="remind_custom_edit_title">Owah pangeling</string>
+    <string name="remind_custom_err_after_deadline">Pangeling kudu sadurungé tenggat</string>
+    <string name="remind_custom_err_positive">Lebokaké angka luwih saka 0</string>
+    <string name="remind_custom_preview">Pangeling bakal muni:\n%s</string>
+    <string name="remind_custom_tab_exact">Wektu tartamtu</string>
+    <string name="remind_custom_tab_relative">Sadurungé tenggat</string>
+    <string name="remind_custom_title">Pangeling khusus</string>
+    <string name="remind_custom_warn_past">Wektu pangeling iki wis kliwat</string>
+    <string name="remind_fmt_days">%d dina sadurungé</string>
+    <string name="remind_fmt_days_hours">%1$d dina %2$d jam sadurungé</string>
+    <string name="remind_fmt_hours">%d jam sadurungé</string>
+    <string name="remind_fmt_hours_minutes">%1$d jam %2$d menit sadurungé</string>
+    <string name="remind_fmt_minutes">%d menit sadurungé</string>
+    <string name="remind_fmt_weeks">%d minggu sadurungé</string>
+    <string name="remind_on_time">Pas wektu</string>
+    <string name="remind_unit_days">Dina</string>
+    <string name="remind_unit_hours">Jam</string>
+    <string name="remind_unit_minutes">Menit</string>
+    <string name="remind_unit_weeks">Minggu</string>
+    <string name="restore_preview_confirm">Ganti nganggo cadangan</string>
+    <string name="restore_preview_local">Saiki ing piranti: %1$d tugas.</string>
+    <string name="restore_preview_policy">Kawicaksanan konflik: cadangan ngganti kabeh tugas lan setelan ing piranti. Tugas lokal ora digabung.</string>
+    <string name="restore_preview_text">Cadangan saka %1$s (%2$s) isiné %3$d tugas lan %4$d lampiran.</string>
+    <string name="restore_preview_title">Pratinjo cadangan</string>
+    <string name="restore_time_unknown">wektu ora dimangertèni</string>
+    <string name="settings_account_github">Mlebu nganggo GitHub</string>
+    <string name="settings_account_local">Akun lokal (ora ana cara mlebu sing disambungaké)</string>
+    <string name="settings_account_providers">Sampeyan bisa mlebu nganggo: %1$s</string>
+    <string name="settings_change_account_text">Sampeyan bakal dijaluk mlebu manèh nganggo akun liyané. Tugas lan setelan tetep ana ing piranti iki.</string>
+    <string name="settings_default_reminders">Pangeling gawan kanggo tugas anyar</string>
+    <string name="settings_default_reminders_desc">Wis dipilih nalika gawé tugas. Isih bisa diowahi kanggo saben tugas.</string>
+    <string name="settings_font">Font</string>
+    <string name="settings_font_desc">Pilih gaya tèks sing penak diwaca.</string>
+    <string name="settings_notification_permission">Idin notifikasi</string>
+    <string name="settings_notification_permission_allowed">Diidinaké</string>
+    <string name="settings_notification_permission_denied">Ora diidinaké</string>
+    <string name="settings_notification_permission_desc">Dibutuhaké supaya pangeling tugas lan ringkesan saben dina katon ing pirantimu.</string>
+    <string name="settings_notification_permission_open">Bukak setelan</string>
+    <string name="settings_templates">Cithakan tugas</string>
+    <string name="share_add_file">Tambah berkas</string>
+    <string name="share_attachments">Lampiran:</string>
+    <string name="share_attachments_count">Lampiran (%d)</string>
+    <string name="share_chooser">Bagèkaké tugas</string>
+    <string name="share_copied">Tèks disalin</string>
+    <string name="share_copy">Salin tèks</string>
+    <string name="share_deadline">Tenggat: %s</string>
+    <string name="share_footer">— dikirim saka TugasKu</string>
+    <string name="share_lecturer">Dosen: %s</string>
+    <string name="share_members">Anggota kelompok: %s</string>
+    <string name="share_missing_file">Durung ana ing piranti</string>
+    <string name="share_no_attachments">Durung ana lampiran</string>
+    <string name="share_note">Cathetan</string>
+    <string name="share_preview">Pratinjo pesen</string>
+    <string name="share_priority">Prioritas: %s</string>
+    <string name="share_sheet_subtitle">Pilih berkas sing arep dikirim</string>
+    <string name="share_split">Bagean tugas:</string>
+    <string name="share_subject">Mata kuliah: %s</string>
+    <string name="share_subtasks">Subtugas:</string>
+    <string name="share_tags">Tag: %s</string>
+    <string name="share_upload">Unggah</string>
+    <string name="sort_by_deadline">Urutaké: tenggat</string>
+    <string name="sort_by_priority">Urutaké: prioritas</string>
+    <string name="stat_done">Rampung</string>
+    <string name="stat_overdue">Telat</string>
+    <string name="stat_urgent">Mendesak</string>
+    <string name="stats_empty">Tambahaké tugas supaya statistik katon ing kéné</string>
+    <string name="stats_insight_idle">Durung ana tugas utawa sing rampung minggu iki. Wiwiti saka siji tugas cilik.</string>
+    <string name="stats_insight_title">Wawasan</string>
+    <string name="stats_insight_week">Minggu iki sampeyan ngrampungaké %1$d%% tugas. Mata kuliah paling aktif: %2$s.</string>
+    <string name="stats_on_time">Pas wektu</string>
+    <string name="stats_ontime_detail">%1$d saka %2$d tugas rampung sadurungé tenggat</string>
+    <string name="stats_ontime_none">Durung ana tugas sing rampung</string>
+    <string name="stats_ontime_title">Tingkat ketepatan wektu</string>
+    <string name="stats_subject_count">%1$d/%2$d</string>
+    <string name="stats_subject_hint">Bagéan sing kebak nuduhaké sing wis rampung</string>
+    <string name="stats_subject_title">Tugas saben mata kuliah</string>
+    <string name="stats_this_week">Minggu iki: %1$d</string>
+    <string name="stats_title">Statistik</string>
+    <string name="stats_week_cd">Minggu %1$s: %2$d rampung</string>
+    <string name="stats_weekly_title">Rampung saben minggu</string>
+    <string name="subtask_progress">%1$d/%2$d</string>
+    <string name="swipe_delete">Busak</string>
+    <string name="swipe_done">Rampung</string>
+    <string name="swipe_reactivate">Aktifaké manèh</string>
+    <string name="template_delete_text">"%1$s" bakal dibusak. Tugas sing wis ana ora kena pengaruh.</string>
+    <string name="template_delete_title">Busak cithakan?</string>
+    <string name="template_name_label">Jeneng cithakan</string>
+    <string name="template_none">Durung ana cithakan. Bukak editor tugas banjur tutul "Simpen minangka cithakan".</string>
+    <string name="template_pick_title">Pilih cithakan</string>
+    <string name="template_save">Simpen minangka cithakan</string>
+    <string name="template_saved">Cithakan kasimpen</string>
+    <string name="template_use">Gunakaké cithakan</string>
+    <string name="theme_color_amber">Kuning</string>
+    <string name="theme_color_blue">Biru</string>
+    <string name="theme_color_brown">Coklat</string>
+    <string name="theme_color_emerald">Ijo zamrud</string>
+    <string name="theme_color_green">Ijo</string>
+    <string name="theme_color_orange">Oranye</string>
+    <string name="theme_color_pink">Jambon</string>
+    <string name="theme_color_purple">Wungu</string>
+    <string name="theme_color_red">Abang</string>
+    <string name="theme_color_sky">Biru langit</string>
+    <string name="theme_color_slate">Abu kebiruan</string>
+    <string name="theme_color_teal">Biru kehijauan</string>
+    <string name="theme_color_violet">Violet</string>
+    <string name="trash_deleted_ago">Dibusak %s</string>
+    <string name="trash_deleted_today">dibusak salawasé dina iki</string>
+    <string name="trash_info">Tugas ing sampah dibusak salawasé sawisé %d dina.</string>
+    <string name="trash_tab">Sampah (%d)</string>
+    <string name="trash_title">Sampah</string>
+    <string name="update_downloading">Ngundhuh nganyari…</string>
+    <string name="update_failed">Ngundhuh gagal. Priksa sambungan banjur coba manèh.</string>
+    <string name="update_message">Versi %1$s wis ana (sampeyan nganggo %2$s).</string>
+    <string name="update_permission_hint">Idini pemasangan saka TugasKu, bali, banjur tutul Nganyari manèh.</string>
+    <string name="view_options">Tampilan</string>
+    <string name="welcome_hero_headline">Atur tugas,\ngayuh targetmu.</string>
+    <string name="welcome_sample_1">Laporan praktikum</string>
+    <string name="welcome_sample_2">Presentasi kelompok</string>
+    <string name="welcome_sample_3">Kuis Bab 4</string>
+    <string name="welcome_skip">Liwati dhisik</string>
+    <string name="welcome_subject_1">Basis Data</string>
+    <string name="welcome_subject_2">Kewirausahaan</string>
+    <string name="welcome_subject_3">Statistika</string>
+    <string name="widget_description">Deleng tugas sing paling cedhak tanpa mbukak aplikasi.</string>
+    <string name="widget_preview_count">3 tugas</string>
+    <string name="widget_preview_info">Dina iki • Sinau</string>
+    <string name="widget_preview_title">Conto tugas</string>
+    <string name="widget_upcoming">Sabanjuré</string>
+    <plurals name="active_tasks_count">
+        <item quantity="one">%d tugas aktif</item>
+        <item quantity="other">%d tugas aktif</item>
+    </plurals>
+    <plurals name="ago_days">
+        <item quantity="one">%d dina kepungkur</item>
+        <item quantity="other">%d dina kepungkur</item>
+    </plurals>
+    <plurals name="ago_hours">
+        <item quantity="one">%d jam kepungkur</item>
+        <item quantity="other">%d jam kepungkur</item>
+    </plurals>
+    <plurals name="cal_month_active">
+        <item quantity="one">%d tugas aktif wulan iki</item>
+        <item quantity="other">%d tugas aktif wulan iki</item>
+    </plurals>
+    <plurals name="days_count">
+        <item quantity="one">%d dina</item>
+        <item quantity="other">%d dina</item>
+    </plurals>
+    <plurals name="dialog_empty_text">
+        <item quantity="one">%d tugas bakal dibusak salawasé lan ora bisa dibalèkaké.</item>
+        <item quantity="other">%d tugas bakal dibusak salawasé lan ora bisa dibalèkaké.</item>
+    </plurals>
+    <plurals name="digest_due_today">
+        <item quantity="one">%d tugas tenggat dina iki</item>
+        <item quantity="other">%d tugas tenggat dina iki</item>
+    </plurals>
+    <plurals name="digest_due_tomorrow">
+        <item quantity="one">%d tugas tenggat sesuk</item>
+        <item quantity="other">%d tugas tenggat sesuk</item>
+    </plurals>
+    <plurals name="file_count">
+        <item quantity="one">%d berkas</item>
+        <item quantity="other">%d berkas</item>
+    </plurals>
+    <plurals name="more_links">
+        <item quantity="one">+%d pranala liyané</item>
+        <item quantity="other">+%d pranala liyané</item>
+    </plurals>
+    <plurals name="photo_count">
+        <item quantity="one">%d foto</item>
+        <item quantity="other">%d foto</item>
+    </plurals>
+    <plurals name="rel_late_days">
+        <item quantity="one">Telat %d dina</item>
+        <item quantity="other">Telat %d dina</item>
+    </plurals>
+    <plurals name="rel_late_hours">
+        <item quantity="one">Telat %d jam</item>
+        <item quantity="other">Telat %d jam</item>
+    </plurals>
+    <plurals name="rel_late_minutes">
+        <item quantity="one">Telat %d menit</item>
+        <item quantity="other">Telat %d menit</item>
+    </plurals>
+    <plurals name="rel_left_days">
+        <item quantity="one">%d dina manèh</item>
+        <item quantity="other">%d dina manèh</item>
+    </plurals>
+    <plurals name="rel_left_hours">
+        <item quantity="one">%d jam manèh</item>
+        <item quantity="other">%d jam manèh</item>
+    </plurals>
+    <plurals name="rel_left_minutes">
+        <item quantity="one">%d menit manèh</item>
+        <item quantity="other">%d menit manèh</item>
+    </plurals>
+    <plurals name="stats_old_data">
+        <item quantity="one">%d tugas lawas ora diétung amarga wektu rampungé ora kacathet</item>
+        <item quantity="other">%d tugas lawas ora diétung amarga wektu rampungé ora kacathet</item>
+    </plurals>
+    <plurals name="tasks_count">
+        <item quantity="one">%d tugas</item>
+        <item quantity="other">%d tugas</item>
+    </plurals>
+    <plurals name="template_subtasks">
+        <item quantity="one">%d subtugas</item>
+        <item quantity="other">%d subtugas</item>
+    </plurals>
+    <plurals name="trash_days_left">
+        <item quantity="one">%d dina manèh</item>
+        <item quantity="other">%d dina manèh</item>
+    </plurals>
+    <plurals name="widget_count">
+        <item quantity="one">%d aktif</item>
+        <item quantity="other">%d aktif</item>
+    </plurals>
+    <string-array name="taglines">
+        <item>Atur tugasmu, aja nganti telat</item>
+        <item>Siji tugas rampung, siji kekuwatiran suda</item>
+        <item>Wiwiti saka sing cilik, sing penting miwiti</item>
+        <item>Tenggat dadi gampang yèn diwiwiti luwih awal</item>
+        <item>Pilih siji bab sing paling penting dina iki</item>
+        <item>Garap saiki, santai mengko</item>
+        <item>Alon-alon tetep maju, aja mandheg</item>
+        <item>Ngaso sedhela oleh, nyerah aja</item>
+        <item>Pecah tugas gedhé dadi langkah-langkah cilik</item>
+        <item>Wis tekan kéné, terusaké lakumu</item>
+        <item>Tulis saiki sadurungé lali</item>
+        <item>Fokus 25 menit, sisane bakal nyusul</item>
+        <item>Dhaftar tugas rapi, pikiran tentrem</item>
+    </string-array>
+</resources>

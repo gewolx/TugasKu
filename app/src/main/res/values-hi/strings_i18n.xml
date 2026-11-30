@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_copyright">© 2026 Gewol (Didik Pribadi). सर्वाधिकार सुरक्षित।</string>
+    <string name="about_email_subject">TugasKu के लिए सुझाव</string>
+    <string name="about_last_date">आख़िरी जाँच %1$s, %2$s</string>
+    <string name="about_last_today">आख़िरी जाँच आज, %s</string>
+    <string name="about_last_yesterday">आख़िरी जाँच कल, %s</string>
+    <string name="about_open_instagram">Instagram खोलें</string>
+    <string name="about_open_tiktok">TikTok खोलें</string>
+    <string name="about_open_youtube">YouTube खोलें</string>
+    <string name="about_release_show_less">कम दिखाएं</string>
+    <string name="about_release_show_more">%d और बदलाव दिखाएं</string>
+    <string name="about_report_hint">समस्या यहाँ लिखें (आपने क्या किया और क्या हुआ):</string>
+    <string name="about_report_subject">TugasKu समस्या रिपोर्ट (v%s)</string>
+    <string name="ago_just_now">अभी</string>
+    <string name="ai_chat_greeting">नमस्ते! मैं अध्ययन के प्रश्नों के उत्तर दे सकता हूँ, विषय समझा सकता हूँ, अभ्यास प्रश्न बना सकता हूँ, और कार्य या डेडलाइन की योजना बनाने में मदद कर सकता हूँ।</string>
+    <string name="ai_chat_make_task">चैट से कार्य बनाएं</string>
+    <string name="ai_chat_new">नई चैट</string>
+    <string name="ai_chat_open">AI सहायक से पूछें</string>
+    <string name="ai_chat_placeholder">TugasKu से कुछ भी पूछें...</string>
+    <string name="ai_chat_send">भेजें</string>
+    <string name="ai_chat_suggest_answer">परीक्षा के प्रश्न का उत्तर देने में मदद करें</string>
+    <string name="ai_chat_suggest_deadline">मेरी डेडलाइन का सारांश दें</string>
+    <string name="ai_chat_suggest_explain">मुझे एक विषय समझाएँ</string>
+    <string name="ai_chat_suggest_plan">मेरी पढ़ाई की योजना बनाने में मदद करें</string>
+    <string name="ai_chat_suggest_quiz">अभ्यास प्रश्न बनाएँ</string>
+    <string name="ai_chat_suggest_task">मेरे नोट से कार्य बनाएं</string>
+    <string name="ai_chat_thinking">सोच रहा हूँ...</string>
+    <string name="ai_chat_title">AI सहायक</string>
+    <string name="ai_deadline_unset">सेट नहीं</string>
+    <string name="ai_error_input_limit">टेक्स्ट बहुत लंबा है। अधिकतम 8,000 अक्षर।</string>
+    <string name="ai_file_size_label">आकार: %1$s</string>
+    <string name="ai_input_counter">%1$d / %2$d अक्षर</string>
+    <string name="ai_retry">पुनः प्रयास करें</string>
+    <string name="ai_size_unknown">अज्ञात</string>
+    <string name="ai_validation_deadline_past">समय सीमा समाप्त हो चुकी है। भविष्य का समय चुनें।</string>
+    <string name="ai_validation_note_long">नोट बहुत लंबा है (अधिकतम 2,000 अक्षर)।</string>
+    <string name="ai_validation_title_long">शीर्षक बहुत लंबा है (अधिकतम 120 अक्षर)।</string>
+    <string name="ai_validation_title_required">कार्य का शीर्षक आवश्यक है।</string>
+    <string name="archive_done">पूर्ण</string>
+    <string name="archive_done_ago">%s पूरा किया</string>
+    <string name="archive_info">पूरे हुए टास्क %d दिन बाद स्वतः आर्काइव हो जाते हैं।</string>
+    <string name="archive_info_never">पूरे हुए टास्क स्वतः आर्काइव नहीं होते।</string>
+    <string name="archive_tab">आर्काइव (%d)</string>
+    <string name="auth_busy">साइन इन हो रहा है, कृपया प्रतीक्षा करें...</string>
+    <string name="auth_collision_sign_in_email">यह ईमेल पहले से पंजीकृत है। पहले ईमेल और पासवर्ड से साइन इन करें, फिर GitHub को लिंक करने के लिए फिर से प्रयास करें।</string>
+    <string name="auth_collision_sign_in_google">यह ईमेल पहले से पंजीकृत है। पहले Google से साइन इन करें, फिर GitHub को लिंक करने के लिए फिर से प्रयास करें।</string>
+    <string name="auth_email_failed">ईमेल के साथ आगे नहीं बढ़ सका\'. कृपया दोबारा प्रयास करें।</string>
+    <string name="auth_email_local">स्थानीय रूप से साइन इन। आपके टास्क इसी डिवाइस पर रहते हैं।</string>
+    <string name="auth_error_app_not_authorized">इस ऐप को Firebase इस्तेमाल करने की अनुमति नहीं है। Firebase Console में पैकेज नाम और SHA फ़िंगरप्रिंट दर्ज करें।</string>
+    <string name="auth_error_email">मान्य ईमेल पता दर्ज करें</string>
+    <string name="auth_error_email_in_use">यह ईमेल पहले से पंजीकृत है। साइन इन करने का प्रयास करें।</string>
+    <string name="auth_error_invalid_api_key">Firebase कन्फ़िगरेशन मान्य नहीं है। Firebase Console में API key की पाबंदियाँ और SHA फ़िंगरप्रिंट जाँचें, फिर दोबारा प्रयास करें।</string>
+    <string name="auth_error_mismatch">पासवर्ड मेल नहीं खाते</string>
+    <string name="auth_error_network">इंटरनेट कनेक्शन नहीं है। कृपया दोबारा प्रयास करें।</string>
+    <string name="auth_error_password">पासवर्ड में कम से कम 6 अक्षर होने चाहिए</string>
+    <string name="auth_error_provider_disabled">ईमेल साइन इन सक्षम नहीं है।</string>
+    <string name="auth_error_too_many_requests">बहुत बार प्रयास हुआ। थोड़ा प्रतीक्षा करें और दोबारा प्रयास करें।</string>
+    <string name="auth_error_user_disabled">यह खाता निष्क्रिय कर दिया गया है।</string>
+    <string name="auth_error_user_not_found">इस ईमेल से कोई खाता नहीं मिला। कृपया साइन अप करें।</string>
+    <string name="auth_error_weak_password">पासवर्ड बहुत कमज़ोर है। कम से कम 6 अक्षर लगाएँ।</string>
+    <string name="auth_error_wrong_password">पासवर्ड गलत है। कृपया दोबारा प्रयास करें।</string>
+    <string name="auth_github_failed">GitHub से साइन इन नहीं हो सका\'. कृपया दोबारा प्रयास करें।</string>
+    <string name="auth_google_failed">Google से साइन इन नहीं हो सका\'. कृपया दोबारा प्रयास करें।</string>
+    <string name="auth_google_no_account">इस डिवाइस पर कोई Google खाता नहीं है। सेटिंग्स \u2192 खाते में खाता जोड़ें, फिर दोबारा प्रयास करें।</string>
+    <string name="auth_google_reauth_failed">Google साइन इन विफल रहा। इस ऐप\'s SHA-1 और Web client ID को Google Cloud में पंजीकृत करें, फिर दोबारा प्रयास करें।</string>
+    <string name="auth_hide_password">पासवर्ड छिपाएँ</string>
+    <string name="auth_link_failed">खाता लिंक नहीं हो सका\'. कृपया दोबारा प्रयास करें।</string>
+    <string name="auth_link_text_generic">यह ईमेल पहले से किसी अन्य साइन-इन विधि से पंजीकृत है। पहले उसी विधि से साइन इन करें, फिर TugasKu इस खाते को स्वतः लिंक कर देगा।</string>
+    <string name="auth_linked_github">GitHub अब इस खाते से लिंक है।</string>
+    <string name="auth_linked_google">Google अब इस खाते से लिंक है।</string>
+    <string name="auth_no_browser">इस डिवाइस पर कोई ब्राउज़र नहीं है। ब्राउज़र या Android System WebView इंस्टॉल करें, फिर दोबारा प्रयास करें।</string>
+    <string name="auth_show_password">पासवर्ड दिखाएँ</string>
+    <string name="auth_social_not_ready">Google और GitHub साइन इन अभी सेट नहीं हुए हैं</string>
+    <string name="auth_unlink_failed">खाते का लिंक हटाया नहीं जा सका\'. कृपया दोबारा प्रयास करें।</string>
+    <string name="auth_unlink_last">कम से कम एक साइन-इन तरीका ज़रूरी है। पहले दूसरा लिंक करें।</string>
+    <string name="auth_unlinked_github">GitHub का लिंक हटा दिया गया।</string>
+    <string name="auth_unlinked_google">Google का लिंक हटा दिया गया।</string>
+    <string name="cal_legend_busy">व्यस्त सप्ताह (%d+)</string>
+    <string name="cal_legend_very_busy">बहुत व्यस्त (%d+)</string>
+    <string name="cd_color_option">रंग %1$d</string>
+    <string name="cd_file">संलग्न फ़ाइल</string>
+    <string name="cd_photo">संलग्न फ़ोटो</string>
+    <string name="cd_repeat_weekly">हर सप्ताह दोहराता है</string>
+    <string name="chip_archive_trash">आर्काइव और ट्रैश</string>
+    <string name="chip_by_subject">कोर्स अनुसार</string>
+    <string name="dialog_empty_title">ट्रैश खाली करें?</string>
+    <string name="dialog_forever_text">\"%s\" को वापस नहीं लाया जा सकता\'.</string>
+    <string name="dialog_forever_title">स्थायी रूप से हटाएँ?</string>
+    <string name="dialog_trash_text">\"%1$s\" को ट्रैश में ले जाया जाएगा और %2$d दिन बाद स्थायी रूप से हटा दिया जाएगा।</string>
+    <string name="digest_channel_desc">आज\' के टास्क का सुबह का सारांश</string>
+    <string name="digest_channel_name">दैनिक सारांश</string>
+    <string name="digest_more">+%d और</string>
+    <string name="digest_overdue">%d अतिदेय</string>
+    <string name="digest_setting_desc">सुबह आज\' के टास्क का नोटिफ़िकेशन। जब कुछ देय न हो, नहीं भेजा जाता।</string>
+    <string name="discard">रद्द करें</string>
+    <string name="duration_15m">15 मिनट</string>
+    <string name="duration_1h">1 घंटा</string>
+    <string name="duration_30m">30 मिनट</string>
+    <string name="duration_3h">3 घंटे</string>
+    <string name="editor_group_heading">ग्रुप टास्क</string>
+    <string name="editor_member_hint">सदस्य जोड़ें</string>
+    <string name="editor_priority_heading">प्राथमिकता</string>
+    <string name="editor_split_note">टास्क बाँटें (जैसे Andi: अध्याय 2)</string>
+    <string name="editor_subject_color">कोर्स का रंग</string>
+    <string name="editor_subtask_hint">उप-टास्क जोड़ें</string>
+    <string name="editor_subtasks_heading">उप-टास्क</string>
+    <string name="editor_tag_hint">टैग जोड़ें (जैसे परीक्षा)</string>
+    <string name="editor_tags_heading">टैग</string>
+    <string name="empty_confirm">खाली करें</string>
+    <string name="empty_cta_first_task">अपना पहला कार्य बनाएँ</string>
+    <string name="empty_urgent">कोई तात्कालिक कार्य नहीं</string>
+    <string name="file_not_found">फ़ाइल नहीं मिली</string>
+    <string name="file_open_error">फ़ाइल खोलने में विफल</string>
+    <string name="file_open_no_app">इस फ़ाइल को खोलने के लिए कोई ऐप नहीं मिला</string>
+    <string name="font_default">डिफ़ॉल्ट</string>
+    <string name="hero_mark_done">पूरी के रूप में चिह्नित करें</string>
+    <string name="hero_next_task">निकटतम कार्य</string>
+    <string name="hero_progress_count">%1$d/%2$d पूरी</string>
+    <string name="hero_progress_title">अगले 7 दिन</string>
+    <string name="home_greeting">वापसी पर स्वागत है</string>
+    <string name="home_greeting_afternoon">शुभ दोपहर</string>
+    <string name="home_greeting_evening">शुभ संध्या</string>
+    <string name="home_greeting_morning">सुप्रभात</string>
+    <string name="home_greeting_night">शुभ रात्रि</string>
+    <string name="link_open_error">इस लिंक को खोलने वाला कोई ऐप नहीं मिला</string>
+    <string name="nav_archive">संग्रह</string>
+    <string name="nav_tasks">कार्य</string>
+    <string name="nh_clear_confirm">साफ़ करें</string>
+    <string name="nh_clear_text">पूरा नोटिफ़िकेशन इतिहास हटा दिया जाएगा। आपके टास्क प्रभावित नहीं होंगे\'.</string>
+    <string name="nh_clear_title">इतिहास साफ़ करें?</string>
+    <string name="nh_empty">अभी कोई नोटिफ़िकेशन नहीं है। डेडलाइन रिमाइंडर और ऐप अपडेट यहाँ दिखेंगे।</string>
+    <string name="nh_empty_filter">इस फ़िल्टर में कुछ नहीं है।</string>
+    <string name="nh_filter_deadline">डेडलाइन</string>
+    <string name="nh_filter_pending">अधूरा</string>
+    <string name="nh_filter_update">अपडेट</string>
+    <string name="nh_remove">हटाएँ</string>
+    <string name="nh_status_done">पूर्ण</string>
+    <string name="nh_status_gone">टास्क हटाया गया</string>
+    <string name="nh_status_pending">अभी पूरा नहीं हुआ</string>
+    <string name="nh_update_message">संस्करण %1$s तैयार है। अपडेट करने के लिए दबाएँ।</string>
+    <string name="nh_update_title">अपडेट उपलब्ध है</string>
+    <string name="notif_action_done">हो गया</string>
+    <string name="notif_action_snooze">%1$s के लिए स्नूज़ करें</string>
+    <string name="notif_channel_desc">टास्क की डेडलाइन के रिमाइंडर नोटिफ़िकेशन</string>
+    <string name="notif_channel_name">टास्क रिमाइंडर</string>
+    <string name="notif_channel_update_desc">नया TugasKu संस्करण उपलब्ध होने पर सूचनाएँ</string>
+    <string name="notif_channel_update_name">ऐप अपडेट</string>
+    <string name="notif_deadline">डेडलाइन: %1$s</string>
+    <string name="notification_permission_allow">अनुमत दें</string>
+    <string name="notification_permission_later">अभी नहीं</string>
+    <string name="notification_permission_message">TugasKu कार्य अनुस्मारक और दैनिक सारांश दिखाने के लिए सूचनाओं का उपयोग करता है। आप इसे बाद में सेटिंग्स में बदल सकते हैं।</string>
+    <string name="notification_permission_title">सूचनाएँ अनुमत दें?</string>
+    <string name="permission_camera_denied">फ़ोटो लेने के लिए कैमरा अनुमति आवश्यक है।</string>
+    <string name="permission_camera_desc">वैकल्पिक। केवल तभी उपयोग होता है जब आप कैमरे से प्रोफ़ाइल फ़ोटो लें।</string>
+    <string name="permission_camera_title">कैमरा अनुमति</string>
+    <string name="permission_media_system_picker">सिस्टम पिकर, अनुमति की जरूरत नहीं</string>
+    <string name="permission_media_title">फ़ोटो और मीडिया</string>
+    <string name="permission_open_settings">सेटिंग खोलें</string>
+    <string name="permission_status_allowed">अनुमत</string>
+    <string name="permission_status_denied">अनुमत नहीं</string>
+    <string name="priority_high">अधिक</string>
+    <string name="priority_low">कम</string>
+    <string name="priority_medium">मध्यम</string>
+    <string name="profile_photo_pick_gallery">गैलरी से चुनें</string>
+    <string name="profile_photo_source_title">प्रोफ़ाइल फ़ोटो</string>
+    <string name="profile_photo_take_camera">फ़ोटो लें</string>
+    <string name="rel_due_now">अभी देय</string>
+    <string name="remind_1d">1 दिन पहले</string>
+    <string name="remind_1h">1 घंटे पहले</string>
+    <string name="remind_3d">3 दिन पहले</string>
+    <string name="remind_3h">3 घंटे पहले</string>
+    <string name="remind_custom">कस्टम</string>
+    <string name="remind_custom_amount_label">अवधि</string>
+    <string name="remind_custom_edit_title">रिमाइंडर संपादित करें</string>
+    <string name="remind_custom_err_after_deadline">रिमाइंडर डेडलाइन से पहले होना चाहिए</string>
+    <string name="remind_custom_err_positive">0 से बड़ी संख्या दर्ज करें</string>
+    <string name="remind_custom_preview">रिमाइंडर बजेगा:\n%s</string>
+    <string name="remind_custom_tab_exact">निर्दिष्ट समय</string>
+    <string name="remind_custom_tab_relative">डेडलाइन से पहले</string>
+    <string name="remind_custom_title">कस्टम रिमाइंडर</string>
+    <string name="remind_custom_warn_past">यह रिमाइंडर समय पहले ही बीत चुका है</string>
+    <string name="remind_fmt_days">%d दिन पहले</string>
+    <string name="remind_fmt_days_hours">%1$d दिन %2$d घंटे पहले</string>
+    <string name="remind_fmt_hours">%d घंटे पहले</string>
+    <string name="remind_fmt_hours_minutes">%1$d घंटे %2$d मिनट पहले</string>
+    <string name="remind_fmt_minutes">%d मिनट पहले</string>
+    <string name="remind_fmt_weeks">%d सप्ताह पहले</string>
+    <string name="remind_on_time">समय पर</string>
+    <string name="remind_unit_days">दिन</string>
+    <string name="remind_unit_hours">घंटे</string>
+    <string name="remind_unit_minutes">मिनट</string>
+    <string name="remind_unit_weeks">सप्ताह</string>
+    <string name="restore_preview_confirm">बैकअप से बदलें</string>
+    <string name="restore_preview_local">इस डिवाइस पर वर्तमान में: %1$d कार्य।</string>
+    <string name="restore_preview_policy">संघर्ष नीति: बैकअप इस डिवाइस की सभी कार्यों और सेटिंग्स को बदल देता है। स्थानीय कार्य मर्ज नहीं किए जाते।</string>
+    <string name="restore_preview_text">%1$s (%2$s) का बैकअप %3$d कार्य और %4$d संलग्नक रखता है।</string>
+    <string name="restore_preview_title">बैकअप की पूर्वावलोकन</string>
+    <string name="restore_time_unknown">समय अज्ञात</string>
+    <string name="settings_account_github">GitHub से साइन इन</string>
+    <string name="settings_account_local">स्थानीय खाता (कोई लिंक साइन-इन नहीं)</string>
+    <string name="settings_account_providers">आप इनसे साइन इन कर सकते हैं: %1$s</string>
+    <string name="settings_change_account_text">आपसे दूसरे खाते से दोबारा साइन इन करने के लिए कहा जाएगा। आपके टास्क और सेटिंग्स इसी डिवाइस पर रहेंगे।</string>
+    <string name="settings_default_reminders">नए टास्क के डिफ़ॉल्ट रिमाइंडर</string>
+    <string name="settings_default_reminders_desc">टास्क बनाते समय पहले से चुने हुए। आप इसे हर टास्क के लिए बदल सकते हैं।</string>
+    <string name="settings_font">फ़ॉन्ट</string>
+    <string name="settings_font_desc">एक ऐसी टेक्स्ट शैली चुनें जिसे पढ़ना आरामदायक हो।</string>
+    <string name="settings_notification_permission">सूचना अनुमति</string>
+    <string name="settings_notification_permission_allowed">अनुमत</string>
+    <string name="settings_notification_permission_denied">अनुमत नहीं</string>
+    <string name="settings_notification_permission_desc">कार्य अनुस्मारक और दैनिक सारांश आपके डिवाइस पर दिखाने के लिए आवश्यक है।</string>
+    <string name="settings_notification_permission_open">सेटिंग खोलें</string>
+    <string name="settings_templates">टास्क टेम्पलेट</string>
+    <string name="share_add_file">फ़ाइल जोड़ें</string>
+    <string name="share_attachments">संलग्नक:</string>
+    <string name="share_attachments_count">अटैचमेंट (%d)</string>
+    <string name="share_chooser">टास्क शेयर करें</string>
+    <string name="share_copied">टेक्स्ट कॉपी हो गया</string>
+    <string name="share_copy">टेक्स्ट कॉपी करें</string>
+    <string name="share_deadline">डेडलाइन: %s</string>
+    <string name="share_footer">— TugasKu से भेजा गया</string>
+    <string name="share_lecturer">शिक्षक: %s</string>
+    <string name="share_members">ग्रुप सदस्य: %s</string>
+    <string name="share_missing_file">डिवाइस पर नहीं है</string>
+    <string name="share_no_attachments">कोई अटैचमेंट नहीं</string>
+    <string name="share_note">नोट्स</string>
+    <string name="share_preview">संदेश का पूर्वावलोकन</string>
+    <string name="share_priority">प्राथमिकता: %s</string>
+    <string name="share_sheet_subtitle">शामिल करने के लिए फ़ाइलें चुनें</string>
+    <string name="share_split">टास्क बाँटें:</string>
+    <string name="share_subject">विषय: %s</string>
+    <string name="share_subtasks">उप-टास्क:</string>
+    <string name="share_tags">टैग: %s</string>
+    <string name="share_upload">अपलोड करें</string>
+    <string name="sort_by_deadline">क्रम: डेडलाइन</string>
+    <string name="sort_by_priority">क्रम: प्राथमिकता</string>
+    <string name="stat_done">पूर्ण</string>
+    <string name="stat_overdue">अतिदेय</string>
+    <string name="stat_urgent">तात्कालिक</string>
+    <string name="stats_empty">कुछ टास्क जोड़ें, आपके आँकड़े यहाँ दिखेंगे</string>
+    <string name="stats_insight_idle">इस सप्ताह अभी कोई कार्य या पूर्णता नहीं है। एक छोटे कार्य से शुरू करें।</string>
+    <string name="stats_insight_title">जानकारी</string>
+    <string name="stats_insight_week">इस सप्ताह आपने अपने कार्यों का %1$d%% पूरा किया। सबसे सक्रिय विषय: %2$s।</string>
+    <string name="stats_on_time">समय पर</string>
+    <string name="stats_ontime_detail">%1$d/%2$d टास्क डेडलाइन से पहले पूरे हुए</string>
+    <string name="stats_ontime_none">अभी कोई टास्क पूरा नहीं हुआ</string>
+    <string name="stats_ontime_title">समय पर पूरा करने की दर</string>
+    <string name="stats_subject_count">%1$d/%2$d</string>
+    <string name="stats_subject_hint">ठोस हिस्सा पूरा हुआ टास्क दिखाता है</string>
+    <string name="stats_subject_title">कोर्सवार टास्क</string>
+    <string name="stats_this_week">इस सप्ताह: %1$d</string>
+    <string name="stats_title">आँकड़े</string>
+    <string name="stats_week_cd">%1$s वाला सप्ताह: %2$d पूरे हुए</string>
+    <string name="stats_weekly_title">सप्ताहवार पूरे हुए टास्क</string>
+    <string name="subtask_progress">%1$d/%2$d</string>
+    <string name="swipe_delete">हटाएँ</string>
+    <string name="swipe_done">हो गया</string>
+    <string name="swipe_reactivate">फिर सक्रिय करें</string>
+    <string name="template_delete_text">\"%1$s\" हटा दिया जाएगा। मौजूदा टास्क प्रभावित नहीं होंगे।</string>
+    <string name="template_delete_title">टेम्पलेट हटाएँ?</string>
+    <string name="template_name_label">टेम्पलेट का नाम</string>
+    <string name="template_none">अभी कोई टेम्पलेट नहीं है। टास्क एडिटर खोलें और \"टेम्पलेट के रूप में सहेजें\" दबाएँ।</string>
+    <string name="template_pick_title">टेम्पलेट चुनें</string>
+    <string name="template_save">टेम्पलेट के रूप में सहेजें</string>
+    <string name="template_saved">टेम्पलेट सहेजा गया</string>
+    <string name="template_use">टेम्पलेट इस्तेमाल करें</string>
+    <string name="theme_color_amber">पीला</string>
+    <string name="theme_color_blue">नीला</string>
+    <string name="theme_color_brown">भूरा</string>
+    <string name="theme_color_emerald">पन्ना हरा</string>
+    <string name="theme_color_green">हरा</string>
+    <string name="theme_color_orange">नारंगी</string>
+    <string name="theme_color_pink">गुलाबी</string>
+    <string name="theme_color_purple">बैंगनी</string>
+    <string name="theme_color_red">लाल</string>
+    <string name="theme_color_sky">आकाश नीला</string>
+    <string name="theme_color_slate">स्लेटी</string>
+    <string name="theme_color_teal">टील</string>
+    <string name="theme_color_violet">वायलेट</string>
+    <string name="trash_deleted_ago">%s हटाया गया</string>
+    <string name="trash_deleted_today">आज स्थायी रूप से हटाया गया</string>
+    <string name="trash_info">ट्रैश के टास्क %d दिन बाद स्थायी रूप से हटा दिए जाते हैं।</string>
+    <string name="trash_tab">ट्रैश (%d)</string>
+    <string name="trash_title">ट्रैश</string>
+    <string name="update_downloading">अपडेट डाउनलोड हो रहा है…</string>
+    <string name="update_failed">डाउनलोड विफल। कनेक्शन जाँचें और दोबारा प्रयास करें।</string>
+    <string name="update_message">संस्करण %1$s उपलब्ध है (आपके पास %2$s है)।</string>
+    <string name="update_permission_hint">TugasKu से इंस्टॉल की अनुमति दें, वापस जाएँ और फिर अपडेट दबाएँ।</string>
+    <string name="view_options">देखें</string>
+    <string name="welcome_hero_headline">कार्य व्यवस्थित करें,\nअपने लक्ष्य पाएँ।</string>
+    <string name="welcome_sample_1">लैब रिपोर्ट</string>
+    <string name="welcome_sample_2">ग्रुप प्रेज़ेंटेशन</string>
+    <string name="welcome_sample_3">अध्याय 4 क्विज़</string>
+    <string name="welcome_skip">अभी छोड़ें</string>
+    <string name="welcome_subject_1">डेटाबेस</string>
+    <string name="welcome_subject_2">उद्यमिता</string>
+    <string name="welcome_subject_3">सांख्यिकी</string>
+    <string name="widget_description">ऐप खोले बिना अपनी नज़दीकी कार्य देखें।</string>
+    <string name="widget_preview_count">3 कार्य</string>
+    <string name="widget_preview_info">आज • पढ़ाई</string>
+    <string name="widget_preview_title">उदाहरण कार्य</string>
+    <string name="widget_upcoming">आगे</string>
+    <plurals name="active_tasks_count">
+        <item quantity="one">%d सक्रिय टास्क</item>
+        <item quantity="other">%d सक्रिय टास्क</item>
+    </plurals>
+    <plurals name="ago_days">
+        <item quantity="one">%d दिन पहले</item>
+        <item quantity="other">%d दिन पहले</item>
+    </plurals>
+    <plurals name="ago_hours">
+        <item quantity="one">%d घंटे पहले</item>
+        <item quantity="other">%d घंटे पहले</item>
+    </plurals>
+    <plurals name="cal_month_active">
+        <item quantity="one">इस महीने %d सक्रिय टास्क</item>
+        <item quantity="other">इस महीने %d सक्रिय टास्क</item>
+    </plurals>
+    <plurals name="days_count">
+        <item quantity="one">%d दिन</item>
+        <item quantity="other">%d दिन</item>
+    </plurals>
+    <plurals name="dialog_empty_text">
+        <item quantity="one">%d टास्क स्थायी रूप से हटा दिया जाएगा और इसे वापस नहीं लाया जा सकता\'.</item>
+        <item quantity="other">%d टास्क स्थायी रूप से हटा दिए जाएँगे और इन्हें वापस नहीं लाया जा सकता\'.</item>
+    </plurals>
+    <plurals name="digest_due_today">
+        <item quantity="one">%d टास्क आज देय</item>
+        <item quantity="other">%d टास्क आज देय</item>
+    </plurals>
+    <plurals name="digest_due_tomorrow">
+        <item quantity="one">%d कार्य कल देय हैं</item>
+        <item quantity="other">%d कार्य कल देय हैं</item>
+    </plurals>
+    <plurals name="file_count">
+        <item quantity="one">%d फ़ाइल</item>
+        <item quantity="other">%d फ़ाइलें</item>
+    </plurals>
+    <plurals name="more_links">
+        <item quantity="one">+%d और लिंक</item>
+        <item quantity="other">+%d और लिंक</item>
+    </plurals>
+    <plurals name="photo_count">
+        <item quantity="one">%d फ़ोटो</item>
+        <item quantity="other">%d फ़ोटो</item>
+    </plurals>
+    <plurals name="rel_late_days">
+        <item quantity="one">%d दिन देर हो गई</item>
+        <item quantity="other">%d दिन देर हो गई</item>
+    </plurals>
+    <plurals name="rel_late_hours">
+        <item quantity="one">%d घंटा देर हो गई</item>
+        <item quantity="other">%d घंटे देर हो गई</item>
+    </plurals>
+    <plurals name="rel_late_minutes">
+        <item quantity="one">%d मिनट देर हो गई</item>
+        <item quantity="other">%d मिनट देर हो गई</item>
+    </plurals>
+    <plurals name="rel_left_days">
+        <item quantity="one">%d दिन शेष</item>
+        <item quantity="other">%d दिन शेष</item>
+    </plurals>
+    <plurals name="rel_left_hours">
+        <item quantity="one">%d घंटा शेष</item>
+        <item quantity="other">%d घंटे शेष</item>
+    </plurals>
+    <plurals name="rel_left_minutes">
+        <item quantity="one">%d मिनट शेष</item>
+        <item quantity="other">%d मिनट शेष</item>
+    </plurals>
+    <plurals name="stats_old_data">
+        <item quantity="one">%d पुराना टास्क नहीं गिना गया क्योंकि उसके पूरा होने का समय दर्ज नहीं था</item>
+        <item quantity="other">%d पुराने टास्क नहीं गिने गए क्योंकि उनके पूरा होने का समय दर्ज नहीं था</item>
+    </plurals>
+    <plurals name="tasks_count">
+        <item quantity="one">%d टास्क</item>
+        <item quantity="other">%d टास्क</item>
+    </plurals>
+    <plurals name="template_subtasks">
+        <item quantity="one">%d उप-टास्क</item>
+        <item quantity="other">%d उप-टास्क</item>
+    </plurals>
+    <plurals name="trash_days_left">
+        <item quantity="one">%d दिन शेष</item>
+        <item quantity="other">%d दिन शेष</item>
+    </plurals>
+    <plurals name="widget_count">
+        <item quantity="one">%d सक्रिय</item>
+        <item quantity="other">%d सक्रिय</item>
+    </plurals>
+    <string-array name="taglines">
+        <item>टास्क व्यवस्थित रखें, कभी देर न हो</item>
+        <item>एक टास्क पूरा, एक चिंता कम</item>
+        <item>छोटी शुरुआत भी शुरुआत है, बस शुरू करें</item>
+        <item>जल्दी शुरू करें, डेडलाइन आसान होगी</item>
+        <item>आज सबसे ज़रूरी काम चुनें</item>
+        <item>अभी करें, आराम बाद में</item>
+        <item>धीमी प्रगति भी प्रगति है, आगे बढ़ते रहें</item>
+        <item>थोड़ा ब्रेक ठीक है, हार मानना नहीं</item>
+        <item>बड़े टास्क को छोटे चरणों में बाँटें</item>
+        <item>इतनी दूर आ गए हैं, आगे बढ़ते रहें</item>
+        <item>भूलने से पहले अभी लिख लें</item>
+        <item>25 मिनट ध्यान दें, बाकी अपने आप हो जाएगा</item>
+        <item>साफ़ टास्क लिस्ट, शांत मन</item>
+    </string-array>
+</resources>

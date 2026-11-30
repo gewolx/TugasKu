@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legal_terms_title">Syarat &amp; Ketentuan</string>
+    <string name="legal_privacy_title">Kebijakan Privasi</string>
+    <string name="legal_last_updated">Terakhir diperbarui: %1$s</string>
+    <string name="legal_update_date">27 Oktober 2026 (v2.0)</string>
+    <string name="legal_terms_intro">Ketentuan ini menjelaskan cara TugasKu dapat digunakan. TugasKu adalah pengelola tugas independen dan bukan produk Google.</string>
+    <string name="legal_privacy_intro">Kebijakan ini menjelaskan data yang digunakan TugasKu, tempat penyimpanannya, dan layanan yang terlibat. Acuan utamanya adalah UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi, UU No. 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik sebagaimana diubah dengan UU No. 19 Tahun 2016 dan UU No. 1 Tahun 2024, serta Google Play User Data policy. Untuk konteks global, dokumen ini memperhatikan prinsip GDPR Uni Eropa dan UK GDPR, CCPA/CPRA, LGPD, PIPEDA, APPI, dan PDPA. Dokumen ini bukan salinan kebijakan Google, bukan nasihat hukum, dan bukan jaminan kepatuhan penuh di semua yurisdiksi.</string>
+
+    <string name="legal_document_label">DOKUMEN APLIKASI</string>
+    <string name="legal_summary_title">Ringkasan singkat</string>
+    <string name="legal_contact_title">Hubungi pengelola</string>
+    <string name="legal_contact_body">Pertanyaan tentang akun, data, atau dokumen ini dapat dikirim lewat email.</string>
+    <string name="legal_contact_action">Kirim email</string>
+    <string name="legal_no_email_app">Tidak ada aplikasi email di perangkat ini.</string>
+    <string name="legal_ai_chat_note">Asisten AI opsional mengirim pesan dan isi berkas lampiran ke Google Gemini hanya saat Anda mengirimnya. Riwayat chat hanya disimpan di memori selayar terbuka dan tidak disimpan TugasKu. Draf tugas tetap perlu Anda periksa dan simpan sendiri.</string>
+
+    <string-array name="legal_terms_summary_items">
+        <item>TugasKu membantu mengelola tugas, mata kuliah, dosen, deadline, catatan, dan pengingat.</item>
+        <item>Data tugas pada dasarnya tersimpan di perangkat Anda.</item>
+        <item>Jaga kerahasiaan akun dan kata sandi Anda.</item>
+        <item>Pengingat bergantung pada izin notifikasi dan kondisi perangkat.</item>
+        <item>Pembaruan berasal dari GitHub Releases dan dipasang setelah Anda menyetujuinya.</item>
+        <item>Penggunaan aplikasi tunduk pada hukum yang berlaku; dokumen mengikuti rilis GitHub terbaru.</item>
+        <item>Asisten AI opsional mengirim pesan dan isi berkas lampiran ke Google Gemini hanya saat Anda mengirimnya, dan draf tugas tetap perlu Anda periksa serta simpan sendiri.</item>
+    </string-array>
+
+    <string-array name="legal_privacy_summary_items">
+        <item>Data akun tersimpan di perangkat; kata sandi dan token tidak ditulis ke penyimpanan aplikasi.</item>
+        <item>Tugas, lampiran, pengaturan, riwayat notifikasi, dan foto profil pilihan Anda tetap berada di perangkat.</item>
+        <item>Masuk memakai Firebase Auth, Google, dan GitHub; pembaruan memakai GitHub Releases.</item>
+        <item>Kode aplikasi tidak memuat iklan, analitik, atau pelaporan crash.</item>
+        <item>Hubungi pengelola jika ingin meminta penghapusan akun atau data.</item>
+        <item>Acuan: UU PDP No. 27/2022, UU ITE, Google Play User Data policy, dan prinsip privasi global.</item>
+        <item>Jika memakai asisten AI, pesan dan isi berkas lampiran dikirim ke Google Gemini hanya setelah Anda mengirimnya; riwayat chat hanya disimpan di memori selayar terbuka.</item>
+    </string-array>
+
+    <string-array name="legal_terms_headings">
+        <item>Tentang TugasKu</item>
+        <item>Akun dan masuk</item>
+        <item>Tugas, deadline, dan pengingat</item>
+        <item>Lampiran dan berbagi</item>
+        <item>Memakai asisten AI</item>
+        <item>Pembaruan aplikasi</item>
+        <item>Tanggung jawab Anda</item>
+        <item>Penghentian akun</item>
+        <item>Dasar hukum</item>
+        <item>Perubahan ketentuan</item>
+    </string-array>
+
+    <string-array name="legal_terms_bodies">
+        <item>TugasKu membantu Anda mencatat tugas, mata kuliah, dosen, deadline, catatan, dan pengingat. Data tugas pada dasarnya tersimpan di perangkat Anda. TugasKu bukan produk Google dan tidak disetujui atau didukung oleh Google.</item>
+        <item>Anda dapat masuk dengan Google, GitHub, atau email dan kata sandi melalui Firebase Authentication. Jika Anda menautkan Google dan GitHub, keduanya mengarah ke satu akun Firebase yang sama. Jaga kerahasiaan kata sandi dan jangan membagikan akun Anda. Tombol Ganti akun mengeluarkan Anda dari sesi saat ini. Jika Anda memasang foto profil, gunakan gambar yang pantas; salinan yang disimpan tetap ada di perangkat sampai Anda menghapusnya.</item>
+        <item>Anda bertanggung jawab atas kebenaran deadline, catatan, dan pengingat yang Anda masukkan. Notifikasi bergantung pada izin notifikasi dan kondisi perangkat. Mengatur pengingat bukan jaminan bahwa perangkat selalu menampilkannya tepat waktu.</item>
+        <item>Lampiran berupa file yang Anda pilih dari perangkat atau URL yang Anda tambahkan, dan disimpan secara lokal. Saat Anda memakai Bagikan, TugasKu menyerahkan teks ke aplikasi lain melalui chooser sistem; Anda yang menentukan penerimanya. Jangan membagikan konten yang tidak boleh Anda sebarkan.</item>
+        <item>Asisten AI bersifat opsional. Saat Anda mengirim pesan atau melampirkan berkas yang didukung, pesan dan isi berkas lampiran tersebut dikirim ke Google Gemini melalui Firebase AI Logic. Dokumen Office dan berkas teks diekstrak di perangkat; berkas PDF dikirim apa adanya. Riwayat chat hanya disimpan di memori selayar terbuka dan tidak disimpan TugasKu. Anda dapat meminta asisten membuat tugas dari chat; hasilnya selalu tampil sebagai draf yang bisa diedit dan tidak ada yang disimpan sebelum Anda menekan Simpan. AI bisa salah membaca tanggal atau informasi lain, jadi periksa drafnya. Jangan memasukkan data sensitif.</item>
+        <item>Aplikasi memeriksa versi baru dari GitHub dan dapat mengunduh APK dari GitHub Releases. Pembaruan hanya terpasang jika Anda menyetujuinya. Gunakan sumber resmi aplikasi ini.</item>
+        <item>Gunakan TugasKu secara wajar. Jangan memakainya untuk menyimpan konten yang melanggar hukum atau hak pihak lain, dan jangan mengganggu layanan. Karena data tersimpan di perangkat Anda, Anda bertanggung jawab menjaga perangkat. Jika Anda memakai cadangan Drive, salinan biner disimpan di appDataFolder tersembunyi pada akun Google Anda; hanya aplikasi ini yang bisa mengaksesnya dan file itu tidak terlihat di My Drive. Jaga keamanan akun Google Anda.</item>
+        <item>Saat ini aplikasi tidak menyediakan penghapusan akun Firebase di dalam TugasKu. Pengelola dapat membatasi atau menghentikan akun yang disalahgunakan; permintaan terkait akun dapat dikirim ke gewol.dev@gmail.com. Ganti akun tidak menghapus tugas lokal Anda; hapus manual atau hubungi email kontak di bawah.</item>
+        <item>Penggunaan TugasKu tunduk pada hukum yang berlaku di tempat Anda berada. Di Indonesia, acuannya meliputi UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi, UU No. 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik sebagaimana diubah dengan UU No. 19 Tahun 2016 dan UU No. 1 Tahun 2024, serta peraturan pelaksananya. Untuk pengguna di luar Indonesia, kami memakai prinsip perlindungan data yang sepadan sebagai acuan desain: GDPR Uni Eropa dan UK GDPR, CCPA/CPRA di California, LGPD di Brasil, PIPEDA di Kanada, APPI di Jepang, dan PDPA di Singapura. Penyebutan ini tidak berarti aplikasi telah bersertifikat atau tunduk penuh pada setiap regulasi tersebut.</item>
+        <item>Ketentuan ini mengikuti tanggal rilis aplikasi yang ditampilkan di bagian atas halaman ini. Perubahan berlaku sejak ditampilkan di aplikasi. Jika Anda terus menggunakan TugasKu setelah perubahan, Anda memahami ketentuan terbaru.</item>
+    </string-array>
+
+    <string-array name="legal_privacy_headings">
+        <item>Data yang dikumpulkan</item>
+        <item>Tujuan penggunaan</item>
+        <item>Penyimpanan dan perangkat</item>
+        <item>Pihak yang menerima data</item>
+        <item>Chat AI dan draf tugas</item>
+        <item>Keamanan</item>
+        <item>Masa penyimpanan</item>
+        <item>Penghapusan akun dan data</item>
+        <item>Hak Anda</item>
+        <item>Perubahan kebijakan</item>
+        <item>Dasar hukum dan acuan</item>
+        <item>Kontak</item>
+    </string-array>
+
+    <string-array name="legal_privacy_bodies">
+        <item>Saat Anda masuk, Firebase Auth memproses email dan kata sandi, atau identifier dari Google/GitHub. Aplikasi menyimpan UID, email, nama, URL foto profil, penyedia login, daftar penyedia yang ditautkan, serta waktu dan jumlah login di perangkat. Kata sandi tidak ditulis ke penyimpanan aplikasi dan token tidak disimpan secara eksplisit oleh aplikasi. Sesi login dikelola oleh SDK Firebase dan Google. Foto profil pilihan Anda dipotong menjadi 256×256 px dan disimpan sebagai file privat aplikasi di perangkat; foto ini tidak diunggah ke server milik aplikasi. Jika Anda meminta pengaturan ulang kata sandi, alamat email Anda dikirim ke Cloud Function TugasKu agar kami dapat mengirim email yang sesuai: tautan reset untuk akun terdaftar atau pemberitahuan bahwa tidak ada akun yang terdaftar dengan alamat tersebut. TugasKu tidak menuliskan alamat itu ke log aplikasi maupun log fungsi.</item>
+        <item>Data tugas yang Anda masukkan, seperti judul, catatan, mata kuliah, dosen, deadline, pengingat, prioritas, tag, subtask, anggota, pembagian tugas, status, lampiran, dan template, dipakai untuk menampilkan, mengingatkan, mengarsipkan, dan memulihkan tugas. Pengaturan tema, bahasa, snooze, dan ringkasan harian dipakai untuk menyesuaikan aplikasi.</item>
+        <item>Data aplikasi terutama disimpan di perangkat: SharedPreferences MODE_PRIVATE, file internal untuk lampiran dan foto profil pilihan Anda, serta cache untuk pembaruan. Aplikasi mendeklarasikan android:allowBackup=true, sehingga backup sistem Android dapat berlaku tergantung perangkat dan akun Anda. Saat Anda memakai cadangan Drive, file biner berisi tugas, lampiran tugas, pengaturan, dan template diunggah ke appDataFolder Google Drive. Folder ini tersembunyi dari My Drive dan hanya bisa diakses aplikasi ini untuk akun Google Anda.</item>
+        <item>Layanan yang terlibat: Firebase Authentication (Google) untuk akun dan reset kata sandi; Credential Manager dan Google Play services untuk masuk Google; GitHub OAuth untuk masuk GitHub; GitHub raw dan Releases untuk pemeriksaan versi serta unduhan pembaruan; Google Drive API untuk cadangan dan pemulihan opsional; Google Gemini lewat Firebase AI Logic untuk pengenalan teks dan berkas saat Anda memintanya; serta sistem alarm dan notifikasi perangkat untuk pengingat. Jika Anda memakai Bagikan, teks atau berkas diserahkan ke aplikasi lain yang Anda pilih. Kode aplikasi tidak memuat iklan, analitik, atau pelaporan crash, dan tidak mengirim data tugas ke server milik aplikasi. Email reset kata sandi dikirim melalui Cloud Function TugasKu dan Gmail SMTP.</item>
+        <item>Saat Anda sengaja memakai asisten AI, pesan yang Anda kirim dan isi berkas lampiran dikirim ke Google Gemini melalui Firebase AI Logic. Dokumen Office dan berkas teks diekstrak di perangkat lalu teksnya dikirim; berkas PDF dikirim sebagai berkas. Pengiriman hanya terjadi setelah Anda menekan Kirim; pesan atau berkas di tempat lain di aplikasi atau aplikasi lain tidak pernah dikirim otomatis. Riwayat chat hanya disimpan di memori selayar terbuka dan tidak disimpan TugasKu. Jika Anda meminta asisten membuat tugas, hasilnya berupa draf yang bisa diedit dan baru disimpan setelah Anda menekan Simpan. TugasKu tidak memakai data ini untuk iklan atau analitik, dan tidak mengirimnya ke server milik aplikasi. Jangan memasukkan data sensitif karena isi berkas diproses oleh layanan Google.</item>
+        <item>Data disimpan dengan mode privat aplikasi. Aplikasi tidak menerapkan enkripsi tambahan pada data tugas. Kunci perangkat Anda dan hindari membagikannya. Kata sandi dan token tidak ditulis ke SharedPreferences oleh aplikasi.</item>
+        <item>Tugas tersimpan sampai Anda menghapusnya. Tempat sampah dibersihkan setelah 7 hari, riwayat notifikasi dibatasi 100 entri, dan lampiran yatim dibersihkan setelah lebih dari 1 hari. Riwayat login sengaja dipertahankan saat Anda ganti akun. Foto profil pilihan Anda tetap ada sampai Anda menghapusnya; saat ganti akun, foto itu tidak ditampilkan untuk akun baru. Masa penyimpanan akun mengikuti keberadaan akun Firebase Anda sampai Anda meminta penghapusan melalui email kontak; data lokal tetap ada sampai Anda menghapusnya manual atau mengelolanya melalui cadangan yang Anda buat.</item>
+        <item>Aplikasi belum menyediakan penghapusan akun Firebase di dalam TugasKu. Ganti akun hanya mengeluarkan Anda dari Firebase/Google dan menghapus data sesi lokal; tugas, pengaturan, dan riwayat login tidak ikut terhapus. Anda dapat menghapus tugas manual, mengosongkan tempat sampah, atau meminta penghapusan akun melalui gewol.dev@gmail.com.</item>
+        <item>Sesuai UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (termasuk penyesuaian yang berlaku), Anda dapat meminta informasi, akses dan salinan data, pembetulan, penghapusan atau penghentian pemrosesan, penarikan persetujuan, pembatasan pemrosesan, keberatan, ganti rugi, serta portabilitas data sebagaimana diatur dalam undang-undang. Hubungi pengelola melalui email di bawah. Kami akan merespons sesuai peraturan yang berlaku dan kemampuan kami.</item>
+        <item>Kebijakan ini mengikuti tanggal rilis aplikasi yang ditampilkan di bagian atas halaman ini. Perubahan akan ditampilkan di halaman ini. Silakan periksa halaman ini secara berkala.</item>
+        <item>Di Indonesia, TugasKu memperhatikan UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (sebagaimana disesuaikan oleh UU No. 1 Tahun 2026 dan Putusan MK No. 151/PUU-XXII/2024), UU No. 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik sebagaimana diubah dengan UU No. 19 Tahun 2016 dan UU No. 1 Tahun 2024, PP No. 71 Tahun 2019 tentang Penyelenggaraan Sistem dan Transaksi Elektronik, serta PP No. 33 Tahun 2026 tentang Peraturan Pelaksanaan UU PDP yang mulai berlaku 16 Januari 2027. Untuk konteks global, kami memakai prinsip perlindungan data yang sepadan sebagai acuan desain: GDPR Uni Eropa dan UK GDPR, CCPA/CPRA di California, LGPD di Brasil, PIPEDA di Kanada, APPI di Jepang, dan PDPA di Singapura. Penyebutan ini bukan klaim bahwa aplikasi telah bersertifikat, tunduk penuh, atau dinilai patuh oleh otoritas mana pun; kewajiban hukum tetap ditentukan oleh yurisdiksi dan hubungan Anda dengan pengelola.</item>
+        <item>TugasKu dikelola oleh Gewol (Didik Pribadi). Kontak: gewol.dev@gmail.com. Dokumen ini memakai Google Play User Data policy, UU No. 27 Tahun 2022, dan acuan global di atas sebagai rujukan; bukan salinan kebijakan Google, bukan nasihat hukum, serta tidak mengklaim persetujuan Google atau kepatuhan hukum penuh.</item>
+    </string-array>
+</resources>

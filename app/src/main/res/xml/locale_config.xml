@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Locale yang didukung TugasKu. "in-ID" dipakai (bukan "id-ID") agar cocok
+     dengan folder resources values-in pada semua versi Android. -->
+<locale-config xmlns:android="http://schemas.android.com/apk/res/android">
+    <locale android:name="en-US" />
+    <locale android:name="in-ID" />
+    <locale android:name="es-ES" />
+    <locale android:name="fr-FR" />
+    <locale android:name="de-DE" />
+    <locale android:name="pt-BR" />
+    <locale android:name="ja-JP" />
+    <locale android:name="ko-KR" />
+    <locale android:name="zh-CN" />
+    <locale android:name="ar-SA" />
+    <locale android:name="hi-IN" />
+    <locale android:name="jv-ID" />
+    <locale android:name="su-ID" />
+</locale-config>

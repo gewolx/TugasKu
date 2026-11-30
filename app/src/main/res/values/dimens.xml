@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fallback radius untuk launcher yang belum mendukung radius sistem Android 12. -->
+    <dimen name="widget_radius">22dp</dimen>
+    <dimen name="widget_row_radius">14dp</dimen>
+    <dimen name="widget_pill_radius">12dp</dimen>
+</resources>

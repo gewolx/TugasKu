@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "358432806121",
+    "project_id": "tugasku-9f7be",
+    "storage_bucket": "tugasku-9f7be.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:358432806121:android:dbed247c65b5fad8890c78",
+        "android_client_info": {
+          "package_name": "com.gewol.tugasku"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "358432806121-76gtct1q6ufqks42mt0l9i5g47oljrpp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.gewol.tugasku",
+            "certificate_hash": "ec1a81c1f88eb6d44f1e45cfb5a2aac24af7ff6b"
+          }
+        },
+        {
+          "client_id": "358432806121-j5f8snofv0m0v0uh8cmv7s7usaqnff6n.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.gewol.tugasku",
+            "certificate_hash": "0f13594107c84c9225d056c8562f8482b427a9e6"
+          }
+        },
+        {
+          "client_id": "358432806121-q4ctemncpr547dd0v4kli4hoelsbospj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8p_Ca1fuvNSWkyC8Qg3Gkvq0YUO3SYdM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "358432806121-q4ctemncpr547dd0v4kli4hoelsbospj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
