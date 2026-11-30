@@ -19,11 +19,11 @@
 ## Galeri slide
 
 <p align="center">
-  <a href="Screenshots/slideshow.gif"><img src="Screenshots/slideshow.gif" alt="Slide otomatis tampilan aplikasi TugasKu" width="420"></a>
+  <a href="Screenshots/slideshow.webp"><img src="Screenshots/slideshow.png" alt="Slide otomatis tampilan aplikasi TugasKu" width="420"></a>
 </p>
 
 <p align="center">
-  <sub>Slide otomatis dari 24 tangkapan layar emulator <strong>Gewol API 37.0</strong>. Klik gambar untuk membuka versi penuh.</sub>
+  <sub>Slide otomatis penuh warna dari 24 tangkapan layar emulator <strong>Gewol API 37.0</strong>. Klik gambar untuk membuka versi WebP berkualitas tinggi.</sub>
 </p>
 
 ---
