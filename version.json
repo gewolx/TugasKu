@@ -2,7 +2,7 @@
   "versionCode": 2,
   "versionName": "1.1.0",
   "apkUrl": "https://github.com/gewolx/TugasKu/releases/download/v1.1.0/TugasKu.apk",
-  "sha256": "REPLACE_WITH_SHA256_OF_TUGASKU_V1_1_0_APK",
+  "sha256": "4a4a7b26abfe4e67d4cb9c817a1d84a57321561c764d9a56616ab3dfc0956b5e",
   "notes_id": "✨ TugasKu v1.1.0\n\n• Tambah Cepat: ketik tugas secara alami, lihat pratinjau draf, lalu simpan manual dari editor.\n• Mode Fokus/Pomodoro: timer fokus 15/25/45/60 menit, riwayat sesi, menit hari ini, dan streak.\n• Pelacak Nilai: catat nilai, bobot, dan jenis penilaian; lihat rata-rata berbobot, target per mata pelajaran, dan estimasi nilai akhir.\n• Tugas berulang lebih fleksibel: pilih hari pengulangan, batas sampai tanggal, dan tanggal pengecualian.\n• Widget: tombol tambah cepat di widget membuka Tambah Cepat.\n• Statistik: ringkasan Fokus & Nilai, filter Minggu ini/Prioritas tinggi/Mata pelajaran, serta tekan lama FAB untuk Tambah Cepat.",
   "notes_en": "✨ TugasKu v1.1.0\n\n• Quick Add: type tasks naturally, preview a draft, then save manually from the editor.\n• Focus Mode/Pomodoro: 15/25/45/60 minute focus timer, session history, today's minutes, and streak.\n• Grade Tracker: record grades, weight, and assessment type; view weighted average, per-subject goals, and final grade estimate.\n• More flexible recurring tasks: choose repeat days, an until date, and exception dates.\n• Widget: quick-add button on the widget opens Quick Add.\n• Statistics: Focus & Grades summary, This week/High priority/Subject filters, and long-press FAB for Quick Add.",
   "notes": "TugasKu v1.1.0: Tambah Cepat, Mode Fokus/Pomodoro, Pelacak Nilai, tugas berulang fleksibel, widget tambah cepat, dan ringkasan/filter statistik baru."
